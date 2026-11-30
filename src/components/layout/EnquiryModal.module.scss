@@ -366,7 +366,9 @@ $ease: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .err {
-  font-size: 7.5px; // 50% of the 15px field label
+  margin-top: 2px;
+  font-size: var(--t-xs);
+  font-weight: 500;
   line-height: 1.35;
   color: #b3261e;
 }

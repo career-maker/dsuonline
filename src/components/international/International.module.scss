@@ -1775,8 +1775,9 @@ $gold-ink: #8c6500; // gold that passes AA on white
 }
 
 .err {
-  margin: 0;
-  font-size: 7px; // 50% of the 14px field label
+  margin: 2px 0 0;
+  font-size: var(--t-xs);
+  font-weight: 500;
   line-height: 1.35;
   color: #b3261e;
 }
