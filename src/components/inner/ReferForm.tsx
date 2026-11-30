@@ -9,8 +9,8 @@ import { site } from '@/data/site';
 import { normalisePhone, submitEnquiry } from '@/lib/enquiry';
 import k from './Kit.module.scss';
 
-type V = { usn: string; refName: string; refPhone: string; refEmail: string; appName: string; appEmail: string; appPhone: string; otp: string };
-const empty: V = { usn: '', refName: '', refPhone: '', refEmail: '', appName: '', appEmail: '', appPhone: '', otp: '' };
+type V = { usn: string; refName: string; refPhone: string; refEmail: string; appName: string; appEmail: string; appPhone: string };
+const empty: V = { usn: '', refName: '', refPhone: '', refEmail: '', appName: '', appEmail: '', appPhone: '' };
 type Phase = 'idle' | 'submitting' | 'sent' | 'unconfigured' | 'error';
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -53,7 +53,6 @@ export function ReferForm() {
     if (v.appName.trim().length < 2) f.appName = 'Enter the applicant name.';
     if (v.appEmail && !EMAIL.test(v.appEmail.trim())) f.appEmail = 'Enter a valid email address.';
     if (!phoneOk(v.appPhone, c2)) f.appPhone = 'Enter a valid mobile number.';
-    if (v.otp && !/^\d{4,6}$/.test(v.otp.trim())) f.otp = 'OTP is 4 to 6 digits.';
     if (!consent) f.consent = 'Please tick the consent box to continue.';
     setErr(f);
     if (Object.keys(f).length) return;
@@ -63,7 +62,6 @@ export function ReferForm() {
       name: v.appName,
       email: v.appEmail || v.refEmail,
       phone: `${c2.dial}${normalisePhone(v.appPhone, c2.iso)}`,
-      otp: v.otp,
       programme: 'referral',
       state: '',
       city: '',
@@ -137,7 +135,6 @@ export function ReferForm() {
             {field('appName', 'Enter Applicant Name')}
             {field('appEmail', 'Enter Applicant Email Address', 'email', false)}
             {phone('appPhone', 'Enter Applicant Mobile Number', c2, setC2)}
-            {field('otp', 'Enter OTP', 'text', false)}
         <label className={`${k.consent} ${s.wide}`}>
           <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} />
           <span>I authorise Dayananda Sagar University- DSUOnline &amp; its representatives to contact me with updates and notifications via Email/SMS/What&apos;sApp/Call. This will override DND/NDNC. *</span>

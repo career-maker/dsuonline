@@ -12,7 +12,7 @@ import { normalisePhone, submitEnquiry, validate, type EnquiryErrors, type Enqui
 import s from './EnquiryModal.module.scss';
 
 type Phase = 'idle' | 'submitting' | 'sent' | 'unconfigured' | 'error';
-const empty: EnquiryValues = { name: '', email: '', phone: '', otp: '', programme: '', state: '', city: '', message: '' };
+const empty: EnquiryValues = { name: '', email: '', phone: '', programme: '', state: '', city: '', message: '' };
 const FOCUSABLE = 'button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href]';
 
 export function EnquiryModal({ onClose, initialProgramme }: { onClose: () => void; initialProgramme?: string }) {
@@ -164,19 +164,13 @@ export function EnquiryModal({ onClose, initialProgramme }: { onClose: () => voi
                 {msg('email')}
               </div>
 
-              <div className={s.field}>
+              <div className={`${s.field} ${s.wide}`}>
                 <label htmlFor={`${uid}-phone`}>Mobile number *</label>
                 <div className={s.phone}>
                   <CountryPicker value={country} onChange={setCountry} />
                   <input id={`${uid}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder={country.iso === 'in' ? '98765 43210' : 'Phone number'} value={values.phone} onChange={onChange} maxLength={16} {...invalid('phone')} />
                 </div>
                 {msg('phone')}
-              </div>
-
-              <div className={s.field}>
-                <label htmlFor={`${uid}-otp`}>Enter OTP</label>
-                <input id={`${uid}-otp`} name="otp" type="text" inputMode="numeric" autoComplete="one-time-code" placeholder="Enter OTP" value={values.otp} onChange={onChange} maxLength={6} {...invalid('otp')} />
-                {msg('otp')}
               </div>
 
               <div className={`${s.field} ${s.wide}`}>

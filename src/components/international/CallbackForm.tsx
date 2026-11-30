@@ -43,7 +43,6 @@ export function CallbackForm() {
       name: v('name'),
       email: v('email'),
       phone: num ? `${dial.dial}${num}` : '',
-      otp: '',
       programme: v('programme'),
       state: '',
       city: v('country'),

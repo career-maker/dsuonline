@@ -27,7 +27,7 @@ function QueryForm({ code }: { code: string }) {
     const f = new FormData(e.currentTarget);
     const v = { name: String(f.get('name') ?? ''), email: String(f.get('email') ?? ''), phone: String(f.get('phone') ?? '') };
     // shared rules, only for the three fields this form has
-    const all = validate({ ...v, otp: '', programme: code, state: '-', city: '-', message: '' });
+    const all = validate({ ...v, programme: code, state: '-', city: '-', message: '' });
     const found: EnquiryErrors = {};
     for (const k of ['name', 'email', 'phone'] as const) if (all[k]) found[k] = all[k];
     setErrors(found);
@@ -36,7 +36,7 @@ function QueryForm({ code }: { code: string }) {
 
     setPhase('submitting');
     setServerError('');
-    const res = await submitEnquiry({ ...v, phone: `+91${normalisePhone(v.phone)}`, otp: '', programme: code, state: '', city: '', message: 'Leave a Query (programme page)' });
+    const res = await submitEnquiry({ ...v, phone: `+91${normalisePhone(v.phone)}`, programme: code, state: '', city: '', message: 'Leave a Query (programme page)' });
     if (res.status === 'error') {
       setServerError(res.message);
       setPhase('error');

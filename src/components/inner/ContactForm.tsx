@@ -12,7 +12,7 @@ import { normalisePhone, submitEnquiry, validate, type EnquiryErrors, type Enqui
 import k from './Kit.module.scss';
 
 type Phase = 'idle' | 'submitting' | 'sent' | 'unconfigured' | 'error';
-const empty: EnquiryValues = { name: '', email: '', phone: '', otp: '', programme: '', state: '', city: '', message: '' };
+const empty: EnquiryValues = { name: '', email: '', phone: '', programme: '', state: '', city: '', message: '' };
 
 /** "Admissions Open" enquiry form of the live contact page (same fields as the popup, plus the consent line). */
 export function ContactForm() {
@@ -94,11 +94,6 @@ export function ContactForm() {
             <input id={`${uid}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" value={values.phone} onChange={onChange} maxLength={16} {...bad('phone')} />
           </div>
           {msg('phone')}
-        </div>
-        <div className={`${s.field} ${s.wide}`}>
-          <label htmlFor={`${uid}-otp`}>Enter OTP</label>
-          <input id={`${uid}-otp`} name="otp" type="text" inputMode="numeric" autoComplete="one-time-code" value={values.otp} onChange={onChange} maxLength={6} {...bad('otp')} />
-          {msg('otp')}
         </div>
         <div className={`${s.field} ${s.wide}`}>
           <label htmlFor={`${uid}-programme`}>Select Programme *</label>
