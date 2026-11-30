@@ -12,15 +12,15 @@
     "semantic_hash": ""
   },
   "next.config.ts": {
-    "mtime": 1794997829.8846898,
-    "seen": 1794998359.5109193,
-    "ast_hash": "dd41555d0b8c85e8a423aa3b05134b48",
+    "mtime": 1796033743.6264112,
+    "seen": 1796034183.033712,
+    "ast_hash": "f6e06e61081f2b42e9c6283f20cfb384",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796032092.933673,
-    "seen": 1796032421.0537226,
-    "ast_hash": "addc827c1b8761fd81a4cce3c25303c2",
+    "mtime": 1796033743.9316428,
+    "seen": 1796034183.0337143,
+    "ast_hash": "d83568fecfe088bdaf6382bae47820d1",
     "semantic_hash": ""
   },
   "server.js": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1795002911.9483016,
-    "seen": 1795003008.3160932,
-    "ast_hash": "439102694cdc5f8b28f7c72022dcd046",
+    "mtime": 1796033743.628513,
+    "seen": 1796034183.0337312,
+    "ast_hash": "7e1d00309d215999ded721b5cc4c73a8",
     "semantic_hash": ""
   },
   "src/app/not-found.tsx": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "src/app/robots.ts": {
-    "mtime": 1792999908.9334526,
-    "seen": 1793773932.7654107,
-    "ast_hash": "720a07aa7ff797a4e24b131bcda02b02",
+    "mtime": 1796033743.6300106,
+    "seen": 1796034183.0337381,
+    "ast_hash": "c2a3b1ba9c8874d9d3050e6cd8484c63",
     "semantic_hash": ""
   },
   "src/components/inner/Accordion.tsx": {
@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796033374.8202317,
-    "seen": 1796033388.7734013,
-    "ast_hash": "8ecf953770d2a34a114a11d99bac2e14",
+    "mtime": 1796034167.7837663,
+    "seen": 1796034183.034014,
+    "ast_hash": "a1a647205fa47abcc7bd64dc84a8a15a",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -474,9 +474,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1792781342.454975,
-    "seen": 1793773932.765571,
-    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "mtime": 1796034066.3747928,
+    "seen": 1796034183.0340207,
+    "ast_hash": "0022c6119b5c0b92930292bc3b9784c4",
     "semantic_hash": ""
   },
   "src/app/apple-icon.png": {
@@ -825,6 +825,12 @@
     "mtime": 1795438784.6969185,
     "seen": 1796032421.0541074,
     "ast_hash": "15cebc87cf91d2325c81151ab76c2ede",
+    "semantic_hash": ""
+  },
+  "ecosystem.config.js": {
+    "mtime": 1796033743.8513367,
+    "seen": 1796034183.0337014,
+    "ast_hash": "0c7a3edca8756dfb024a15dce20ee21e",
     "semantic_hash": ""
   }
 }

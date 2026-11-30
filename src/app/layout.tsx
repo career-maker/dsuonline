@@ -18,19 +18,13 @@ const fontMain = Plus_Jakarta_Sans({
   display: 'swap',
 });
 
-// Staging: block indexing. Flip to index/follow (and update public/robots.txt) before production launch.
+// Indexing follows ALLOW_INDEXING (see next.config.ts): unset = staging, noindex.
+const indexing = process.env.ALLOW_INDEXING === 'true';
+
 export const metadata: Metadata = {
-  robots: {
-    index: false,
-    follow: false,
-    noarchive: true,
-    nocache: true,
-    googleBot: {
-      index: false,
-      follow: false,
-      noimageindex: true,
-    },
-  },
+  robots: indexing
+    ? { index: true, follow: true }
+    : { index: false, follow: false, noarchive: true, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
   title: {
     default: 'DSU Online | UGC-Entitled Online Programs from Dayananda Sagar University',
     template: '%s | DSU Online',
