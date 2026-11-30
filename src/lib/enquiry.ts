@@ -1,6 +1,6 @@
-// Enquiry form: validation + submission. No enquiry backend exists yet (Strapi/CRM phase), so delivery is opt-in:
-// set NEXT_PUBLIC_ENQUIRY_ENDPOINT to a URL that accepts a JSON POST. Without it, submissions are NOT sent
-// and the UI says so instead of pretending the enquiry was delivered.
+// Enquiry form: validation + submission. Submissions POST to the app's own /api/enquiry route, which emails the
+// admissions team and the applicant (src/lib/mailer.ts). NEXT_PUBLIC_ENQUIRY_ENDPOINT overrides the URL (e.g. a CRM later).
+// If the server has no SMTP settings the route answers 503 and the UI says "Not sent yet" instead of pretending.
 
 export type EnquiryValues = { name: string; email: string; phone: string; otp: string; programme: string; state: string; city: string; message: string };
 export type EnquiryErrors = Partial<Record<keyof EnquiryValues, string>>;
@@ -34,8 +34,7 @@ export function validate(v: EnquiryValues, iso = 'in'): EnquiryErrors {
 }
 
 export async function submitEnquiry(v: EnquiryValues, signal?: AbortSignal): Promise<SubmitResult> {
-  const endpoint = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT;
-  if (!endpoint) return { status: 'unconfigured' };
+  const endpoint = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT || '/api/enquiry';
   try {
     const res = await fetch(endpoint, {
       method: 'POST',
@@ -43,6 +42,7 @@ export async function submitEnquiry(v: EnquiryValues, signal?: AbortSignal): Pro
       body: JSON.stringify({ ...v, name: v.name.trim(), email: v.email.trim(), phone: v.phone, source: location.pathname }),
       signal,
     });
+    if (res.status === 503) return { status: 'unconfigured' };
     if (!res.ok) return { status: 'error', message: 'The enquiry service did not accept your request. Please try again in a moment.' };
     return { status: 'sent' };
   } catch (err) {
