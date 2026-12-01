@@ -188,6 +188,7 @@ Inner-page scope (all sheet pages), Facts item, blog scope (all 135), asset down
 - About "Why choose DSU": one shared photo (first item's, about-why-1) for all points in WhyTabs; only caption text changes.
 
 ## NEXT STEPS
+- 2026-12-01: enquiry admin recipient changed to admissions@dsuonline.com in local `.env.local` only. The live server `.env.local` is NOT yet updated (SSH edit was blocked by permission mode); needs user approval, then `pm2 restart dsuonline --update-env`.
 - Send one real test enquiry on the live site (with the client's OK) and confirm admissions + both CC inboxes receive it.
 - Submit https://dsuonline.com/sitemap.xml in Google Search Console once DNS points to the new server. (do top item first when the user says "continue")
 - Done 2026-11-09: /international-learners REDESIGNED (not the client's layout): no pills/eyebrows/icon-card grids; hero map has plain-text stops + ruled continent legend; Why = sticky photo + ruled facts list; clocks = 24h rulers; programs = ruled rows; admissions = timeline; GSAP clip-reveal photos. Deployed version is still the older design until `python deploy.py` is run.
