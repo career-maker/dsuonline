@@ -46,7 +46,7 @@ sftp = ssh.open_sftp()
 
 print("==> Packaging project files for upload...")
 exclude_dirs = {'.git', 'node_modules', '.next', 'shots', 'design', 'video-production', '__pycache__'}
-exclude_files = {'.server.local', 'GIT-PUSH.local.md', 'tsconfig.tsbuildinfo'}
+exclude_files = {'.server.local', '.env.live.local','GIT-PUSH.local.md', 'tsconfig.tsbuildinfo'}
 
 import hashlib, json, time
 T0 = time.time()
