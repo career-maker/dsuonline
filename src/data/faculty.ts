@@ -29,7 +29,7 @@ export const realFaculty: RealFaculty[] = [
   {
     "name": "Dr. Vinitha G. Nair",
     "creds": "MBA, M.Com, Ph.D",
-    "role": "Associate Professor & Course Coordinator",
+    "role": "Associate Professor & Program Coordinator",
     "src": "/content/cd092316-Dr.-Vinita-Nair-v2.webp",
     "program": "MBA",
     "page": "/online-mba"
@@ -93,7 +93,7 @@ export const realFaculty: RealFaculty[] = [
   {
     "name": "Prof. Sayani Biswas",
     "creds": "B.Com, M.Com",
-    "role": "",
+    "role": "Assistant Professor and Course Coordinator",
     "src": "/content/45b9bc57-sayani-v2.png",
     "program": "BBA",
     "page": "/online-bba"
@@ -117,7 +117,7 @@ export const realFaculty: RealFaculty[] = [
   {
     "name": "Prof. Devika Rajan",
     "creds": "M.Sc(CS)",
-    "role": "",
+    "role": "Assistant Professor and Course Coordinator",
     "src": "/content/696375cf-Prof.-Devika-Rajan-v2.webp",
     "program": "BCA",
     "page": "/online-bca"
@@ -141,7 +141,7 @@ export const realFaculty: RealFaculty[] = [
   {
     "name": "Prof. Pradnya Kadam",
     "creds": "M.COM, SET, B.ED, LL.B., (Ph.D)",
-    "role": "",
+    "role": "Assistant Professor and Course Coordinator",
     "src": "/content/7d262705-Pradnya-v2.webp",
     "program": "B.Com",
     "page": "/online-bcom"

@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/About.tsx": {
-    "mtime": 1795070941.699301,
-    "seen": 1795071093.7795546,
-    "ast_hash": "776468ddd27ccfe3837a46c7e14049a7",
+    "mtime": 1796102536.3308284,
+    "seen": 1796102734.0852814,
+    "ast_hash": "6b91126a6485bf7fcd4852281bb789d7",
     "semantic_hash": ""
   },
   "src/components/sections/home/BlogSlider.tsx": {
@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "src/data/home.ts": {
-    "mtime": 1795432554.7071953,
-    "seen": 1795433079.1851768,
-    "ast_hash": "fc8fd438cd49bde1fafbcc4599d7d186",
+    "mtime": 1796102536.3308284,
+    "seen": 1796102734.0853457,
+    "ast_hash": "e0f70f2976206851face2158f5584a27",
     "semantic_hash": ""
   },
   "src/data/icon-sizes.ts": {
@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796102367.5018282,
-    "seen": 1796102386.0001903,
-    "ast_hash": "6ac67b7322558100f8bf19cc45474a10",
+    "mtime": 1796102719.6258068,
+    "seen": 1796102734.085405,
+    "ast_hash": "202a5f107351cc36b867ee7154e820e7",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -546,9 +546,9 @@
     "semantic_hash": ""
   },
   "src/data/faculty.ts": {
-    "mtime": 1795023954.8740497,
-    "seen": 1795024404.1677895,
-    "ast_hash": "41d59cdfb8bde6c80725d947380455ec",
+    "mtime": 1796102536.301828,
+    "seen": 1796102734.0853438,
+    "ast_hash": "04f9f2593cbbee0998445939cf0bd3ca",
     "semantic_hash": ""
   },
   "src/components/ui/avatar.tsx": {

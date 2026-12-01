@@ -87,10 +87,10 @@ export function AboutBand({ title, copy, left, right, href = '/about', cta = 'Kn
             {play && (
               <a
                 className={s.play}
-                href="https://www.youtube.com/@dsuonlineofficial"
+                href="https://youtu.be/3SehRLST_Uo?si=b-dbsIo86-Qfv1ui"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Explore DSU - watch the campus video"
+                aria-label="Explore DSU - watch the brand video"
               >
                 <svg className={s.ring} viewBox="0 0 118 118" aria-hidden="true">
                   <defs>
