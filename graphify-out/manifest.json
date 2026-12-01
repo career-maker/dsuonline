@@ -12,8 +12,8 @@
     "semantic_hash": ""
   },
   "next.config.ts": {
-    "mtime": 1796033743.6264112,
-    "seen": 1796034183.033712,
+    "mtime": 1796105309.5634224,
+    "seen": 1796105673.5102165,
     "ast_hash": "f6e06e61081f2b42e9c6283f20cfb384",
     "semantic_hash": ""
   },
@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796102992.264382,
-    "seen": 1796103000.4966962,
-    "ast_hash": "544a8ecfdb436deff24126f6b9ebdb4f",
+    "mtime": 1796105641.4142606,
+    "seen": 1796105673.5109522,
+    "ast_hash": "71335b1ebc7070644457488e6ea071de",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -837,6 +837,24 @@
     "mtime": 1796102021.8507273,
     "seen": 1796102386.0001674,
     "ast_hash": "b3d777b0782e17936e43d4ebb979e704",
+    "semantic_hash": ""
+  },
+  "src/data/redirects.ts": {
+    "mtime": 1796105309.5634224,
+    "seen": 1796105673.5108387,
+    "ast_hash": "1d3ac9d6194ce3a16ce8493bc9dfa7a0",
+    "semantic_hash": ""
+  },
+  "src/proxy.ts": {
+    "mtime": 1796105471.7024891,
+    "seen": 1796105673.5108976,
+    "ast_hash": "786b8292196f828674967a52195d21f0",
+    "semantic_hash": ""
+  },
+  "tools/check_redirects.py": {
+    "mtime": 1796105573.8074043,
+    "seen": 1796105673.5109074,
+    "ast_hash": "119aad76254610979679d667a01b720d",
     "semantic_hash": ""
   }
 }
