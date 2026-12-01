@@ -5,24 +5,8 @@ export const realFaculty: RealFaculty[] = [
   {
     "name": "Dr. Anupama G",
     "creds": "MBA, M.Phil, Ph.D, PGDCA",
-    "role": "Professor & Program Coordinator",
+    "role": "Professor & Director",
     "src": "/content/5977f2f2-Dr.anupama.g-v2.webp",
-    "program": "MBA",
-    "page": "/online-mba"
-  },
-  {
-    "name": "Dr. Richa Tiwari",
-    "creds": "B.A (Hons) MBA (MIS), M.A Economics, PGCOM (IIMN), Ph.D",
-    "role": "Professor & Course Coordinator",
-    "src": "/content/0a5d5e9e-Dr.richa-tiwari-v2.webp",
-    "program": "MBA",
-    "page": "/online-mba"
-  },
-  {
-    "name": "Prof. Rupasi M Krishnamurthy",
-    "creds": "M.Com, PG - IISC, (Ph.D)",
-    "role": "Assistant Professor & Course Coordinator",
-    "src": "/content/5cb8d9d7-prof_rupasi-v2.webp",
     "program": "MBA",
     "page": "/online-mba"
   },
@@ -35,10 +19,26 @@ export const realFaculty: RealFaculty[] = [
     "page": "/online-mba"
   },
   {
+    "name": "Dr. Richa Tiwari",
+    "creds": "B.A (Hons) MBA (MIS), M.A Economics, PGCOM (IIMN), Ph.D",
+    "role": "Professor & Course Coordinator",
+    "src": "/content/0a5d5e9e-Dr.richa-tiwari-v2.webp",
+    "program": "MBA",
+    "page": "/online-mba"
+  },
+  {
     "name": "Dr. S. Prabhakaran",
     "creds": "Ph.D",
     "role": "Assistant Professor & Course Coordinator",
     "src": "/content/fe7f050c-Dr-Prabhakaran-v2.webp",
+    "program": "MBA",
+    "page": "/online-mba"
+  },
+  {
+    "name": "Prof. Rupasi M Krishnamurthy",
+    "creds": "M.Com, PG - IISC, (Ph.D)",
+    "role": "Assistant Professor & Course Coordinator",
+    "src": "/content/5cb8d9d7-prof_rupasi-v2.webp",
     "program": "MBA",
     "page": "/online-mba"
   },

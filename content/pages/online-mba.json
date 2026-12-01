@@ -1241,7 +1241,7 @@
   },
   {
    "t": "p",
-   "x": "Professor & Program Coordinator"
+   "x": "Professor & Director"
   },
   {
    "t": "img",
@@ -1249,44 +1249,6 @@
    "alt": "Dr. Anupama G",
    "w": 317,
    "h": 475
-  },
-  {
-   "t": "h3",
-   "x": "Dr. RICHA TIWARI"
-  },
-  {
-   "t": "p",
-   "x": "B.A (Hons) MBA (MIS), M.A Economics, PGCOM (IIMN), Ph.D"
-  },
-  {
-   "t": "p",
-   "x": "Professor & Course Coordinator"
-  },
-  {
-   "t": "img",
-   "src": "/content/0a5d5e9e-Dr.richa-tiwari-v2.webp",
-   "alt": "Dr. Richa Tiwari",
-   "w": 284,
-   "h": 398
-  },
-  {
-   "t": "h3",
-   "x": "Prof. Rupasi M Krishnamurthy"
-  },
-  {
-   "t": "p",
-   "x": "M.Com, PG - IISC, (Ph.D)"
-  },
-  {
-   "t": "p",
-   "x": "Assistant Professor & Course Coordinator"
-  },
-  {
-   "t": "img",
-   "src": "/content/5cb8d9d7-prof_rupasi-v2.webp",
-   "alt": "Prof. Rupasi M Krishnamurthy",
-   "w": 2026,
-   "h": 4032
   },
   {
    "t": "h3",
@@ -1309,6 +1271,25 @@
   },
   {
    "t": "h3",
+   "x": "Dr. RICHA TIWARI"
+  },
+  {
+   "t": "p",
+   "x": "B.A (Hons) MBA (MIS), M.A Economics, PGCOM (IIMN), Ph.D"
+  },
+  {
+   "t": "p",
+   "x": "Professor & Course Coordinator"
+  },
+  {
+   "t": "img",
+   "src": "/content/0a5d5e9e-Dr.richa-tiwari-v2.webp",
+   "alt": "Dr. Richa Tiwari",
+   "w": 284,
+   "h": 398
+  },
+  {
+   "t": "h3",
    "x": "Dr. S. Prabhakaran"
   },
   {
@@ -1324,6 +1305,25 @@
    "src": "/content/fe7f050c-Dr-Prabhakaran-v2.webp",
    "alt": "Dr Prabhakaran",
    "w": 2268,
+   "h": 4032
+  },
+  {
+   "t": "h3",
+   "x": "Prof. Rupasi M Krishnamurthy"
+  },
+  {
+   "t": "p",
+   "x": "M.Com, PG - IISC, (Ph.D)"
+  },
+  {
+   "t": "p",
+   "x": "Assistant Professor & Course Coordinator"
+  },
+  {
+   "t": "img",
+   "src": "/content/5cb8d9d7-prof_rupasi-v2.webp",
+   "alt": "Prof. Rupasi M Krishnamurthy",
+   "w": 2026,
    "h": 4032
   },
   {
