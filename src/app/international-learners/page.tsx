@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLink } from '@/components/ui/ArrowLink';
@@ -14,10 +15,11 @@ import { site } from '@/data/site';
 import { programs } from '@/data/programs';
 import s from '@/components/international/International.module.scss';
 
-export const metadata: Metadata = {
-  title: 'International Learners',
-  description: 'Earn a UGC-entitled degree from Dayananda Sagar University, 100% online, from anywhere in the world.',
-};
+export const metadata: Metadata = pageMeta(
+  'International Learners',
+  'Earn a UGC-entitled degree from Dayananda Sagar University, 100% online, from anywhere in the world.',
+  '/international-learners',
+);
 
 const img = (n: string) => `/images/international/${n}.webp`;
 const tints = ['cyan', 'sky', 'violet', 'blue'];

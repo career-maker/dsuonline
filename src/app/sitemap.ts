@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { allPageSegments, BLOGS_PER_PAGE, loadBlogs } from '@/lib/content';
-
-const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dsuonline.com').replace(/\/$/, '');
+import { SITE_URL as base } from '@/lib/seo';
 
 /** Served at /sitemap.xml: every route the app pre-renders (pages, blog index + pages, posts). */
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -1,14 +1,12 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import { InnerHero } from '@/components/inner/InnerPage';
 import { programs, specializationHref } from '@/data/programs';
 import { loadBlogs } from '@/lib/content';
 import s from './sitemap.module.scss';
 
-export const metadata: Metadata = {
-  title: 'Sitemap',
-  description: 'Every page of Dayananda Sagar University Online in one place.',
-};
+export const metadata: Metadata = pageMeta('Sitemap', 'Every page of Dayananda Sagar University Online in one place.', '/sitemap');
 
 const groups = [
   {

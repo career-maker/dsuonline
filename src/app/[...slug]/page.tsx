@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { pageMeta } from '@/lib/seo';
 import { BlogIndex, BlogPost } from '@/components/inner/Blog';
 import type { Crumb } from '@/components/inner/InnerPage';
 import { ContentPage } from '@/components/inner/Page';
@@ -84,8 +85,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const r = resolve(slug);
   if (!r) return {};
-  if (r.kind === 'blogIndex') return { title: 'Blogs', description: 'Latest blogs and insights from DSU Online.' };
-  return { title: r.data.title, description: r.data.description || undefined };
+  const path = `/${slug.join('/')}`;
+  if (r.kind === 'blogIndex') return pageMeta('Blogs', 'Latest blogs and insights from DSU Online.', path);
+  return pageMeta(r.data.title, r.data.description || undefined, path);
 }
 
 export default async function InnerRoute({ params }: { params: Promise<Params> }) {

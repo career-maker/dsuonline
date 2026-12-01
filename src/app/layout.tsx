@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta, SITE_URL } from '@/lib/seo';
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import { Preloader } from '@/components/layout/Preloader';
 import { TitleReveal } from '@/components/layout/TitleReveal';
@@ -21,16 +22,17 @@ const fontMain = Plus_Jakarta_Sans({
 // Indexing follows ALLOW_INDEXING (see next.config.ts): unset = staging, noindex.
 const indexing = process.env.ALLOW_INDEXING === 'true';
 
+const HOME_TITLE = 'DSU Online | UGC-Entitled Online Programs from Dayananda Sagar University';
+const HOME_DESC = 'Earn a UGC-entitled online MBA, MCA, BBA, BCA or B.Com from Dayananda Sagar University. Learn anytime, anywhere at your own pace.';
+
+// Home SEO lives here (canonical '/', Open Graph); every other route sets its own via pageMeta().
 export const metadata: Metadata = {
+  ...pageMeta(HOME_TITLE, HOME_DESC, '/'),
+  metadataBase: new URL(SITE_URL),
   robots: indexing
     ? { index: true, follow: true }
     : { index: false, follow: false, noarchive: true, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
-  title: {
-    default: 'DSU Online | UGC-Entitled Online Programs from Dayananda Sagar University',
-    template: '%s | DSU Online',
-  },
-  description:
-    'Earn a UGC-entitled online MBA, MCA, BBA, BCA or B.Com from Dayananda Sagar University. Learn anytime, anywhere at your own pace.',
+  title: { default: HOME_TITLE, template: '%s | DSU Online' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,4 +1,4 @@
-// Enquiry form: validation + submission. Submissions POST to the app's own /api/enquiry route, which emails the
+// Enquiry form: validation + submission. Submissions POST to the app's own /forms/enquiry route, which emails the
 // admissions team and the applicant (src/lib/mailer.ts). NEXT_PUBLIC_ENQUIRY_ENDPOINT overrides the URL (e.g. a CRM later).
 // If the server has no SMTP settings the route answers 503 and the UI says "Not sent yet" instead of pretending.
 
@@ -33,7 +33,7 @@ export function validate(v: EnquiryValues, iso = 'in'): EnquiryErrors {
 }
 
 export async function submitEnquiry(v: EnquiryValues, signal?: AbortSignal): Promise<SubmitResult> {
-  const endpoint = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT || '/api/enquiry';
+  const endpoint = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT || '/forms/enquiry';
   try {
     const res = await fetch(endpoint, {
       method: 'POST',

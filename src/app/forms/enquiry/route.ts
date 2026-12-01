@@ -1,4 +1,4 @@
-// POST /api/enquiry: emails the admissions team and sends the applicant a thank-you mail (src/lib/mailer.ts).
+// POST /forms/enquiry (not under /api: live nginx proxies /api/* to Strapi): emails the admissions team and sends the applicant a thank-you mail (src/lib/mailer.ts).
 import { mailConfigured, sendEnquiryMails, type Enquiry } from '@/lib/mailer';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
