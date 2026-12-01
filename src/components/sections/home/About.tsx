@@ -87,7 +87,7 @@ export function AboutBand({ title, copy, left, right, href = '/about', cta = 'Kn
             {play && (
               <a
                 className={s.play}
-                href="https://youtu.be/3SehRLST_Uo?si=b-dbsIo86-Qfv1ui"
+                href="https://www.youtube.com/watch?v=3SehRLST_Uo"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Explore DSU - watch the brand video"
