@@ -1,7 +1,7 @@
 # Graph Report - dsu online  (2026-12-01)
 
 ## Corpus Check
-- 141 files · ~92,073 words
+- 141 files · ~92,149 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 57 file(s) not represented in the graph (top: .scss 54, (none) 2, .ico 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `18bd1c6f`
+- Built from commit: `945def40`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

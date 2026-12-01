@@ -191,6 +191,8 @@ Inner-page scope (all sheet pages), Facts item, blog scope (all 135), asset down
 - 2026-12-01: LIVE (production) server is separate from beta `intersmarthosting`. Connection details in gitignored `.env.live.local`; app in `/home/dsuonline/web/dsu-online-website`, PM2 `dsuonline`, port 3001, env in `.env.production`. `deploy.py` targets BETA only.
 - 2026-12-01: live `ENQUIRY_ADMIN_TO` set to admissions@dsuonline.com and app restarted (HTTP 200); backup `~/env.production.bak-2026-12-01`. Live src/content/public matched local, so no code upload. Send a test enquiry (with client OK) to confirm delivery.
 - Beta server `.env.local` still has the old recipient (change only if the user asks).
+- 2026-12-01: image size list for university photo replacement in `docs/DSU-Online-Image-Sizes.pdf` (497 images, measured on live). Awaiting WebP files; then swap and update references.
+- 2026-12-01: local `npm run build` crashed during static generation (worker exit 3221226505); cause not investigated.
 - Send one real test enquiry on the live site (with the client's OK) and confirm admissions + both CC inboxes receive it.
 - Submit https://dsuonline.com/sitemap.xml in Google Search Console once DNS points to the new server. (do top item first when the user says "continue")
 - Done 2026-11-09: /international-learners REDESIGNED (not the client's layout): no pills/eyebrows/icon-card grids; hero map has plain-text stops + ruled continent legend; Why = sticky photo + ruled facts list; clocks = 24h rulers; programs = ruled rows; admissions = timeline; GSAP clip-reveal photos. Deployed version is still the older design until `python deploy.py` is run.
