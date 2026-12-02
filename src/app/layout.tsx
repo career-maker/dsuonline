@@ -40,6 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={fontMain.variable} suppressHydrationWarning>
       <head>
         <script
+          // Google Tag Manager
+          dangerouslySetInnerHTML={{
+            __html: "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-T6T6WRRW');",
+          }}
+        />
+        <script
           // first-load preloader: min 1s, hide on load, failsafe 5.3s; skipped for reduced motion; absent without JS
           dangerouslySetInnerHTML={{
             __html: "(function(d){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var h=d.documentElement,t=Date.now(),f;h.classList.add('is-loading');function o(){if(f)return;f=1;h.classList.add('is-leaving');setTimeout(function(){h.classList.remove('is-loading','is-leaving')},500)}function g(){setTimeout(o,Math.max(0,1000-(Date.now()-t)))}d.readyState=='complete'?g():addEventListener('load',g);setTimeout(o,5300)})(document)",
@@ -47,6 +53,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-T6T6WRRW"
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+          />
+        </noscript>
         <Preloader />
         <SmoothScroll />
         <FactsDrawer />
