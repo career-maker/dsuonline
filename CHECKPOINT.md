@@ -358,3 +358,5 @@ Zip photos (public/images/inner/*): about-why tabs (9), /about quality+FAQ photo
 - Footer: specialization links now identical to Quick Links items (u(16)/u(22) desktop, px(18)/px(24) below).
 
 - 2026-12-02: ENQUIRY_ADMIN_CC on LIVE (.env.production, pm2 restarted, backup .env.production.bak) and local now 4 addresses: support@intersmart.in, abhiram@intersmart.in, Ambareeshams@dsu.edu.in, abbas@dsu.edu.in. Config only, no code change. Not tested with a real enquiry.
+
+- 2026-12-02: support@intersmart.in + abhiram@intersmart.in moved to BCC (new env ENQUIRY_ADMIN_BCC, mailer.ts bcc). CC = Ambareeshams@dsu.edu.in, abbas@dsu.edu.in. Deployed to LIVE (uploaded mailer.ts, build, pm2 restart; HTTP 200). Beta NOT updated (beta env/code still old). No real enquiry sent.

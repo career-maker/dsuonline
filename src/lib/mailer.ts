@@ -1,6 +1,7 @@
 // Server-only: enquiry emails over SMTP (Google Workspace). Credentials come from env vars set on the server
 // (.env.local there, never committed): SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, ENQUIRY_ADMIN_TO,
-// optional ENQUIRY_ADMIN_CC (comma-separated addresses copied on the admin mail only, never on the applicant's mail).
+// optional ENQUIRY_ADMIN_CC (comma-separated addresses copied on the admin mail only, never on the applicant's mail),
+// optional ENQUIRY_ADMIN_BCC (same, hidden recipients).
 import path from 'node:path';
 import nodemailer, { type Transporter } from 'nodemailer';
 import { programs } from '@/data/programs';
@@ -90,7 +91,7 @@ export async function sendEnquiryMails(e: Enquiry) {
   const t = getTransport();
   const from = { name: 'DSU Online', address: process.env.SMTP_USER! };
   const admin = adminMail(e, new Date());
-  await t.sendMail({ from, to: process.env.ENQUIRY_ADMIN_TO, cc: process.env.ENQUIRY_ADMIN_CC || undefined, replyTo: { name: e.name, address: e.email }, ...admin, attachments: [logo()] });
+  await t.sendMail({ from, to: process.env.ENQUIRY_ADMIN_TO, cc: process.env.ENQUIRY_ADMIN_CC || undefined, bcc: process.env.ENQUIRY_ADMIN_BCC || undefined, replyTo: { name: e.name, address: e.email }, ...admin, attachments: [logo()] });
   const user = userMail(e);
   await t.sendMail({ from, to: { name: e.name, address: e.email }, ...user, attachments: [logo()] }).catch((err: Error) => console.error('[enquiry] thank-you mail failed:', err?.message));
 }

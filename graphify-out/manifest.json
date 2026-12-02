@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796195481.840235,
-    "seen": 1796195503.6626713,
-    "ast_hash": "647736050be3512acd5a94527d5b9840",
+    "mtime": 1796196062.5279946,
+    "seen": 1796196078.4569361,
+    "ast_hash": "e46dc9cdd396ab718d1331e99b7d11dc",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -474,9 +474,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796101946.7922697,
-    "seen": 1796102386.0001967,
-    "ast_hash": "8d9f02ce2083b81970aaf05e03a21ef2",
+    "mtime": 1796196005.6377256,
+    "seen": 1796196078.456944,
+    "ast_hash": "d4260378c1b45b594a5640cf33dfab6d",
     "semantic_hash": ""
   },
   "src/app/apple-icon.png": {
@@ -810,9 +810,9 @@
     "semantic_hash": ""
   },
   "src/lib/mailer.ts": {
-    "mtime": 1796101943.5324526,
-    "seen": 1796102386.0001655,
-    "ast_hash": "bef50bca07ae92d562e309eac330c938",
+    "mtime": 1796196005.634748,
+    "seen": 1796196078.4569016,
+    "ast_hash": "bc1dd75624817c1db09a962e6b64a5c0",
     "semantic_hash": ""
   },
   "tools/type_remap.py": {

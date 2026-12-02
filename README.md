@@ -19,6 +19,7 @@ The full deployment guide is `DEPLOYMENT-GUIDE.pdf` in the handover package. Sho
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | Mail account that sends enquiry emails (port 465 = SSL, 587 = STARTTLS) |
 | `ENQUIRY_ADMIN_TO` | Inbox that receives new enquiries (comma-separate several addresses) |
 | `ENQUIRY_ADMIN_CC` | Optional: addresses copied on each new-enquiry mail (comma-separated) |
+| `ENQUIRY_ADMIN_BCC` | Optional: addresses blind-copied on each new-enquiry mail (comma-separated) |
 | `NEXT_PUBLIC_SITE_URL` | Public URL of the site, used in the sitemap and robots.txt |
 | `ALLOW_INDEXING` | `true` on the live site so search engines can index it; leave unset on a staging copy |
 
