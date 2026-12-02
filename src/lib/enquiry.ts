@@ -43,6 +43,7 @@ export async function submitEnquiry(v: EnquiryValues, signal?: AbortSignal): Pro
     });
     if (res.status === 503) return { status: 'unconfigured' };
     if (!res.ok) return { status: 'error', message: 'The enquiry service did not accept your request. Please try again in a moment.' };
+    location.href = '/thank-you'; // every form routes through here, so one redirect covers them all
     return { status: 'sent' };
   } catch (err) {
     if ((err as Error).name === 'AbortError') return { status: 'error', message: 'Request cancelled.' };
