@@ -1,0 +1,89 @@
+@use 'tokens' as *;
+@use 'mixins' as *;
+
+.wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 140px $gutter 80px;
+  overflow: hidden;
+  background: #0b1f4d url('/images/hero/hero-bg.webp') center / cover;
+  isolation: isolate;
+
+  // client mock-up uses a magenta wash; ours stays on the client blue palette
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: linear-gradient(90deg, rgba(11, 31, 77, 0.96) 0%, rgba(29, 91, 216, 0.82) 45%, rgba(79, 163, 255, 0.45) 100%);
+  }
+}
+
+.student {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  width: auto;
+  height: min(88%, 760px);
+  max-width: 48%;
+  object-fit: contain;
+  object-position: right bottom;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 520px);
+  padding: 36px 32px 40px;
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(11, 31, 77, 0.35);
+  text-align: center;
+
+  svg {
+    width: 96px;
+    height: auto;
+  }
+
+  h1 {
+    margin: 0;
+    color: #0b1f4d;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  p {
+    margin: 0;
+    color: #1f2a44;
+    font-size: var(--t-lead);
+    line-height: 1.5;
+  }
+}
+
+.btn {
+  @include btn-gradient;
+  margin-top: 14px;
+}
+
+@media (max-width: 899px) {
+  .wrap {
+    align-items: start;
+    padding-top: 120px;
+  }
+
+  .student {
+    height: 46%;
+    max-width: 80%;
+    opacity: 0.9;
+  }
+
+  .card {
+    margin-bottom: 38%;
+  }
+}
