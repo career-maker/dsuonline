@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 06:34:30 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+link: </_next/static/media/d3f2d9202380d8b5-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+x-powered-by: Next.js
+Cache-Control: private, max-age=14400, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+strict-transport-security: max-age=31536000
+Age: 38432
+last-modified: Tue, 01 Dec 2026 19:53:57 GMT
+cf-cache-status: HIT
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Jqxsgies%2FH3XWqFvPtNiZmenFfD7921lo7103Yhu0FUudyzVwaz9hwIB7Ujk6nFBAXykDUy5p76xdAGxFqEJctlHbbodEgA7NMHRwegc%2BuaLsieSnSlbvOS0R4nVmo8c"}]}
+CF-RAY: a6384e640dd52a72-SIN
+
