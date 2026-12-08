@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Page.tsx": {
-    "mtime": 1796717861.359241,
-    "seen": 1796717962.7809134,
-    "ast_hash": "e25becd57036166521f3fdb90e38d260",
+    "mtime": 1796718671.4877794,
+    "seen": 1796718924.6159492,
+    "ast_hash": "1299ff22c2daecb810b78a99b5043de0",
     "semantic_hash": ""
   },
   "src/components/inner/PayOptions.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796717786.580241,
-    "seen": 1796717962.7811174,
-    "ast_hash": "92aae48f3576028f54684e70e3a9afdd",
+    "mtime": 1796717963.3259618,
+    "seen": 1796718924.6161652,
+    "ast_hash": "589dab7fee1e189247350ef8acf1690e",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -519,12 +519,6 @@
     "mtime": 1794560960.5834343,
     "seen": 1794561080.1609707,
     "ast_hash": "5254c620958633da892508e772a2353d",
-    "semantic_hash": ""
-  },
-  "src/components/inner/ElectiveCombinator.tsx": {
-    "mtime": 1795505036.6488059,
-    "seen": 1796032421.0538023,
-    "ast_hash": "1d7d790adb149343c816303b47c0bb22",
     "semantic_hash": ""
   },
   "src/components/inner/FeeTable.tsx": {
@@ -636,15 +630,15 @@
     "semantic_hash": ""
   },
   "src/components/inner/ProgramHero.tsx": {
-    "mtime": 1795502028.6797898,
-    "seen": 1796032421.0538766,
-    "ast_hash": "2695c9b7f8c9ffa732ae6381c8caf8b2",
+    "mtime": 1796718671.4687097,
+    "seen": 1796718924.615972,
+    "ast_hash": "a77f3b524dc19e7450d1282369d7d930",
     "semantic_hash": ""
   },
   "src/components/inner/ProgramAdvantage.tsx": {
-    "mtime": 1795508706.5330987,
-    "seen": 1796032421.0538583,
-    "ast_hash": "524543e3fa7eb4991d54a374c87ecc28",
+    "mtime": 1796718681.213377,
+    "seen": 1796718924.6159565,
+    "ast_hash": "70a7b80cf2898d6fc61431c1d8ba6246",
     "semantic_hash": ""
   },
   "src/data/programme-advantage.ts": {
@@ -666,9 +660,9 @@
     "semantic_hash": ""
   },
   "src/data/programme-architect.ts": {
-    "mtime": 1796713071.44956,
-    "seen": 1796713687.506778,
-    "ast_hash": "ec7988ae7ae426d9f1dcda8419cc27b7",
+    "mtime": 1796718681.3409846,
+    "seen": 1796718924.6161132,
+    "ast_hash": "c4d159842924c6c70c43cd61b37ab27e",
     "semantic_hash": ""
   },
   "src/components/inner/ProgramFees.tsx": {

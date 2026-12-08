@@ -1274,7 +1274,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
           tiles: [
             { value: '100%', label: 'Online learning' },
             ...(feeN ? [{ value: `\u20B9${feeN.toLocaleString('en-IN')}`, label: 'Total programme fees' }] : []),
-            ...(nElec ? [{ value: String(nElec), label: 'In-demand electives' }] : []),
+            ...(nElec && slug !== 'online-mca' ? [{ value: String(nElec), label: 'In-demand electives' }] : []),
             { value: 'Live + Recorded', label: 'Learning sessions' },
           ],
         }}

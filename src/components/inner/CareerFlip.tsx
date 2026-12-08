@@ -66,7 +66,6 @@ export function CareerFlip({ careers, industries, industriesTitle = 'Industries'
                       <li key={x.title} title={x.text || undefined}>{x.title}</li>
                     ))}
                   </ul>
-                  <span className={s.hint}>Tap to flip back</span>
                 </div>
               </div>
             </div>

@@ -6,6 +6,7 @@ import { TitleReveal } from '@/components/layout/TitleReveal';
 import { NavProgress } from '@/components/layout/NavProgress';
 import { FactsDrawer } from '@/components/layout/FactsDrawer';
 import { SmoothScroll } from '@/components/layout/SmoothScroll';
+import { NewTabLinks } from '@/components/layout/NewTabLinks';
 import { EnquiryProvider } from '@/components/layout/EnquiryProvider';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </noscript>
         <Preloader />
         <SmoothScroll />
+        <NewTabLinks />
         <FactsDrawer />
         <TitleReveal />
         <NavProgress />
