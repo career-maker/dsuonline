@@ -4,7 +4,7 @@
 // Learner stories: quote mark + controls on the left, a looping marquee of quote bubbles on the right
 .root {
   display: grid;
-  grid-template-columns: clamp(200px, #{u(300)}, 320px) minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr); // first column hugs the quote mark: no empty gap before the first card
   align-items: start;
   gap: clamp(16px, #{u(40)}, 48px);
   letter-spacing: -0.0175em;
