@@ -286,7 +286,8 @@ export function Header() {
             </span>
           </a>
           <a href={site.learnerLogin} className={s.login} target="_blank" rel="noopener noreferrer">
-            <Image className={s.ico} src="/icons/hdr-user.png" alt="" width={25} height={25} /> Learner Login
+            <Image className={s.ico} src="/icons/hdr-user.png" alt="" width={25} height={25} />
+            <span className={s.loginTxt}>Learner Login</span>
           </a>
           <button
             type="button"
