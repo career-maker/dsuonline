@@ -81,7 +81,7 @@ export function EnquiryModal({ onClose, widgetId = POPUP_WIDGET, heading, blurb 
         </aside>
 
         <div className={s.pane}>
-          <NpfWidget widgetId={widgetId} height="430px" />
+          <NpfWidget widgetId={widgetId} height={heading ? '300px' : '400px'} />
         </div>
       </div>
     </div>

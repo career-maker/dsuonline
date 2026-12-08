@@ -1,5 +1,6 @@
-/** NoPaperForms popup widget per programme: the brochure is released after the lead form (client codes). MBA's code has not been supplied yet, so it uses the general enquiry widget. */
+/** NoPaperForms popup widget per programme: the brochure is released after the lead form (client codes). */
 export const brochureWidget: Record<string, string> = {
+  mba: 'adf1461261a772b352f3697ddb1ebdc6',
   mca: 'dfa31b2438d23a324dcb57381bd646aa',
   bba: '2db7d1c134a4e485999ccb9442bc6724',
   bca: '4f2b222c277b2eb8cc2c069555c249f6',
