@@ -173,8 +173,9 @@ $w: clamp(40px, #{u(54)}, 54px);
     }
   }
 
+  // no sticky call button on desktop (kept on phones/tablets below)
   .call {
-    margin-top: u(15);
+    display: none;
   }
 }
 
