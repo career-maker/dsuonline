@@ -1,0 +1,132 @@
+{
+ "title": "Refund Policy | DSU Online",
+ "description": "Refund eligibility, schedule, non-refundable fees and the procedure to request a refund at Dayananda Sagar University – Online.",
+ "blocks": [
+  {
+   "t": "h1",
+   "x": "Refund Policy"
+  },
+  {
+   "t": "p",
+   "x": "At Dayananda Sagar University – Online, we uphold transparency and fairness in our financial dealings with students."
+  },
+  {
+   "t": "h2",
+   "x": "Overview"
+  },
+  {
+   "t": "p",
+   "x": "This Refund Policy is designed to clearly communicate the terms, conditions, and procedures related to the refund of fees paid by students for admission to our programs. The policy is in alignment with the guidelines issued by the University Grants Commission (UGC)."
+  },
+  {
+   "t": "h2",
+   "x": "Refund Eligibility and Schedule"
+  },
+  {
+   "t": "p",
+   "x": "Refunds will be calculated based on the timing of the cancellation request relative to the program start date, as detailed below:"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "Category",
+     "Percentage of Refund of Fees*",
+     "Point of Time When Notice of Withdrawal Received"
+    ],
+    [
+     "1",
+     "100%",
+     "15 days or more before the formally notified last date of admission"
+    ],
+    [
+     "2",
+     "90%",
+     "Less than 15 days before the formally notified last date of admission"
+    ],
+    [
+     "3",
+     "80%",
+     "15 days or less after the formally notified last date of admission"
+    ],
+    [
+     "4",
+     "50%",
+     "30 days or less, but more than 15 days after formally notified last date of admission"
+    ],
+    [
+     "5",
+     "0%",
+     "More than 30 days after formally notified last date of admission"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "* Refund percentages are calculated on eligible fees only, excluding non-refundable components."
+  },
+  {
+   "t": "h2",
+   "x": "Non-Refundable Fees"
+  },
+  {
+   "t": "p",
+   "x": "The following fees are strictly non-refundable under any circumstances:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Application / Registration fee",
+    "One time Processing Fee"
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Procedure for Requesting a Refund"
+  },
+  {
+   "t": "p",
+   "x": "Submit a written refund request via e-mail : helpdesk@dsuonline.com"
+  },
+  {
+   "t": "p",
+   "x": "Include the following details:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Student Name",
+    "Application Number / USN",
+    "Program Name",
+    "Date of Admission",
+    "Reason for cancellation/refund request",
+    "Bank details or payment details for refund processing"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Attach any supporting documents."
+  },
+  {
+   "t": "p",
+   "x": "The refund request will be acknowledged within 5 working days."
+  },
+  {
+   "t": "h2",
+   "x": "Contact Information"
+  },
+  {
+   "t": "p",
+   "x": "For any queries or assistance related to the refund policy, please contact:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "helpdesk@dsuonline.com",
+    "+91 98801 48004",
+    "dsuonline.com"
+   ]
+  }
+ ],
+ "url": "https://old.dsuonline.com/refund-policy"
+}

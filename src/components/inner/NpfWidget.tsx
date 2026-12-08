@@ -1,11 +1,13 @@
 'use client';
 
 import { useEffect } from 'react';
+import s from './NpfWidget.module.scss';
 
 const SRC = 'https://nq9rxwz9dw.in6.widgets.nopaperforms.com/vemwgts.js';
+const REFER_WIDGET = 'ebe102b81013e2f83e717127f8908b2b';
 
 /** NoPaperForms lead-form widget (code supplied by the client). The vendor script fills every .npf_wgts div it finds on load. */
-export function NpfWidget() {
+export function NpfWidget({ widgetId = REFER_WIDGET, height = '400px', card }: { widgetId?: string; height?: string; card?: boolean }) {
   useEffect(() => {
     const s = document.createElement('script');
     s.type = 'text/javascript';
@@ -16,5 +18,6 @@ export function NpfWidget() {
       s.remove();
     };
   }, []);
-  return <div className="npf_wgts" data-height="400px" data-w="ebe102b81013e2f83e717127f8908b2b" />;
+  const box = <div className="npf_wgts" data-height={height} data-w={widgetId} />;
+  return card ? <div className={s.card}>{box}</div> : box;
 }

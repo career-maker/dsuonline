@@ -40,6 +40,7 @@ const groups = [
     title: 'Legal',
     links: [
       { label: 'Privacy Policy', href: '/privacy-policy' },
+      { label: 'Refund Policy', href: '/refund-policy' },
       { label: 'Terms & Conditions', href: '/privacy-policy#dnd-terms-and-conditions' },
       { label: 'Sitemap', href: '/sitemap' },
     ],

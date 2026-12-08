@@ -75,6 +75,14 @@ export const realFaculty: RealFaculty[] = [
     "page": "/online-mca"
   },
   {
+    "name": "Prof. Sushma Hiremath",
+    "creds": "MCA",
+    "role": "Assistant Professor & Course Coordinator",
+    "src": "",
+    "program": "MCA",
+    "page": "/online-mca"
+  },
+  {
     "name": "Dr. Sudha N",
     "creds": "MBA, Ph.D",
     "role": "Assistant Professor and Program Coordinator",
@@ -100,7 +108,7 @@ export const realFaculty: RealFaculty[] = [
   },
   {
     "name": "Prof. Apoorva K A",
-    "creds": "B.E., M.E., PGDDE, (Ph.D)",
+    "creds": "B.E., M.E., MADE, (Ph.D)",
     "role": "Assistant Professor and Program Coordinator",
     "src": "/content/4b9c90f1-Dr.apoorva.ka-v2.webp",
     "program": "BCA",

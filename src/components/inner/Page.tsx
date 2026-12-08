@@ -26,7 +26,6 @@ import { ProgramFees } from './ProgramFees';
 import { ProgramCurriculum } from './ProgramCurriculum';
 import { ProgramLearning } from './ProgramLearning';
 import { ProgramEligibility } from './ProgramEligibility';
-import { ProgramGuidance } from './ProgramGuidance';
 import { CertFlip } from './CertFlip';
 import { ProgramCertificate } from './ProgramCertificate';
 import { faqFor } from '@/data/programme-faq';
@@ -453,7 +452,7 @@ function ReferPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
   void prog;
   return (
     <>
-      <InnerHero banner={3} aside={<NpfWidget />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
+      <InnerHero banner={3} aside={<NpfWidget height="540px" card />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
       {logos.length > 0 && (
         <Sec tone="white" center compact>
           <LogoWall imgs={logos} />
@@ -491,6 +490,27 @@ function LegalPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
             <li key={it}>{it}</li>
           ))}
         </ul>
+      ) : b.t === 'table' ? (
+        <div key={i} className={s.legalTableWrap}>
+          <table className={s.legalTable}>
+            <thead>
+              <tr>
+                {b.rows[0].map((c) => (
+                  <th key={c}>{c}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {b.rows.slice(1).map((r) => (
+                <tr key={r.join('|')}>
+                  {r.map((c, j) => (
+                    <td key={j}>{c}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       ) : null,
     );
   return (
@@ -572,7 +592,7 @@ function programTestimonials(slug: string) {
 
 export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts = false }: Props) {
   const blocks = swapPhotos(cleanBlocks(raw), slug);
-  if (slug === 'privacy-policy') return <LegalPage blocks={blocks} crumbs={crumbs} />;
+  if (slug === 'privacy-policy' || slug === 'refund-policy') return <LegalPage blocks={blocks} crumbs={crumbs} />;
   if (slug === 'refer') return <ReferPage blocks={blocks} crumbs={crumbs} />;
   const st = structure(blocks);
   const heroPs = st.hero.filter(isP);
@@ -929,14 +949,6 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
           </Sec>,
         );
       }
-      // programme pages: personalised admission guidance right under the fee table (client 2026-11-24; EMI calculator removed from every programme page)
-      if (programLinks) {
-        nodes.push(
-          <Sec key={`${key}-guidance`} tone="white" compact id="admission-guidance">
-            <ProgramGuidance name={progShortName} code={slug.replace(/^online-/, '')} degree={/^(mba|mca)$/.test(slug.replace(/^online-/, '')) ? "Master's degree" : "Bachelor's degree"} dual={dualOn(slug) && !!facts?.find((f) => /^elective$/i.test(f.label)) && !!dualCopy[slug]} />
-          </Sec>,
-        );
-      }
       // (programme pages: "Career Path" + "Industries" under the fee block are shown after the testimonials, see careerNode)
       continue;
     }
@@ -1255,6 +1267,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
     withFacts && crumbs.length < 3 && progShort && dur ? (
       <ProgramHero
         code={slug.split('/')[0].replace(/^online-/, '')}
+        crumbs={crumbs}
         bgSrc={BANNERS[slug]}
         bgMobileSrc={BANNERS_MOBILE[slug]}
         bgIndex={[...slug].reduce((n, c) => n + c.charCodeAt(0), 0)}
@@ -1290,9 +1303,10 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
     isSpec && specProg && dur ? (
       <ProgramHero
         code={slug.split('/')[0].replace(/^online-/, '')}
+        crumbs={crumbs}
         eyebrow={preEyebrow ?? 'Your next chapter starts here'}
         lines={[`Online ${specProg}`, 'Program']}
-        grow="Specialise in"
+        grow=""
         reverse
         name={specName}
         closing=""

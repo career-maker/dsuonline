@@ -85,7 +85,7 @@ export function Footer() {
         <div className={s.barInner}>
           <p>Copyright © 2026 DSU. All Rights Reserved</p>
           <p>
-            <Link prefetch={false} href="/privacy-policy">Privacy Policy</Link> | <Link prefetch={false} href="/privacy-policy#dnd-terms-and-conditions">Terms &amp; Conditions</Link> | <Link prefetch={false} href="/sitemap">Sitemap</Link>
+            <Link prefetch={false} href="/privacy-policy">Privacy Policy</Link> | <Link prefetch={false} href="/refund-policy">Refund Policy</Link> | <Link prefetch={false} href="/privacy-policy#dnd-terms-and-conditions">Terms &amp; Conditions</Link> | <Link prefetch={false} href="/sitemap">Sitemap</Link>
           </p>
           <p className={s.credit}>
             Designed &amp; Developed&nbsp; By:

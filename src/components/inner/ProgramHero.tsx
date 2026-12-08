@@ -4,6 +4,7 @@ import { ArrowLink } from '@/components/ui/ArrowLink';
 import { Counter } from '@/components/ui/Counter';
 import { site } from '@/data/site';
 import { brochureHref } from '@/data/brochures';
+import Link from 'next/link';
 import s from './ProgramHero.module.scss';
 
 export type ProgramHeroProps = {
@@ -28,21 +29,47 @@ export type ProgramHeroProps = {
   grow?: string;
   /** specialization pages: reversed gradient, no photo, yellow accent text */
   reverse?: boolean;
+  crumbs?: { label: string; href?: string }[];
 };
 
 /** One hero for every programme page: all text comes from props so the CMS can drive it. Nothing on the right. */
-export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, glance, bgSrc, bgMobileSrc, bgIndex = 0, grow = 'Grow with', reverse, code }: ProgramHeroProps) {
+export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, glance, bgSrc, bgMobileSrc, bgIndex = 0, grow = 'Grow with', reverse, code, crumbs }: ProgramHeroProps) {
   const slide = heroSlides[bgIndex % heroSlides.length];
   const head = (
     <>
+      {crumbs && (
+        <nav aria-label="Breadcrumb" className={s.crumbs}>
+          <ol>
+            {crumbs.map((c, i) => (
+              <li key={c.label}>
+                {c.href && i < crumbs.length - 1 ? (
+                  <Link prefetch={false} href={c.href}>
+                    {c.label}
+                  </Link>
+                ) : (
+                  <span aria-current="page">{c.label}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
       <p className={s.eyebrow}>{eyebrow}</p>
       <h1>
-        <span>
-          {lines[0]} {lines[1]}
-        </span>
-        <span>
-          {grow} <b>{name}</b> {closing && <b className={s.closing}>{closing}</b>}
-        </span>
+        {grow === '' ? (
+          <span>
+            {lines[0]} {lines[1]} - <b>{name}</b>
+          </span>
+        ) : (
+          <>
+            <span>
+              {lines[0]} {lines[1]}
+            </span>
+            <span>
+              {grow} <b>{name}</b> {closing && <b className={s.closing}>{closing}</b>}
+            </span>
+          </>
+        )}
       </h1>
       {desc && <p className={s.desc}>{desc}</p>}
       {pill && <p className={s.pill}>{pill.text}</p>}

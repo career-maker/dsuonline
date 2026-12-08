@@ -1,5 +1,9 @@
+'use client';
+
 import Image from 'next/image';
 import { CardSlider } from '@/components/ui/CardSlider';
+import { FacultyProfileLink } from '@/components/ui/FacultyProfile';
+import { titleName } from '@/lib/names';
 import type { Img } from './parse';
 import s from './ProgramFaculty.module.scss';
 
@@ -22,7 +26,7 @@ function Card({ f }: { f: Item }) {
         {f.img ? <Image src={f.img.src} alt={f.img.alt || f.name} fill sizes="(max-width: 600px) 80vw, 300px" className={s.img} /> : <span className={s.initials}>{initials(f.name)}</span>}
       </div>
       <div className={s.body}>
-        <h3>{f.name}</h3>
+        <h3>{titleName(f.name)}</h3>
         {f.role && <p className={s.role}>{f.role}</p>}
         {f.creds && (
           <ul className={s.points}>
@@ -30,9 +34,7 @@ function Card({ f }: { f: Item }) {
           </ul>
         )}
         <div className={s.links}>
-          <a href="#" aria-label={`View profile: ${f.name}`}>
-            View Profile &gt;
-          </a>
+          <FacultyProfileLink f={{ name: f.name, role: f.role, creds: f.creds, src: f.img?.src }} />
         </div>
       </div>
     </article>

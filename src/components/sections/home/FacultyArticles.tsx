@@ -8,6 +8,8 @@ import { FramedImage } from '@/components/ui/FramedImage';
 import { ChevronLeft, ChevronRight } from '@/components/ui/icons';
 import { articles } from '@/data/home';
 import { realFaculty } from '@/data/faculty';
+import { FacultyProfileLink } from '@/components/ui/FacultyProfile';
+import { titleName } from '@/lib/names';
 import { showFacultyInsights } from '@/data/site';
 import { useLoopCarousel } from '@/hooks/useLoopCarousel';
 import s from './FacultyArticles.module.scss';
@@ -29,7 +31,7 @@ const toIsoDate = (dateStr: string) => {
   return dateStr;
 };
 
-export type FacultyCardData = { name: string; role: string; creds: string; src: string };
+export type FacultyCardData = { name: string; role: string; creds: string; src: string; program?: string };
 
 /** One "Meet Our Faculty" card (shared by the home page and /academics-at-dsu). */
 export function FacultyCard({ f, clone }: { f: FacultyCardData; clone?: boolean }) {
@@ -37,18 +39,16 @@ export function FacultyCard({ f, clone }: { f: FacultyCardData; clone?: boolean 
     <li aria-hidden={clone || undefined}>
       <div className={s.fphoto}>
         {/* whole portrait, top-aligned so heads are never cut */}
-        <Image src={f.src} alt={clone ? '' : f.name} fill sizes="(max-width: 900px) 50vw, 330px" className={s.fimg} />
+        {f.src ? (<Image src={f.src} alt={clone ? '' : f.name} fill sizes="(max-width: 900px) 50vw, 330px" className={s.fimg} />) : <span className={s.finit}>{f.name.replace(/^(dr|prof)\.?\s+/i, '').split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('')}</span>}
       </div>
       <div className={s.fbody}>
-        <h3>{f.name}</h3>
+        <h3>{titleName(f.name)}</h3>
         <p className={s.role}>{f.role}</p>
         <ul className={s.points}>
           <li>{f.creds}</li>
         </ul>
         <div className={s.links}>
-          <a href="#" aria-label={`View profile: ${f.name}`} tabIndex={clone ? -1 : undefined}>
-            View Profile &gt;
-          </a>
+          <FacultyProfileLink f={{ ...f, programme: f.program }} tabIndex={clone ? -1 : undefined} />
         </div>
       </div>
     </li>

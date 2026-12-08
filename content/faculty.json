@@ -133,7 +133,7 @@
  },
  {
   "name": "Prof. APOORVA K A",
-  "creds": "B.E., M.E., PGDDE, (Ph.D)",
+  "creds": "B.E., M.E., MADE, (Ph.D)",
   "role": "Assistant Professor and Program Coordinator",
   "img": "/content/4b9c90f1-Dr.apoorva.ka-v2.webp",
   "w": 307,
@@ -195,6 +195,15 @@
   "h": 460,
   "prog": [
    "bcom"
+  ]
+ },
+ {
+  "name": "Prof. Sushma Hiremath",
+  "creds": "MCA",
+  "role": "Assistant Professor & Course Coordinator",
+  "img": null,
+  "prog": [
+   "mca"
   ]
  }
 ]

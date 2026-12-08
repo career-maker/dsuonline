@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1796713070.2293968,
-    "seen": 1796713687.5066073,
-    "ast_hash": "7051cbe84c905030007b9f64d61e6a8e",
+    "mtime": 1796719031.7784784,
+    "seen": 1796719171.7170854,
+    "ast_hash": "420d9891ff472c951083a102b2d55f25",
     "semantic_hash": ""
   },
   "src/app/not-found.tsx": {
@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Page.tsx": {
-    "mtime": 1796718671.4877794,
-    "seen": 1796718924.6159492,
-    "ast_hash": "1299ff22c2daecb810b78a99b5043de0",
+    "mtime": 1796719031.799524,
+    "seen": 1796719171.7171397,
+    "ast_hash": "10a81fd191c656d227412cd7b4fd79dd",
     "semantic_hash": ""
   },
   "src/components/inner/PayOptions.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796717963.3259618,
-    "seen": 1796718924.6161652,
-    "ast_hash": "589dab7fee1e189247350ef8acf1690e",
+    "mtime": 1796718925.175259,
+    "seen": 1796719171.7173748,
+    "ast_hash": "5ff822474aa2d3b686cc085721a9b3f6",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -510,9 +510,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/CareerFlip.tsx": {
-    "mtime": 1795070738.0215063,
-    "seen": 1795070894.7932105,
-    "ast_hash": "ccee0b601e2566c2af110760165d0341",
+    "mtime": 1796719031.7985277,
+    "seen": 1796719171.717109,
+    "ast_hash": "a7523affba1c38df51f3d9b90639f069",
     "semantic_hash": ""
   },
   "src/components/inner/AdmissionSteps.tsx": {
@@ -861,6 +861,12 @@
     "mtime": 1796717669.7389095,
     "seen": 1796717785.963903,
     "ast_hash": "852eb7fc1b2a4dad831c6e04d7b52c7d",
+    "semantic_hash": ""
+  },
+  "src/components/layout/NewTabLinks.tsx": {
+    "mtime": 1796719031.607983,
+    "seen": 1796719171.717227,
+    "ast_hash": "1c8be0cb3d467445b6ea9cd188839c5e",
     "semantic_hash": ""
   }
 }

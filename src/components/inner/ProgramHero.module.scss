@@ -431,3 +431,39 @@
     display: none;
   }
 }
+
+// breadcrumb trail above the eyebrow (same look as the inner-page heroes)
+.crumbs {
+  margin-bottom: clamp(14px, #{u(22)}, 22px);
+
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--t-body);
+    line-height: 1.4;
+    color: rgb(255 255 255 / 80%);
+  }
+
+  li + li::before {
+    content: '/';
+    margin-right: 4px;
+    opacity: 0.6;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  [aria-current] {
+    color: #fff;
+  }
+}
+
+.rev .crumbs ol,
+.rev .crumbs [aria-current] {
+  color: #0b1f4d;
+}

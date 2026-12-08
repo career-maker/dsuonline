@@ -2762,6 +2762,34 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 }
 
+// refund schedule table inside the legal pages
+.legalTableWrap {
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.legalTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-body);
+  line-height: 1.5;
+
+  th,
+  td {
+    padding: 12px 14px;
+    border: 1px solid #d6e1ea;
+    text-align: left;
+    vertical-align: top;
+    color: $body;
+  }
+
+  th {
+    background: $bg-sky;
+    color: $ink;
+    font-weight: 700;
+  }
+}
+
 // two-step form chrome
 .stepDots {
   display: flex;

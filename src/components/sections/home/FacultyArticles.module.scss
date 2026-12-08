@@ -68,6 +68,17 @@
   }
 }
 
+.finit {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, #102a66, #1d5bd8);
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+}
+
 .fphoto {
   position: relative;
   aspect-ratio: 330 / 243;
