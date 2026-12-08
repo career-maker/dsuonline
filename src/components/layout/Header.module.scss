@@ -467,6 +467,16 @@
   padding: 0;
   border: 0;
   background: none;
+  transition: margin-right 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  // opening the number makes the bar a little wider than the Learner Login icon saves; the extra goes into the right page margin
+  // so the call icon stays where it is under the pointer (otherwise its left half slides away, the hover drops and the bar flickers)
+  @include up($bp-lg) {
+    &:hover,
+    &:focus-visible {
+      margin-right: calc(#{px(13)} - #{px(44)});
+    }
+  }
 
   &:hover {
     background: none;
