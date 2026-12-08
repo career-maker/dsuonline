@@ -234,35 +234,20 @@
   overflow: hidden;
 }
 
+// the dual-specialisation line: a plain solid highlight strip with a yellow edge
 .pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
+  display: inline-block;
+  max-width: 100%;
   margin-top: var(--g);
-  padding: 6px 22px 6px 6px;
-  border: 1px solid rgb(255 255 255 / 25%);
-  border-radius: 999px;
-  background: rgb(255 255 255 / 8%);
+  padding: 9px 18px 9px 16px;
+  border-left: 4px solid #fff301;
+  border-radius: 4px;
+  background: #1d5bd8;
+  color: #fff;
   font-size: 15px;
   font-weight: 600;
+  line-height: 1.35;
   letter-spacing: 0;
-  word-spacing: 0.08em;
-  transition: background 0.2s;
-
-  &:hover {
-    background: rgb(255 255 255 / 16%);
-  }
-
-  i {
-    padding: 6px 14px;
-    border-radius: 999px;
-    background: #fff301;
-    color: #111;
-    font-style: normal;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-  }
 }
 
 .ctas {
@@ -373,16 +358,8 @@
   }
 
   .pill {
-    max-width: 100%;
-    gap: 8px;
-    padding: 4px 12px 4px 4px;
-    font-size: 11.5px;
-    white-space: nowrap;
-
-    i {
-      padding: 3px 9px;
-      font-size: 10px;
-    }
+    padding: 7px 12px;
+    font-size: 13px;
   }
 
   // one row: short labels ("Apply" / "Download") with their dot icons

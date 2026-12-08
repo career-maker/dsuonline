@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { ArrowLink } from '@/components/ui/ArrowLink';
 import { CardSlider } from '@/components/ui/CardSlider';
 import { advantageBanner, advantageCards, type AdvantageCard } from '@/data/programme-advantage';
 import s from './ProgramAdvantage.module.scss';
@@ -58,7 +57,6 @@ export function ProgramAdvantage({ name, title, lead, dual, bannerSrc }: { name:
                 </p>
                 <h3>Dual Specialisation</h3>
                 <p>{dual.text}</p>
-                <ArrowLink href={dual.href}>Build your combination</ArrowLink>
               </div>
             ) : (
               <p className={`${s.lead} ${s.side}`}>{lead}</p>

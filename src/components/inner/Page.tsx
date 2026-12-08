@@ -1,7 +1,6 @@
 import { ElectiveGrid } from './ElectiveGrid';
 import { CareerFlip } from './CareerFlip';
 import { FeeTabs } from '@/components/inner/FeeTabs';
-import { ElectiveCombinator } from './ElectiveCombinator';
 import { AdmissionSteps } from './AdmissionSteps';
 import { FeeTable } from './FeeTable';
 import Image from 'next/image';
@@ -897,12 +896,6 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
           />
         </Sec>,
       );
-      if (dualOn(slug))
-        nodes.push(
-          <Sec key={`${key}-pair`} tone="sky" id="pair">
-            <ElectiveCombinator programName={progName} programCode={slug.replace(/^online-/, '')} electives={programLinks.map((x) => ({ name: x.name, blurb: x.blurb, slug: x.href.split('/').pop()!.replace('&', '-and-') }))} />
-          </Sec>,
-        );
       continue;
     }
 
@@ -1270,7 +1263,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
         name={progShort}
         closing="Degree Online."
         desc={HERO_DESC[slug] ?? (subtitle ?? raw.filter(isP).find((b) => b.x.length > 150)?.x)?.split(/(?<=\.)\s/)[0]}
-        pill={dualOn(slug) && fv(/^elective$/i) && nElec > 1 ? { tag: 'DUAL', text: `Every learner specialises in 2 of ${nElec} electives`, href: '#pair' } : undefined}
+        pill={dualOn(slug) && fv(/^elective$/i) && nElec > 1 ? { text: `Every learner specialises in 2 of ${nElec} electives` } : undefined}
         stats={[
           { value: num(dur.value), label: /year/i.test(dur.value) ? (num(dur.value) > 1 ? 'Years' : 'Year') : 'Months', note: 'Programme duration' },
           { value: num(dur.note), label: 'Semesters', note: 'Structured learning' },

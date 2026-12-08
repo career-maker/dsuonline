@@ -18,7 +18,7 @@ $edge: #dbe5ee;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(24px, #{u(80)}, 100px);
-  align-items: end;
+  align-items: start;
   margin-bottom: clamp(26px, #{u(48)}, 52px);
 
   @include down($bp-lg) {

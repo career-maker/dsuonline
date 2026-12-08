@@ -15,8 +15,8 @@ export type ProgramHeroProps = {
   name: string;
   closing: string;
   desc?: string;
-  /** small pill under the description; `href` is an in-page anchor */
-  pill?: { tag: string; text: string; href: string };
+  /** highlighted line under the description */
+  pill?: { text: string };
   stats: { value: number; label: string; note: string }[];
   glance: { title: string; tiles: { value: string; label: string }[] };
   curriculumHref?: string;
@@ -45,12 +45,7 @@ export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, 
         </span>
       </h1>
       {desc && <p className={s.desc}>{desc}</p>}
-      {pill && (
-        <a className={s.pill} href={pill.href}>
-          <i>{pill.tag}</i>
-          <span>{pill.text} &rarr;</span>
-        </a>
-      )}
+      {pill && <p className={s.pill}>{pill.text}</p>}
     </>
   );
   const facts = (
