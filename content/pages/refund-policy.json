@@ -74,11 +74,12 @@
    "x": "The following fees are strictly non-refundable under any circumstances:"
   },
   {
-   "t": "ul",
-   "items": [
-    "Application / Registration fee",
-    "One time Processing Fee"
-   ]
+   "t": "p",
+   "x": "1. Application / Registration fee"
+  },
+  {
+   "t": "p",
+   "x": "2. One time Processing Fee"
   },
   {
    "t": "h2",
@@ -105,7 +106,7 @@
   },
   {
    "t": "p",
-   "x": "Attach any supporting documents."
+   "x": "Attach any supporting documents"
   },
   {
    "t": "p",
