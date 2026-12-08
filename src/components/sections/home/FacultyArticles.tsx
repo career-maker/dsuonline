@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLink } from '@/components/ui/ArrowLink';
 import { FramedImage } from '@/components/ui/FramedImage';
-import { Icon } from '@/components/ui/Icon';
 import { ChevronLeft, ChevronRight } from '@/components/ui/icons';
 import { articles } from '@/data/home';
 import { realFaculty } from '@/data/faculty';
@@ -49,9 +48,6 @@ export function FacultyCard({ f, clone }: { f: FacultyCardData; clone?: boolean 
         <div className={s.links}>
           <a href="#" aria-label={`View profile: ${f.name}`} tabIndex={clone ? -1 : undefined}>
             View Profile &gt;
-          </a>
-          <a href="https://www.linkedin.com/company/dsu-online" target="_blank" rel="noopener noreferrer" aria-label={`LinkedIn: ${f.name}`} tabIndex={clone ? -1 : undefined}>
-            <Icon name="linkedin" /> LinkedIn
           </a>
         </div>
       </div>
@@ -282,9 +278,6 @@ export function FacultyArticles() {
                     <span>{a.author.role}</span>
                     <p>
                       <Link prefetch={false} href="/academics-at-dsu">View Profile &gt;</Link>
-                      <a href="https://www.linkedin.com/company/dsu-online" target="_blank" rel="noopener noreferrer">
-                        LinkedIn <Icon name="linkedin" />
-                      </a>
                     </p>
                   </div>
                 </div>

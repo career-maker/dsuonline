@@ -14,7 +14,7 @@ export type Program = {
   specializations: Specialization[];
 };
 
-const s = (name: string, slug: string): Specialization => ({ name, slug });
+const s = (name: string, slug: string): Specialization => ({ name, slug: slug.replace(/_/g, '-') }); // URLs use hyphens; content files keep their original names
 
 export const programs: Program[] = [
   {

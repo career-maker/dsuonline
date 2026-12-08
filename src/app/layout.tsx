@@ -23,7 +23,7 @@ const fontMain = Plus_Jakarta_Sans({
 const indexing = process.env.ALLOW_INDEXING === 'true';
 
 const HOME_TITLE = 'DSU Online | UGC-Entitled Online Programs from Dayananda Sagar University';
-const HOME_DESC = 'Earn a UGC-entitled online MBA, MCA, BBA, BCA or B.Com from Dayananda Sagar University. Learn anytime, anywhere at your own pace.';
+const HOME_DESC = 'Earn a UGC-Entitled online MBA, MCA, BBA, BCA or B.Com from Dayananda Sagar University. Learn anytime, anywhere at your own pace.';
 
 // Home SEO lives here (canonical '/', Open Graph); every other route sets its own via pageMeta().
 export const metadata: Metadata = {

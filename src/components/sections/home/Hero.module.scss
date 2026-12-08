@@ -691,7 +691,8 @@
 // ---------- desktop: exact geometry of the 1920 artboard (u() = 1px at 1920)
 @include up($bp-lg) {
   .hero {
-    height: u(970);
+    // the 1920 design height, but never taller than the first fold on short laptop screens
+    height: min(#{u(970)}, 100svh);
   }
 
   // overlay sampled from the design (design pixels / raw photo), stretched over the frame

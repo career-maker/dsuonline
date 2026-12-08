@@ -539,7 +539,8 @@ const BANNERS_MOBILE: Record<string, string> = { 'online-mba': '/images/inner/ba
 
 function swapPhotos(blocks: Block[], slug: string): Block[] {
   const seg = slug.split('/');
-  const el = seg.length === 3 ? seg[2].toLowerCase().replace('&', 'and') : '';
+  const raw = seg.length === 3 ? seg[2].toLowerCase().replace('&', 'and') : '';
+  const el = [raw, raw.replace(/-/g, '_')].find((k) => ELECTIVE_PHOTOS.has(k)) ?? ''; // URL has hyphens, photo files keep underscores
   let first = true;
   return blocks.map((b) => {
     if (b.t !== 'img') return b;

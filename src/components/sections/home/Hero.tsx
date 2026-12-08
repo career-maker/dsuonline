@@ -65,7 +65,7 @@ export function Hero() {
         <div key={`b${active}`} className={s.badges}>
           <Image className={s.naac} src="/images/brand/naac.webp" alt="NAAC A+ grade accredited" width={294} height={100} />
           <i aria-hidden="true" />
-          <Image className={s.ugc} src="/images/brand/ugc.webp" alt="UGC Entitled" width={202} height={103} />
+          <Image className={s.ugc} src="/images/brand/ugc.webp" alt="UGC-Entitled" width={202} height={103} />
           <i aria-hidden="true" />
           <Image className={s.legacy} src="/images/brand/legacy.webp" alt="7 decades legacy in education and healthcare" width={116} height={103} />
         </div>
@@ -84,7 +84,7 @@ export function Hero() {
           ))}
         </h1>
         <p key={`p${active}`} className={s.sub}>
-          Pursue a UGC-entitled online program from Dayananda Sagar{' '}
+          Pursue a UGC-Entitled online program from Dayananda Sagar{' '}
           <br />
           University with the freedom to learn anytime, anywhere.
         </p>

@@ -28,7 +28,7 @@ export function architectCopy(name: string, electives: string[], isMba: boolean)
     stats: [
       { value: '2', label: `Specialisations in every ${name}` },
       { value: String(electives.length), label: 'Electives to combine from' },
-      { value: '1', label: `UGC-entitled Online ${name}` },
+      { value: '1', label: `UGC-Entitled Online ${name}` },
     ],
     buildTitle: 'Build your dual specialisation',
     buildHint: 'Select a specialisation to preview it.',

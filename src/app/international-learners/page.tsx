@@ -17,7 +17,7 @@ import s from '@/components/international/International.module.scss';
 
 export const metadata: Metadata = pageMeta(
   'International Learners',
-  'Earn a UGC-entitled degree from Dayananda Sagar University, 100% online, from anywhere in the world.',
+  'Earn a UGC-Entitled degree from Dayananda Sagar University, 100% online, from anywhere in the world.',
   '/international-learners',
 );
 
@@ -59,7 +59,7 @@ export default function InternationalLearners() {
             </nav>
             <div className={`${s.badges} ${s.badgesTop}`}>
               <Image src="/images/brand/naac.webp" alt="NAAC A+ grade accredited" width={294} height={100} />
-              <Image src="/images/brand/ugc.webp" alt="UGC Entitled" width={202} height={103} />
+              <Image src="/images/brand/ugc.webp" alt="UGC-Entitled" width={202} height={103} />
               <Image src="/images/brand/legacy.webp" alt="Legacy since the 1960s" width={116} height={103} />
             </div>
             <p className={`${s.eyebrow} ${s.heroEyebrow}`}>Dayananda Sagar University · Bengaluru, India</p>
@@ -67,7 +67,7 @@ export default function InternationalLearners() {
               <span>An Indian degree that</span> <span><em>travels</em> with you.</span>
             </h1>
             <p className={s.heroLead}>
-              Earn a UGC-entitled degree from Dayananda Sagar University — 100% online, on your schedule, from any country and any time zone. Keep your job, run your business, stay close to family.
+              Earn a UGC-Entitled degree from Dayananda Sagar University — 100% online, on your schedule, from any country and any time zone. Keep your job, run your business, stay close to family.
             </p>
             <div className={s.ctas}>
               <ArrowLink href="#apply">Start Your Application</ArrowLink>

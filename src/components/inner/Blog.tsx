@@ -169,7 +169,7 @@ export function BlogPost({ data, slug }: { data: PageData; slug?: string }) {
             <div className={`${s.widget} ${s.ctaWidget}`}>
               <span className={s.badge}>Admissions Open</span>
               <h3>Take the Next Step in Your Career</h3>
-              <p>Learn from anywhere with UGC-entitled, NAAC A+ accredited online program programs from Dayananda Sagar University.</p>
+              <p>Learn from anywhere with UGC-Entitled, NAAC A+ accredited online program programs from Dayananda Sagar University.</p>
               <div className={s.widgetActions}>
                 <ArrowLink href={site.apply} external variant="solid" className={s.wApplyBtn}>
                   Apply Now

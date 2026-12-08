@@ -17,8 +17,8 @@ export const aboutPhotos = {
   ),
   right: (
     <FramedImage
-      src="/images/about/about-cafe.webp"
-      alt="Learners studying together at a cafe, attending an online class"
+      src="/images/about/about-video.webp"
+      alt="Still from the DSU Online introduction video: the Dayananda Sagar University campus"
       frame={[1424, 2098, 400, 538]}
       box={[1424, 2098, 400, 538]}
       sizes="(max-width: 900px) 100vw, 400px"
@@ -44,7 +44,6 @@ export function AboutBand({ title, copy, left, right, href = '/about', cta = 'Kn
                 <dt>
                   <Counter to={Number(st.value)} />
                   <span>+</span>
-                  {'unit' in st && <em>{st.unit}</em>}
                 </dt>
                 <dd>{st.label}</dd>
               </div>
@@ -128,7 +127,7 @@ export function About() {
       id="about"
       title={
         <>
-          DSU Online Programs
+          DSU Online
           <br />
           Programs with Added Value
         </>
@@ -145,8 +144,8 @@ export function About() {
       }
       right={
         <FramedImage
-          src="/images/about/about-cafe.webp"
-          alt="Learners studying together at a cafe, attending an online class"
+          src="/images/about/about-video.webp"
+          alt="Still from the DSU Online introduction video: the Dayananda Sagar University campus"
           frame={[1424, 2098, 400, 538]}
           box={[1424, 2098, 400, 538]}
           sizes="(max-width: 900px) 100vw, 400px"

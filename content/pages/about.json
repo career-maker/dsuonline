@@ -1,6 +1,6 @@
 {
- "title": "About DSU Online | UGC Entitled Online Degree Programs",
- "description": "DSU Online offers UGC-entitled online degree programs MBA, MCA, BBA, BCA & B.Com. Expert faculty, flexible learning, and career support to help you excel. Enroll now!",
+ "title": "About DSU Online | UGC-Entitled Online Degree Programs",
+ "description": "DSU Online offers UGC-Entitled online degree programs MBA, MCA, BBA, BCA & B.Com. Expert faculty, flexible learning, and career support to help you excel. Enroll now!",
  "blocks": [
   {
    "t": "img",
@@ -186,7 +186,7 @@
   },
   {
    "t": "p",
-   "x": "As a UGC entitled online university and a trusted university for online education, DSU Online ensures quality education through a well-designed curriculum that meets UGC standards, with the Centre for Internal Quality Assurance (CIQA) reviewing the quality of e-learning content and study materials and conducting periodic assessments to maintain the mandated standards in course delivery, ensuring that the online programmes remain relevant and effective, while additionally consulting subject matter experts and individuals with industry experience to consistently uphold the quality of education offered."
+   "x": "As a UGC-Entitled online university and a trusted university for online education, DSU Online ensures quality education through a well-designed curriculum that meets UGC standards, with the Centre for Internal Quality Assurance (CIQA) reviewing the quality of e-learning content and study materials and conducting periodic assessments to maintain the mandated standards in course delivery, ensuring that the online programmes remain relevant and effective, while additionally consulting subject matter experts and individuals with industry experience to consistently uphold the quality of education offered."
   },
   {
    "t": "img",
@@ -202,7 +202,7 @@
   {
    "t": "img",
    "src": "/content/e7e75b79-ugc..webp",
-   "alt": "UGC Entitled",
+   "alt": "UGC-Entitled",
    "w": 552,
    "h": 564
   },
@@ -213,7 +213,7 @@
   {
    "t": "img",
    "src": "/content/d3c23cdf-NAAC-logo-f-Copy.png",
-   "alt": "UGC Entitled",
+   "alt": "UGC-Entitled",
    "w": 301,
    "h": 301
   },
@@ -312,7 +312,7 @@
   },
   {
    "t": "p",
-   "x": "Yes. All online degree programs offered by DSU Online are UGC‑Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees."
+   "x": "Yes. All online degree programs offered by DSU Online are UGC-Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees."
   },
   {
    "t": "q",

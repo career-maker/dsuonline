@@ -30,7 +30,6 @@ export const aboutStats = [
   { value: '70', label: 'Years Educational Legacy' },
   { value: '100', label: 'Industry Programs' },
   { value: '700', label: 'Placement Partners' },
-  { value: '35', unit: 'LPA', label: 'Highest Package' },
 ] as const;
 
 export const aboutCopy = [
@@ -39,7 +38,7 @@ export const aboutCopy = [
 ];
 
 export const aboutFeatures = [
-  { icon: 'about-ugc', label: ['UGC Entitled', 'Programs'] },
+  { icon: 'about-ugc', label: ['UGC-Entitled', 'Programs'] },
   { icon: 'about-industry', label: ['Industry-Aligned', 'Curriculum'] },
   { icon: 'about-alumni', label: ['Global Alumni', 'Network'] },
   { icon: 'about-flexible', label: ['Flexible Learning', 'Model'] },
@@ -87,7 +86,7 @@ export const whyItems = [
 ] as const;
 
 export const certifications = [
-  { kind: 'ugc', label: ['UGC Entitled'] },
+  { kind: 'ugc', label: ['UGC-Entitled'] },
   { kind: 'naac', label: ['NAAC A+ University'] },
   { kind: 'cert-degree', label: ['Equivalent to', 'On-Campus Degree'] },
   { kind: 'cert-curriculum', label: ['Industry-Oriented', 'Curriculum'] },
@@ -243,7 +242,7 @@ export const blogs = [
 export const faqs = [
   {
     q: 'Is DSU Online approved by the UGC?',
-    a: 'Yes. All online program programs offered by DSU Online are UGC‑Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees.',
+    a: 'Yes. All online program programs offered by DSU Online are UGC-Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees.',
   },
   { q: 'Can I apply for multiple programs at DSU Online?', a: 'Yes. A student can pursue two academic programmes, one in full time physical mode and another in Open and Distance Learning ( ODL ) / Online Mode ; or upto two ODL / Online Programmes simultaneously' },
   {

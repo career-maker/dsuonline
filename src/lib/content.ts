@@ -28,8 +28,20 @@ const readJson = <T,>(rel: string): T | null => {
 /** "online-mba/mba-electives/IT&Systems-Management" -> "online-mba__mba-electives__IT&Systems-Management" */
 const fileKey = (segments: string[]) => segments.map((s) => decodeURIComponent(s)).join('__');
 
+// URLs use hyphens only; some content files still have underscores in their names.
+const hy = (s: string) => s.replace(/_/g, '-');
+let fileByUrl: Map<string, string> | null = null;
+const pageFiles = () =>
+  (fileByUrl ??= new Map(
+    fs
+      .readdirSync(path.join(root, 'pages'))
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => [hy(f.replace(/\.json$/, '')), f] as [string, string]),
+  ));
+
 export function loadPage(segments: string[]): PageData | null {
-  return readJson<PageData>(`pages/${fileKey(segments)}.json`);
+  const key = fileKey(segments);
+  return readJson<PageData>(`pages/${pageFiles().get(hy(key)) ?? `${key}.json`}`);
 }
 
 // Embed-code notes pasted into the live blog posts by their authors; they are instructions, not article copy.
@@ -63,7 +75,7 @@ export function allPageSegments(): string[][] {
   return fs
     .readdirSync(path.join(root, 'pages'))
     .filter((f) => f.endsWith('.json') && f !== 'home.json' && !f.startsWith('resources__'))
-    .map((f) => f.replace(/\.json$/, '').split('__'));
+    .map((f) => hy(f.replace(/\.json$/, '')).split('__'));
 }
 
 /** Turn an absolute dsuonline.com link into a local route; keep external links as-is. */

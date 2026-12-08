@@ -23,7 +23,7 @@ const photos: Record<string, { frame: Rect; box: Rect }> = {
   bcom: { frame: [691, 3456, 525, 173], box: [691, 3446.9, 525, 238.9] },
 };
 
-const order = ['mca', 'mba', 'bba', 'bca', 'bcom'] as const;
+const order = ['mba', 'mca', 'bba', 'bca', 'bcom'] as const;
 
 export function ProgramsBand({
   id = 'programs',

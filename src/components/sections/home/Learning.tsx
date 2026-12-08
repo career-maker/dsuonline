@@ -4,7 +4,7 @@ import { bentoTiles } from '@/data/home';
 import { VideoTile } from './VideoTile';
 import s from './Learning.module.scss';
 
-const VIDEO_ID = '10yxPMitlJs'; // sample: https://www.youtube.com/watch?v=10yxPMitlJs
+const VIDEO_ID = '3SehRLST_Uo'; // https://youtu.be/3SehRLST_Uo
 
 export function Learning() {
   return (

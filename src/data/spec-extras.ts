@@ -19,7 +19,7 @@ export type SpecExtra = {
 };
 
 export const SPEC_EXTRAS: Record<string, SpecExtra> = {
-  'mba/financial_management': {
+  'mba/financial-management': {
     aboutTitle: 'About Financial Management',
     about:
       'The Financial Management elective develops advanced expertise in financial markets, investment strategies, corporate restructuring and global finance. Learners build the analytical skills needed to make data-driven financial decisions.',

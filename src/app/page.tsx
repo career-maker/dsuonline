@@ -21,9 +21,9 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Testimonials />
       <About />
       <ProgramsBand />
+      <Testimonials />
       <Learning />
       <WhyChoose />
       {showHomeCareers && <Careers />}
