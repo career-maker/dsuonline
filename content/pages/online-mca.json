@@ -1173,6 +1173,13 @@
    "x": "Assistant Professor & Course Coordinator"
   },
   {
+   "t": "img",
+   "src": "/content/sushma-hiremath.webp",
+   "alt": "Prof. Sushma Hiremath",
+   "w": 560,
+   "h": 874
+  },
+  {
    "t": "h2",
    "x": "Program Learning System"
   },

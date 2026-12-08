@@ -3,13 +3,12 @@
 import { useId, useState, type FormEvent } from 'react';
 import { programs } from '@/data/programs';
 import { ChevronDown, DownloadIcon } from '@/components/ui/icons';
+import { useEnquiry } from './EnquiryProvider';
 import s from './Footer.module.scss';
-
-/** Brochure file per programme code (public/docs). */
-const BROCHURE: Record<string, string> = Object.fromEntries(['mba', 'mca', 'bba', 'bca', 'bcom'].map((c) => [c, `/docs/dsu-online-${c}-brochure.pdf`]));
 
 export function BrochureForm() {
   const id = useId();
+  const { openBrochure } = useEnquiry();
   const [choice, setChoice] = useState('');
   const [note, setNote] = useState('');
 
@@ -19,19 +18,8 @@ export function BrochureForm() {
       setNote('Please select a programme.');
       return;
     }
-    const href = BROCHURE[choice] ?? '#';
-    if (href === '#') {
-      setNote('Brochure coming soon.');
-      return;
-    }
-    const link = document.createElement('a');
-    link.href = href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    setNote('Brochure opened in a new tab.');
+    setNote('');
+    openBrochure(choice);
   };
 
   return (

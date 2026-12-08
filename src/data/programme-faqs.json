@@ -1,0 +1,400 @@
+{
+ "mba": [
+  {
+   "q": "Is the Online MBA Program accredited?",
+   "a": [
+    "Yes, DSU Online provides an Online MBA which is accredited by University Grants Commission (UGC)."
+   ]
+  },
+  {
+   "q": "Is the Online MBA equal to a regular MBA?",
+   "a": [
+    "Yes. DSU Online MBA is equivalent to traditional on-campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+   ]
+  },
+  {
+   "q": "What is the eligibility for the Online MBA?",
+   "a": [
+    "A candidate who has passed in a Bachelor’s Degree of minimum three years duration recognized by this University or equivalent. With a minimum of 50% aggregate (45% in case of candidates belonging to SC/ST & OBC category)."
+   ]
+  },
+  {
+   "q": "How many specializations does the Online Master of Business Administration have?",
+   "a": [
+    "The DSU Online MBA offers 8 specialisations, and you choose 2 as a Major and a Minor:",
+    "You can decide your elective before the commencement of Semester 3."
+   ],
+   "list": [
+    "Artificial Intelligence",
+    "Supply Chain Management",
+    "Financial Management",
+    "Human Resource Management",
+    "Marketing Management",
+    "IT & Systems Management",
+    "Entrepreneurship Management",
+    "Business Analytics"
+   ]
+  },
+  {
+   "q": "Is the Online MBA suitable for working professionals?",
+   "a": [
+    "Yes, the DSU Online MBA is built for working professionals, with live online sessions and recorded lectures."
+   ]
+  },
+  {
+   "q": "How are the exams conducted?",
+   "a": [
+    "DSU Online MBA exams are conducted in remote proctored mode."
+   ]
+  },
+  {
+   "q": "What is the DSU Online MBA fee?",
+   "a": [
+    "The DSU Online MBA fee is INR 1,30,000 for 2 years."
+   ]
+  },
+  {
+   "q": "Is an EMI option available for the fees?",
+   "a": [
+    "Yes, the fee can be paid through Zero Cost EMI."
+   ]
+  },
+  {
+   "q": "Can International candidates enroll for the program?",
+   "a": [
+    "Yes, DSU Online provides an Online MBA Program for all learners worldwide."
+   ]
+  },
+  {
+   "q": "What are the documents required for admission into the Online MBA Program?",
+   "a": [
+    "The following documents are required:"
+   ],
+   "list": [
+    "• Academic Certificates (for eligibility check)",
+    "• Aadhaar Card",
+    "• Recent Passport-size Photo",
+    "• Caste / Category Certificate (if applicable)",
+    "• Passport* (Mandatory for International candidates)"
+   ]
+  }
+ ],
+ "mca": [
+  {
+   "q": "Is the Online MCA Program accredited?",
+   "a": [
+    "Yes, DSU Online provides an Online MCA which is accredited by University Grants Commission (UGC)."
+   ]
+  },
+  {
+   "q": "Is the Online MCA equal to a regular MCA?",
+   "a": [
+    "Yes. DSU Online MCA is equivalent to traditional on-campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+   ]
+  },
+  {
+   "q": "What is the eligibility for the Online MCA?",
+   "a": [
+    "Candidate who has completed a graduation degree, such as B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc., or BCA etc. With a minimum of 45% aggregate (40% in case of candidates belonging to SC/ST & OBC category)."
+   ]
+  },
+  {
+   "q": "Is the Online MCA suitable for working professionals?",
+   "a": [
+    "Yes, the DSU Online MCA is built for working professionals, with live online sessions and recorded lectures."
+   ]
+  },
+  {
+   "q": "How are the exams conducted?",
+   "a": [
+    "DSU Online MCA exams are conducted in remote proctored mode."
+   ]
+  },
+  {
+   "q": "What is the DSU Online MCA fee?",
+   "a": [
+    "The DSU Online MCA fee is INR 1,30,000 for 2 years."
+   ]
+  },
+  {
+   "q": "Is an EMI option available for the fees?",
+   "a": [
+    "Yes, the fee can be paid through Zero Cost EMI."
+   ]
+  },
+  {
+   "q": "Can International candidates enroll for the program?",
+   "a": [
+    "DSU Online provides an Online MCA Program for all learners worldwide."
+   ]
+  },
+  {
+   "q": "What are the documents required for admission into the Online MCA Program?",
+   "a": [
+    "The following documents are required:"
+   ],
+   "list": [
+    "• Academic Certificates (for eligibility check)",
+    "• Aadhaar Card",
+    "• Recent Passport-size Photo",
+    "• Caste / Category Certificate (if applicable)",
+    "• Passport* (Mandatory for International candidates)"
+   ]
+  },
+  {
+   "q": "Can I apply if I did not study Mathematics?",
+   "a": [
+    "Yes. Mathematics at 10+2 or degree level is preferred, but candidates without it can join by completing a mandatory bridge course."
+   ]
+  },
+  {
+   "q": "What subjects and electives are offered in DSU Online MCA?",
+   "a": [
+    "DSU Online MCA covers core computing subjects and offers industry aligned electives opportunities in emerging technologies"
+   ]
+  }
+ ],
+ "bba": [
+  {
+   "q": "Is the Online BBA Program accredited?",
+   "a": [
+    "Yes, DSU Online provides an Online BBA which is accredited by University Grants Commission (UGC)."
+   ]
+  },
+  {
+   "q": "Is the Online BBA equal to a regular BBA?",
+   "a": [
+    "Yes. DSU Online BBA is equivalent to traditional on-campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+   ]
+  },
+  {
+   "q": "What is the eligibility for the Online BBA?",
+   "a": [
+    "A Pass in 10+2 or Equivalent Examination with a minimum of 50% marks in aggregate (45% in case of candidates belonging to SC/ST & OBC category)."
+   ]
+  },
+  {
+   "q": "Does the DSU Online BBA provide practical exposure?",
+   "a": [
+    "Yes. Case studies, certification courses and project-oriented subjects help students apply management concepts to practical business situations."
+   ]
+  },
+  {
+   "q": "How are the exams conducted?",
+   "a": [
+    "DSU Online BBA exams are conducted in remote proctored mode."
+   ]
+  },
+  {
+   "q": "What is the DSU Online BBA fee?",
+   "a": [
+    "The DSU Online BBA fee is INR 1,30,000 for 3 years."
+   ]
+  },
+  {
+   "q": "Is an EMI option available for the fees?",
+   "a": [
+    "Yes, the fee can be paid through Zero Cost EMI."
+   ]
+  },
+  {
+   "q": "Can International candidates enroll for the program?",
+   "a": [
+    "DSU Online provides an Online BBA Program for all learners worldwide."
+   ]
+  },
+  {
+   "q": "What are the documents required for admission into the Online BBA Program?",
+   "a": [
+    "The following documents are required:"
+   ],
+   "list": [
+    "• Academic Certificates (for eligibility check)",
+    "• Aadhaar Card",
+    "• Recent Passport-size Photo",
+    "• Caste / Category Certificate (if applicable)",
+    "• Passport* (Mandatory for International candidates)"
+   ]
+  },
+  {
+   "q": "Can students pursue higher education after completing the DSU Online BBA?",
+   "a": [
+    "Yes. Graduates can pursue MBA and other eligible postgraduate programmes, subject to admission criteria. The programme is offered under the UGC-Entitled online education framework."
+   ]
+  },
+  {
+   "q": "Is the DSU Online BBA suitable for working professionals?",
+   "a": [
+    "Yes, the flexible online learning format, weekend live classes and recorded lectures help working professionals balance undergraduate education with their professional and personal commitments."
+   ]
+  },
+  {
+   "q": "Which specialization/electives does the DSU Online BBA offer?",
+   "a": [
+    "DSU Online BBA Program allows you to choose specialization/electives in Digital Marketing, Supply Chain Management or Business Analytics. These prepare you for jobs in digital marketing, logistics and data-driven business roles."
+   ]
+  }
+ ],
+ "bca": [
+  {
+   "q": "Is the Online BCA Program accredited?",
+   "a": [
+    "Yes, DSU Online provides an Online BCA which is accredited by University Grants Commission (UGC)."
+   ]
+  },
+  {
+   "q": "Is the Online BCA equal to a regular BCA?",
+   "a": [
+    "Yes. DSU Online BCA is equivalent to traditional on-campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+   ]
+  },
+  {
+   "q": "What is the eligibility for the Online BCA?",
+   "a": [
+    "A Pass in 10+2 or Equivalent Examination with a minimum of 50% marks in aggregate (45% in case of candidates belonging to SC/ST & OBC category)."
+   ]
+  },
+  {
+   "q": "Does the DSU Online BCA provide practical exposure?",
+   "a": [
+    "Yes. Case studies, certification courses and project-oriented subjects help students apply management concepts to practical business situations."
+   ]
+  },
+  {
+   "q": "How are the exams conducted?",
+   "a": [
+    "DSU Online BCA exams are conducted in remote proctored mode."
+   ]
+  },
+  {
+   "q": "What is the DSU Online BCA fee?",
+   "a": [
+    "The DSU Online BCA fee is INR 1,30,000 for 3 years."
+   ]
+  },
+  {
+   "q": "Is an EMI option available for the fees?",
+   "a": [
+    "Yes, the fee can be paid through Zero Cost EMI."
+   ]
+  },
+  {
+   "q": "Can International candidates enroll for the program?",
+   "a": [
+    "DSU Online provides an Online BCA Program for all learners worldwide."
+   ]
+  },
+  {
+   "q": "What are the documents required for admission into the Online BCA Program?",
+   "a": [
+    "The following documents are required:"
+   ],
+   "list": [
+    "• Academic Certificates (for eligibility check)",
+    "• Aadhaar Card",
+    "• Recent Passport-size Photo",
+    "• Caste / Category Certificate (if applicable)",
+    "• Passport* (Mandatory for International candidates)"
+   ]
+  },
+  {
+   "q": "Can students pursue higher education after completing the DSU Online BCA?",
+   "a": [
+    "Yes. Graduates can pursue any eligible postgraduate programs, subject to admission criteria. The programme is offered under the UGC-Entitled online education framework."
+   ]
+  },
+  {
+   "q": "Is the DSU Online BCA suitable for working professionals?",
+   "a": [
+    "Yes, the flexible online learning format, weekend live classes and recorded lectures help working professionals balance undergraduate education with their professional and personal commitments."
+   ]
+  },
+  {
+   "q": "What subjects and electives are offered in DSU Online BCA?",
+   "a": [
+    "DSU Online BCA covers core computing subjects and offers industry aligned electives opportunities in emerging technologies"
+   ]
+  }
+ ],
+ "bcom": [
+  {
+   "q": "Is the Online B.Com Program accredited?",
+   "a": [
+    "Yes, DSU Online provides an Online B.Com which is accredited by University Grants Commission (UGC)."
+   ]
+  },
+  {
+   "q": "Is the Online B.Com equal to a regular B.Com?",
+   "a": [
+    "Yes. DSU Online B.Com is equivalent to traditional on-campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+   ]
+  },
+  {
+   "q": "What is the eligibility for the Online B.Com?",
+   "a": [
+    "A Pass in 10+2 or Equivalent Examination with a minimum of 50% marks in aggregate (45% in case of candidates belonging to SC/ST & OBC category)."
+   ]
+  },
+  {
+   "q": "Does the DSU Online B.Com provide practical exposure?",
+   "a": [
+    "Yes. Case studies, certification courses and project-oriented subjects help students apply management concepts to practical business situations."
+   ]
+  },
+  {
+   "q": "How are the exams conducted?",
+   "a": [
+    "DSU Online B.Com exams are conducted in remote proctored mode."
+   ]
+  },
+  {
+   "q": "What is the DSU Online B.Com fee?",
+   "a": [
+    "The DSU Online B.Com fee is INR 1,30,000 for 3 years."
+   ]
+  },
+  {
+   "q": "Is an EMI option available for the fees?",
+   "a": [
+    "Yes, the fee can be paid through Zero Cost EMI."
+   ]
+  },
+  {
+   "q": "Can International candidates enroll for the program?",
+   "a": [
+    "DSU Online provides an Online B.Com Program for all learners worldwide."
+   ]
+  },
+  {
+   "q": "What are the documents required for admission into the Online B.Com Program?",
+   "a": [
+    "The following documents are required:"
+   ],
+   "list": [
+    "• Academic Certificates (for eligibility check)",
+    "• Aadhaar Card",
+    "• Recent Passport-size Photo",
+    "• Caste / Category Certificate (if applicable)",
+    "• Passport* (Mandatory for International candidates)"
+   ]
+  },
+  {
+   "q": "Can students pursue higher education after completing the DSU Online B.Com?",
+   "a": [
+    "Yes. Graduates can pursue any eligible postgraduate programs, subject to admission criteria. The programme is offered under the UGC-Entitled online education framework."
+   ]
+  },
+  {
+   "q": "Is the DSU Online B.Com suitable for working professionals?",
+   "a": [
+    "Yes, the flexible online learning format, weekend live classes and recorded lectures help working professionals balance undergraduate education with their professional and personal commitments."
+   ]
+  },
+  {
+   "q": "Which specialization/electives does the DSU Online B.Com offer?",
+   "a": [
+    "DSU Online B.Com Program allows you to choose specialization/electives in FinTech, Supply Chain Management or Business Analytics. These prepare you for jobs in digital finance, logistics and data-driven business roles."
+   ]
+  }
+ ]
+}

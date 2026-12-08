@@ -78,7 +78,7 @@ export const realFaculty: RealFaculty[] = [
     "name": "Prof. Sushma Hiremath",
     "creds": "MCA",
     "role": "Assistant Professor & Course Coordinator",
-    "src": "",
+    "src": "/content/sushma-hiremath.webp",
     "program": "MCA",
     "page": "/online-mca"
   },

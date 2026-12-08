@@ -33,8 +33,20 @@ function bannerDuration(prog: (typeof programs)[number], sp: { slug: string }): 
   return i < 0 ? undefined : [ps[i + 1], /^\(/.test(ps[i + 2] ?? '') ? ps[i + 2] : ''].filter(Boolean).join(' ');
 }
 
+/** card descriptions the client supplied where the live pages had none or only a long tagline (key: programme code / elective slug) */
+const BLURB_OVERRIDES: Record<string, string> = {
+  'mca/quantum-computing': "Qubits & Quantum States · Quantum Gates & Circuits · Superposition · Entanglement · Shor's Algorithm · Grover's Algorithm · Foundations of High-Performance Quantum Computing",
+  'mca/mobile-application': 'Android Development · iOS Development · UI/UX Design for Mobile Apps · MVC & MVVM Architecture · Device Integration · Mobile App Development Lifecycle',
+  'mca/business-intelligence': 'dashboard creation · reporting · data storytelling',
+  'bca/machine-learning': 'Understand how systems learn from Data and build Models that improve decision-making without manual Programming',
+  'bca/devops': 'Continuous Integration & Deployment · Automation · Cloud Deployment · Containerization (Docker/Kubernetes Awareness) · Monitoring & Collaboration',
+  'bca/game-programming': 'Design, program, and animate interactive digital games using logic, creativity, and modern game engines · Unity/Unreal basics · Visual scripting · Rendering & animation',
+};
+
 /** the one-line tagline under the specialization page's banner title ("Data Science | Visualization | ..."), shown as the card description */
 function bannerBlurb(prog: (typeof programs)[number], sp: { slug: string }): string | undefined {
+  const fixed = BLURB_OVERRIDES[`${prog.code}/${sp.slug.toLowerCase().replace(/_/g, '-')}`];
+  if (fixed) return fixed;
   const ps = (loadPage([prog.href.slice(1), `${prog.code}-electives`, sp.slug])?.blocks ?? []).filter((b): b is Extract<Block, { t: 'p' }> => b.t === 'p').map((b) => b.x.trim());
   const tag = ps.find((x, i) => i > 0 && /\|/.test(x) && x.length < 140);
   return tag?.split('|').map((x) => x.trim()).filter(Boolean).join(' \u00B7 ');

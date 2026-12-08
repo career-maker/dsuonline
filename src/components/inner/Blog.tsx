@@ -1,4 +1,4 @@
-import { brochureHref } from '@/data/brochures';
+import { BrochureButton } from '@/components/ui/BrochureButton';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Fragment } from 'react';
@@ -174,13 +174,7 @@ export function BlogPost({ data, slug }: { data: PageData; slug?: string }) {
                 <ArrowLink href={site.apply} external variant="solid" className={s.wApplyBtn}>
                   Apply Now
                 </ArrowLink>
-                <ArrowLink
-                  href={brochureHref()}
-                  external
-                  variant="outline"
-                >
-                  Download Brochure
-                </ArrowLink>
+                <BrochureButton>Download Brochure</BrochureButton>
               </div>
             </div>
 

@@ -201,9 +201,11 @@
   "name": "Prof. Sushma Hiremath",
   "creds": "MCA",
   "role": "Assistant Professor & Course Coordinator",
-  "img": null,
+  "img": "/content/sushma-hiremath.webp",
   "prog": [
    "mca"
-  ]
+  ],
+  "w": 560,
+  "h": 874
  }
 ]

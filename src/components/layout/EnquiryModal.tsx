@@ -10,7 +10,7 @@ const FOCUSABLE = 'button:not([disabled]), input:not([disabled]), select:not([di
 /** Popup lead form: the client's NoPaperForms widget (leads go straight to their CRM) inside our own dialog frame. */
 const POPUP_WIDGET = 'c2332d6473e0104634bb579dff0b794c';
 
-export function EnquiryModal({ onClose }: { onClose: () => void; initialProgramme?: string }) {
+export function EnquiryModal({ onClose, widgetId = POPUP_WIDGET, heading, blurb }: { onClose: () => void; initialProgramme?: string; widgetId?: string; heading?: string; blurb?: string }) {
   const uid = useId();
   const titleId = `${uid}-title`;
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -60,10 +60,14 @@ export function EnquiryModal({ onClose }: { onClose: () => void; initialProgramm
 
         <aside className={s.aside}>
           <h2 id={titleId}>
-            Admissions Open <br />
-            for 2027
+            {heading ?? (
+              <>
+                Admissions Open <br />
+                for 2027
+              </>
+            )}
           </h2>
-          <p>Tell us which programme you are considering and how to reach you.</p>
+          <p>{blurb ?? 'Tell us which programme you are considering and how to reach you.'}</p>
           <ul className={s.reach}>
             <li>
               <span>Call</span>
@@ -77,7 +81,7 @@ export function EnquiryModal({ onClose }: { onClose: () => void; initialProgramm
         </aside>
 
         <div className={s.pane}>
-          <NpfWidget widgetId={POPUP_WIDGET} height="430px" />
+          <NpfWidget widgetId={widgetId} height="430px" />
         </div>
       </div>
     </div>

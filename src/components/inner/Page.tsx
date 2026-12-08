@@ -30,6 +30,7 @@ import { CertFlip } from './CertFlip';
 import { ProgramCertificate } from './ProgramCertificate';
 import { faqFor } from '@/data/programme-faq';
 import liveFaqs from '@/data/live-faqs.json';
+import progFaqs from '@/data/programme-faqs.json';
 import { buildCurriculum } from './curriculumData';
 import { advantageLead, advantageTitle, dualCopy, feeCopy } from '@/data/programme-advantage';
 import { dualOn } from '@/data/programme-architect';
@@ -1343,7 +1344,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
     nodes.splice(
       faqAt,
       1,
-      <Faq key="faq" items={liveFaqs} title="Frequently Asked Questions" />,
+      <Faq key="faq" items={(progFaqs as Record<string, { q: string; a: string[]; list?: string[] }[]>)[slug.replace(/^online-/, '')] ?? liveFaqs} title="Frequently Asked Questions" />,
     );
   }
 

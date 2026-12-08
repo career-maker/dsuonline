@@ -3,7 +3,7 @@ import { heroSlides } from '@/data/home';
 import { ArrowLink } from '@/components/ui/ArrowLink';
 import { Counter } from '@/components/ui/Counter';
 import { site } from '@/data/site';
-import { brochureHref } from '@/data/brochures';
+import { BrochureButton } from '@/components/ui/BrochureButton';
 import Link from 'next/link';
 import s from './ProgramHero.module.scss';
 
@@ -105,10 +105,10 @@ export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, 
         <span className={s.full}>Apply Now</span>
         <span className={s.short} aria-hidden="true">Apply</span>
       </ArrowLink>
-      <ArrowLink href={brochureHref(code)} external variant="outline">
+      <BrochureButton code={code}>
         <span className={s.full}>Download Brochure</span>
         <span className={s.short} aria-hidden="true">Download</span>
-      </ArrowLink>
+      </BrochureButton>
     </div>
   );
   return (
