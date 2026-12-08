@@ -4922,7 +4922,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-10-26 (latest)",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L94"
+      "source_location": "L95"
     },
     {
       "id": "deploy_server",
@@ -5193,7 +5193,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-10-27 (qa-issue round, new account)",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L249"
+      "source_location": "L250"
     },
     {
       "id": "readme",
@@ -5710,7 +5710,7 @@
       "node_kind": "heading",
       "norm_label": "latest change",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L166"
+      "source_location": "L167"
     },
     {
       "id": "ecosystem_config",
@@ -7572,7 +7572,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-11-12: shared programme hero template",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L300"
+      "source_location": "L301"
     },
     {
       "id": "checkpoint_update_common_sections_specialization_template",
@@ -7584,7 +7584,7 @@
       "node_kind": "heading",
       "norm_label": "update: common sections + specialization template",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L332"
+      "source_location": "L333"
     },
     {
       "id": "eslint_config",
@@ -8653,7 +8653,7 @@
       "node_kind": "heading",
       "norm_label": "2026-10-30 inner-page photos",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L265"
+      "source_location": "L266"
     },
     {
       "id": "checkpoint_2026_11_18_dual_specialisation",
@@ -8665,7 +8665,7 @@
       "node_kind": "heading",
       "norm_label": "2026-11-18 dual specialisation",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L337"
+      "source_location": "L338"
     },
     {
       "id": "checkpoint_dsu_online_checkpoint_read_this_first_in_any_new_session",
@@ -8689,7 +8689,7 @@
       "node_kind": "heading",
       "norm_label": "latest commits (newest last)",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L91"
+      "source_location": "L92"
     },
     {
       "id": "checkpoint_next_steps",
@@ -8701,7 +8701,7 @@
       "node_kind": "heading",
       "norm_label": "next steps",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L193"
+      "source_location": "L194"
     },
     {
       "id": "checkpoint_open_questions_asked_earlier_defaults_used",
@@ -8713,7 +8713,7 @@
       "node_kind": "heading",
       "norm_label": "open questions asked earlier (defaults used)",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L88"
+      "source_location": "L89"
     },
     {
       "id": "checkpoint_run_locally",
@@ -8737,7 +8737,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-10-28",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L257"
+      "source_location": "L258"
     },
     {
       "id": "checkpoint_update_2026_11_11",
@@ -8749,7 +8749,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-11-11",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L272"
+      "source_location": "L273"
     },
     {
       "id": "checkpoint_what_this_is",
@@ -26564,7 +26564,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L166",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
@@ -26586,7 +26586,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L193",
+      "source_location": "L194",
       "weight": 1.0
     },
     {
@@ -26597,7 +26597,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L249",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -26608,7 +26608,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L257",
+      "source_location": "L258",
       "weight": 1.0
     },
     {
@@ -26619,7 +26619,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L265",
+      "source_location": "L266",
       "weight": 1.0
     },
     {
@@ -26630,7 +26630,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L272",
+      "source_location": "L273",
       "weight": 1.0
     },
     {
@@ -26652,7 +26652,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L300",
+      "source_location": "L301",
       "weight": 1.0
     },
     {
@@ -26663,7 +26663,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L337",
+      "source_location": "L338",
       "weight": 1.0
     },
     {
@@ -26685,7 +26685,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L88",
+      "source_location": "L89",
       "weight": 1.0
     },
     {
@@ -26696,7 +26696,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L91",
+      "source_location": "L92",
       "weight": 1.0
     },
     {
@@ -26707,7 +26707,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -26718,7 +26718,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L332",
+      "source_location": "L333",
       "weight": 1.0
     },
     {
@@ -33211,7 +33211,7 @@
       "confidence_score": 0.95,
       "context": "ArrowLink",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L260",
+      "source_location": "L261",
       "weight": 1.0
     },
     {
@@ -33223,7 +33223,7 @@
       "confidence_score": 0.95,
       "context": "CardSlider",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L168",
+      "source_location": "L169",
       "weight": 1.0
     },
     {
@@ -33235,7 +33235,7 @@
       "confidence_score": 0.95,
       "context": "CareerShowcase",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -33259,7 +33259,7 @@
       "confidence_score": 0.95,
       "context": "FacultyGrid",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L333",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -33271,7 +33271,7 @@
       "confidence_score": 0.95,
       "context": "ModuleCards",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -33283,7 +33283,7 @@
       "confidence_score": 0.95,
       "context": "ProgramFaculty",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L333",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -33295,7 +33295,7 @@
       "confidence_score": 0.95,
       "context": "ProgramHero",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L176",
+      "source_location": "L177",
       "weight": 1.0
     },
     {
@@ -33319,7 +33319,7 @@
       "confidence_score": 0.95,
       "context": "Reveal",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L252",
+      "source_location": "L253",
       "weight": 1.0
     },
     {
@@ -33331,7 +33331,7 @@
       "confidence_score": 0.95,
       "context": "StoryCards",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L333",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -33343,7 +33343,7 @@
       "confidence_score": 0.95,
       "context": "TestimonialShowcase",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L333",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -33355,7 +33355,7 @@
       "confidence_score": 0.95,
       "context": "Testimonials",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L252",
+      "source_location": "L253",
       "weight": 1.0
     },
     {
@@ -33379,7 +33379,7 @@
       "confidence_score": 0.95,
       "context": "faculty",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -33391,7 +33391,7 @@
       "confidence_score": 0.95,
       "context": "flat",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L127",
+      "source_location": "L128",
       "weight": 1.0
     },
     {
@@ -33403,7 +33403,7 @@
       "confidence_score": 0.95,
       "context": "loadBlogPost",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L250",
+      "source_location": "L251",
       "weight": 1.0
     },
     {
@@ -33415,10 +33415,10 @@
       "confidence_score": 0.95,
       "context": "specEyebrow",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L180",
+      "source_location": "L181",
       "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "0941302eac36abe2e45a2d93f26e69e9d60f5e74"
+  "built_at_commit": "30b774d58ae54f01ea1606b4f90a9278d3080d38"
 }

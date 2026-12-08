@@ -17,7 +17,7 @@ import { testimonials } from '@/data/testimonials';
 import { TestimonialGrid } from '@/components/ui/Testimonial';
 import { ContactForm } from './ContactForm';
 import { PayOptions } from './PayOptions';
-import { ReferForm } from './ReferForm';
+import { NpfWidget } from './NpfWidget';
 import { StatNumber } from './StatNumber';
 import { CtaBand, InnerHero, type Crumb } from './InnerPage';
 import { ProgramHero } from './ProgramHero';
@@ -455,7 +455,7 @@ function ReferPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
   void prog;
   return (
     <>
-      <InnerHero banner={3} aside={<ReferForm />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
+      <InnerHero banner={3} aside={<NpfWidget />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
       {logos.length > 0 && (
         <Sec tone="white" center compact>
           <LogoWall imgs={logos} />
