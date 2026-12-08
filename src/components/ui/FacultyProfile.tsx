@@ -27,6 +27,7 @@ export function FacultyProfileLink({ f, tabIndex }: { f: FacultyInfo; tabIndex?:
   const name = titleName(f.name);
   const extra = facultyProfiles[profileKey(f.name)];
   const programme = f.programme ?? extra?.programme;
+  const photo = extra?.photo ?? f.src; // big, sharp portrait for the popup; falls back to the card photo
   const quals = (f.creds ?? '').split(/,(?![^(]*\))/).map((x) => x.trim()).filter(Boolean);
 
   useEffect(() => {
@@ -59,7 +60,7 @@ export function FacultyProfileLink({ f, tabIndex }: { f: FacultyInfo; tabIndex?:
                 </svg>
               </button>
               <div className={s.photo}>
-                {f.src ? <Image src={f.src} alt={name} fill sizes="(max-width: 700px) 100vw, 300px" className={s.img} /> : <span className={s.initials}>{initials(f.name)}</span>}
+                {photo ? <Image src={photo} alt={name} fill quality={92} sizes="(max-width: 700px) 100vw, 640px" className={s.img} /> : <span className={s.initials}>{initials(f.name)}</span>}
               </div>
               <div className={s.body}>
                 {programme && <p className={s.tag}>{programme} faculty</p>}

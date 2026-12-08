@@ -1,15 +1,17 @@
 // "View profile" popup text per faculty member. Programme-page bios are the original copy from the old site (old.dsuonline.com); Sushma Hiremath's text is client copy.
 // Key = name in lower case, without title or full stops (see profileKey).
-export type FacultyProfileText = { programme?: string; paragraphs: string[] };
+export type FacultyProfileText = { programme?: string; photo?: string; paragraphs: string[] };
 
 export const facultyProfiles: Record<string, FacultyProfileText> = {
   "anupama g": {
+    "photo": "/faculty/anupama-g.webp",
     "programme": "MBA",
     "paragraphs": [
       "Dr. Anupama G is a Professor of Marketing, Strategy & Brand Management with over 27 years of experience. She holds an MBA from the University of Calcutta, M.Phil. from West Bengal University of Technology, Ph.D. from Jain University, PGDCA from CMC Ltd, and a Leadership Certification from IIM Ahmedabad. She is a PhD Research Supervisor, has over 26 publications, and has received multiple Best Research Paper Awards at prestigious international conferences."
     ]
   },
   "richa tiwari": {
+    "photo": "/faculty/richa-tiwari.webp",
     "programme": "MBA",
     "paragraphs": [
       "Dr. Richa Tiwari is a Professor with over 21 years of academic and research experience in Management and Economics. She holds a Ph.D. in Management on “Smart City: Stakeholders’ Preparedness”, an MBA in Management Information Systems, an M.A. in Economics, and a Post Graduate Certificate in Operations Management from IIM Nagpur. A Certified Green Belt Six Sigma Professional, Dr. Tiwari specializes in Economics, Operations Management, Supply Chain Management, and Business Ethics.",
@@ -17,12 +19,14 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "rupasi m krishnamurthy": {
+    "photo": "/faculty/rupasi-m-krishnamurthy.webp",
     "programme": "MBA",
     "paragraphs": [
       "Bringing over 17 years of experience in education and administrative roles, Prof. Rupasi has taught a variety of subjects in Commerce and Business Administration programs, particularly in Finance and Accounting. She actively contributes to academic research, frequently co-presenting conference papers with MBA students. Her approach emphasizes bridging academic theory with industry practices, preparing students for successful careers in finance and business."
     ]
   },
   "s prabhakaran": {
+    "photo": "/faculty/s-prabhakaran.webp",
     "programme": "MBA",
     "paragraphs": [
       "Dr. S. Prabhakaran is an Assistant Professor specializing in Human Resource Management and Logistics & Supply Chain Management. He has published 10 research papers, including articles in Scopus-indexed and peer-reviewed journals. His research interests include Human Resource Analytics, Business Analytics, Organizational Performance, Healthcare Analytics, Artificial Intelligence, and Supply Chain Management. His academic work focuses on leveraging data-driven insights, digital transformation, and sustainable business practices to address contemporary organizational challenges.",
@@ -30,30 +34,35 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "vinita g nair": {
+    "photo": "/faculty/vinita-g-nair.webp",
     "programme": "MBA",
     "paragraphs": [
       "Dr. Vinitha G. Nair is an Associate Professor in the Department of Management with over 16 years of teaching experience and 3.5 years of industry experience. She holds a Ph.D. in Management (Finance), and her research interests include Digital Finance, FinTech, Sustainable Finance, ESG, Financial Markets, Blockchain, and Artificial Intelligence in Finance. She has published 20+ research papers in Scopus-indexed journals, international journals, and national and international conferences, along with a published patent and a textbook. She has also served in several academic leadership and administrative roles, including MBA Programme Chair, Department Examination Head, IQAC Coordinator, and Deputy Controller of Valuation. Her academic interests focus on research, innovation, curriculum development, and industry-oriented management education."
     ]
   },
   "k tasmayun sultana": {
+    "photo": "/faculty/k-tasmayun-sultana.webp",
     "programme": "MCA",
     "paragraphs": [
       "I am currently serving as an Assistant Professor and Course Coordinator at CDOE. I completed my MCA from NIT Warangal. My teaching interests include C++, DBMS, Web Technologies, and Cloud Computing."
     ]
   },
   "kavitha s n": {
+    "photo": "/faculty/kavitha-s-n.webp",
     "programme": "MCA",
     "paragraphs": [
       "Dr. Kavitha S N has over 15 years of teaching and research experience. She holds a Ph.D. in Computer Science and has published extensively in national and international journals."
     ]
   },
   "soni agrawal": {
+    "photo": "/faculty/soni-agrawal.webp",
     "programme": "MCA",
     "paragraphs": [
       "Assistant Professor and Course Coordinator at CDOE, DSU. Teaching areas include DBMS, Python, Web Programming, and Data Analytics."
     ]
   },
   "vasanth suriya v m": {
+    "photo": "/faculty/vasanth-suriya-v-m.webp",
     "programme": "MCA",
     "paragraphs": [
       "Dr. Vasanth Suriya V M is an Assistant Professor and Course Coordinator at the Centre for Distance & Online Education (CDOE), Dayananda Sagar University. He holds a Ph.D. in Mathematics from Vellore Institute of Technology (VIT), Vellore.",
@@ -62,6 +71,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "sudha n": {
+    "photo": "/faculty/sudha-n.webp",
     "programme": "BBA",
     "paragraphs": [
       "Dr. Sudha N holds a Ph.D. in Management from Garden City University, Bengaluru, and an MBA in Marketing from the University of Mysore. She brings over 13 years of experience in teaching, research, and academic administration. Her areas of specialization include Marketing Management, Marketing Research, Business Research Methodology, and Consumer Behaviour.",
@@ -70,6 +80,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "vismaya vishwa": {
+    "photo": "/faculty/vismaya-vishwa.webp",
     "programme": "BBA",
     "paragraphs": [
       "Prof. Vismaya Vishwa is a dedicated educator with a strong interdisciplinary background in English, Journalism, and Psychology. She holds an MA in English from The English and Foreign Languages University, Hyderabad, and has since been actively engaged in teaching Literature, Linguistics, and Journalism at both undergraduate and postgraduate levels.",
@@ -78,6 +89,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "sayani biswas": {
+    "photo": "/faculty/sayani-biswas.webp",
     "programme": "BBA",
     "paragraphs": [
       "Prof. Sayani Biswas is a dedicated academician and researcher with a strong expertise in marketing and consumer behavior. She holds a B.Com and M.Com in Marketing from the prestigious St. Xavier’s College, Kolkata, and has gained valuable experience as a Research Officer at the International Management Institute, Kolkata. Currently pursuing her Ph.D. at CHRIST (Deemed to be University), Bengaluru, Prof. Biswas’s research explores retail consumer behaviour, brand relationships, and experiential marketing, contributing to the growing body of knowledge in the field through rigorous quantitative and behavioural inquiry.",
@@ -86,6 +98,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "shruthi s v": {
+    "photo": "/faculty/shruthi-s-v.webp",
     "programme": "BCA",
     "paragraphs": [
       "Prof. Shruthi S V is a passionate academician and researcher committed to advancing education and innovation in Computer Science. She holds an M.Sc in Computer Science from Kuvempu University and a B.Ed from Davanagere Unuiversity. She has successfully qualified for the Karnataka State Eligibility Test (KSET) and is currently pursuing her Ph.D from Mysore University.",
@@ -94,6 +107,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "apoorva k a": {
+    "photo": "/faculty/apoorva-k-a.webp",
     "programme": "BCA",
     "paragraphs": [
       "With 15 years of experience in academia and curriculum development, Prof. Apoorva K A is a dedicated educator specializing in cybersecurity, data science, and digital forensics. She plays a key role in designing academic programs aligned with the National Education Policy (NEP) and industry standards, ensuring students receive relevant and future-ready education.",
@@ -102,6 +116,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "devika rajan": {
+    "photo": "/faculty/devika-rajan.webp",
     "programme": "BCA",
     "paragraphs": [
       "Prof. Devika Rajan is an Assistant Professor and Course Coordinator for the Bachelor of Computer Applications (BCA) and Master of Computer Applications (MCA) programmes. She holds a Master's degree in Computer Science with a specialization in Computer Networks.",
@@ -110,6 +125,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "aditi sood": {
+    "photo": "/faculty/aditi-sood.webp",
     "programme": "B.Com",
     "paragraphs": [
       "With a deep passion for teaching, Prof. Aditi Sood brings years of academic expertise and mentorship to her students.She completed her B.Com (Hons) in Business Accounting and Finance from Sri Aurobindo college of Commerce and management and M.com from Govt. College of Girls, Ludhiana, both affiliated from Panjab University, Chandigarh. Her journey as Assitant Professor began at Arya College, Ludhiana (affiliated with Panjab University), where she spent 5 years teaching Accounting and Finance to B.Com (Honours) students. Alongside her teaching responsibilities, she played a vital role in admissions, mentoring, and various college-level committees, gaining a well-rounded experience in academic leadership.",
@@ -118,6 +134,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "lokeshwari ck": {
+    "photo": "/faculty/lokeshwari-ck.webp",
     "programme": "B.Com",
     "paragraphs": [
       "Prof. Lokeshwari CK is a passionate academician with over 15 years of experience in commerce and management education. Currently pursuing Ph.D at Dayananda Sagar University., she holds an Executive Diploma in Financial Management, along with an M.Com from Bangalore University and a PGDM from Madhurai Kamaraj University. Her research focuses on taxation, financial auditing, and digital education, with numerous publications in reputed national and international journals.",
@@ -125,6 +142,7 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "pradnya kadam": {
+    "photo": "/faculty/pradnya-kadam.webp",
     "programme": "B.Com",
     "paragraphs": [
       "Prof. Ms. Pradnya Kadam has completed her Masters in Commerce From R. a Podar College of Commerce and Economics ( Affiliated to University of Mumbai ). Qualified SET From Savitribai Phule Pune University. B.Ed From SNDT University and LL.B From University of Mumbai. Currently Pursuing Ph.D From University of Mumbai. She is a dedicated Assistant Professor with over ten years of experience in higher education, specializing in Finance, Economics, Management, and Law. Committed to academic excellence and critical thinking, she fosters an inclusive and engaging learning environment that empowers students.",
@@ -134,12 +152,14 @@ export const facultyProfiles: Record<string, FacultyProfileText> = {
     ]
   },
   "vinitha g nair": {
+    "photo": "/faculty/vinitha-g-nair.webp",
     "programme": "MBA",
     "paragraphs": [
       "Dr. Vinitha G. Nair is an Associate Professor in the Department of Management with over 16 years of teaching experience and 3.5 years of industry experience. She holds a Ph.D. in Management (Finance), and her research interests include Digital Finance, FinTech, Sustainable Finance, ESG, Financial Markets, Blockchain, and Artificial Intelligence in Finance. She has published 20+ research papers in Scopus-indexed journals, international journals, and national and international conferences, along with a published patent and a textbook. She has also served in several academic leadership and administrative roles, including MBA Programme Chair, Department Examination Head, IQAC Coordinator, and Deputy Controller of Valuation. Her academic interests focus on research, innovation, curriculum development, and industry-oriented management education."
     ]
   },
   "sushma hiremath": {
+    "photo": "/faculty/sushma-hiremath.webp",
     "programme": "MCA",
     "paragraphs": [
       "Sushma Hiremath holds a Master of Computer Applications (MCA) degree and has 5 years and 7 months of teaching experience in the field of Computer Science and Applications.",
