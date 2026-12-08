@@ -75,7 +75,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
 ];
 
 export const announcements = [
-  'Admission Open for 2026 - Apply Now',
+  'Admission Open for Jan 2027 - Apply Now',
   'Scholarship Opportunities Available for Eligible Students',
   'Academic Calendar 2026-27 Published',
   'Placement Assistance Program Registrations Open',

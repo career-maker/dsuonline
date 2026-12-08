@@ -450,7 +450,7 @@ function ReferPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
   const prog = st.sections.find((x) => /programs offered/i.test(x.title));
   const terms = st.sections.find((x) => /terms/i.test(x.title));
   const logos = st.pre.filter((b) => b.t === 'img').map(imgOf);
-  const batch = st.pre.find((b): b is P => b.t === 'p' && /batch/i.test(b.x))?.x ?? 'Admissions Open for 2026 Batch';
+  const batch = st.pre.find((b): b is P => b.t === 'p' && /batch/i.test(b.x))?.x ?? 'Admissions Open for Jan 2027 Batch';
   const tcs = (terms ? terms.blocks.filter((b): b is Extract<Block, { t: 'ul' }> => b.t === 'ul').flatMap((b) => b.items) : []).filter(Boolean);
   void prog;
   return (
