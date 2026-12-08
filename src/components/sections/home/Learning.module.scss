@@ -243,6 +243,16 @@
   translate: -50% 0;
   border: 0;
   background: #000;
+
+  // browser full screen: fill the whole screen (the tile sizing above would leave it half width and shifted)
+  &:fullscreen {
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    min-width: 0;
+    aspect-ratio: auto;
+    translate: none;
+  }
 }
 
 // full-screen button over the video tile (top right, clear of YouTube's own bottom controls)

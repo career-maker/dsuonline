@@ -78,8 +78,8 @@
 
 .photo {
   position: relative;
-  align-self: stretch;
-  min-height: 380px;
+  align-self: end;
+  height: clamp(300px, 56vh, 440px); // medium-size portrait standing at the bottom; the white card keeps the rest
   margin: 28px 0 0 24px;
 
   @include down($bp-md) {
