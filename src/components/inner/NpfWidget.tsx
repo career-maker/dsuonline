@@ -18,6 +18,11 @@ export function NpfWidget({ widgetId = REFER_WIDGET, height = '400px', card }: {
       s.remove();
     };
   }, []);
-  const box = <div className="npf_wgts" data-height={height} data-w={widgetId} />;
+  // "loading" text sits behind the vendor iframe (which paints white once loaded)
+  const box = (
+    <div className={s.holder} style={{ minHeight: height }}>
+      <div className="npf_wgts" data-height={height} data-w={widgetId} />
+    </div>
+  );
   return card ? <div className={s.card}>{box}</div> : box;
 }

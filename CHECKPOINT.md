@@ -371,3 +371,4 @@ Zip photos (public/images/inner/*): about-why tabs (9), /about quality+FAQ photo
 - 2026-12-02: support@intersmart.in + abhiram@intersmart.in moved to BCC (new env ENQUIRY_ADMIN_BCC, mailer.ts bcc). CC = Ambareeshams@dsu.edu.in, abbas@dsu.edu.in. Deployed to LIVE (uploaded mailer.ts, build, pm2 restart; HTTP 200). Beta NOT updated (beta env/code still old). No real enquiry sent.
 
 - 2026-12-02 (later): user wants all 4 in CC, no BCC. Live + local ENQUIRY_ADMIN_CC = support@intersmart.in, abhiram@intersmart.in, Ambareeshams@dsu.edu.in, abbas@dsu.edu.in; ENQUIRY_ADMIN_BCC removed (mailer.ts bcc support stays, unused).
+Round: header phone hover flicker fix, Sushma card photo same size as others, Learning video Full screen button, NPF popup loads faster + no inner scroll, BBA/BCA/B.Com FAQ eligibility answer.

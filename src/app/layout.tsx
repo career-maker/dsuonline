@@ -40,6 +40,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={fontMain.variable} suppressHydrationWarning>
       <head>
+        {/* lead-form widget (NoPaperForms): warm the connection and fetch its script early so the popup form appears at once; it still only runs when a form opens */}
+        <link rel="preconnect" href="https://nq9rxwz9dw.in6.widgets.nopaperforms.com" />
+        <link rel="preload" as="script" href="https://nq9rxwz9dw.in6.widgets.nopaperforms.com/vemwgts.js" />
         <script
           // Google Tag Manager
           dangerouslySetInnerHTML={{

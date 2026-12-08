@@ -6,3 +6,23 @@
   box-shadow: 0 24px 60px rgb(7 17 44 / 35%);
   overflow: hidden;
 }
+
+// placeholder while the third-party form loads
+.holder {
+  position: relative;
+
+  &::before {
+    content: 'Loading form6';
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #6b7a99;
+    font-size: var(--t-body);
+  }
+
+  > div {
+    position: relative; // above the placeholder
+    background: transparent;
+  }
+}

@@ -9,6 +9,7 @@ export function VideoTile({ id, title, children }: { id: string; title: string; 
   const box = useRef<HTMLDivElement>(null);
   const [on, setOn] = useState(false);
   const [manual, setManual] = useState(false);
+  const frame = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
     const el = box.current;
@@ -25,7 +26,16 @@ export function VideoTile({ id, title, children }: { id: string; title: string; 
     <div ref={box} className={s.videoBox}>
       {children}
       {playing ? (
-        <iframe className={s.player} src={src} title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" />
+        <>
+          <iframe ref={frame} className={s.player} src={src} title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
+          {/* the tile is almost square but the video is landscape: one tap makes it full screen */}
+          <button type="button" className={s.fs} onClick={() => frame.current?.requestFullscreen?.()} aria-label="View video full screen">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+            </svg>
+            <span>Full screen</span>
+          </button>
+        </>
       ) : (
         <button type="button" className={s.play} onClick={() => setManual(true)} aria-label={`Play video: ${title}`}>
           <PlayIcon />
