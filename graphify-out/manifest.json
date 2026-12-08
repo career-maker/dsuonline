@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Page.tsx": {
-    "mtime": 1796717669.774507,
-    "seen": 1796717785.9639058,
-    "ast_hash": "2f08a761aebc8632d345d6d29fa5175e",
+    "mtime": 1796717861.359241,
+    "seen": 1796717962.7809134,
+    "ast_hash": "e25becd57036166521f3fdb90e38d260",
     "semantic_hash": ""
   },
   "src/components/inner/PayOptions.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796715691.066512,
-    "seen": 1796717785.9641256,
-    "ast_hash": "33bc36c1b57b6194a8cf54be2ed2b47b",
+    "mtime": 1796717786.580241,
+    "seen": 1796717962.7811174,
+    "ast_hash": "92aae48f3576028f54684e70e3a9afdd",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -561,12 +561,6 @@
     "mtime": 1794911206.4987242,
     "seen": 1794911257.0137966,
     "ast_hash": "0044db34fd227b4b919d6b59c2d3c94a",
-    "semantic_hash": ""
-  },
-  "src/components/inner/EmiCalculator.tsx": {
-    "mtime": 1795508878.3107953,
-    "seen": 1796032421.05381,
-    "ast_hash": "0c38d270c6de067307891664b146317b",
     "semantic_hash": ""
   },
   "src/components/inner/FeeTabs.tsx": {

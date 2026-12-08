@@ -24,7 +24,6 @@ import { ProgramHero } from './ProgramHero';
 import { ProgramAdvantage } from './ProgramAdvantage';
 import { ProgramAbout } from './ProgramAbout';
 import { ProgramFees } from './ProgramFees';
-import { EmiCalculator } from './EmiCalculator';
 import { ProgramCurriculum } from './ProgramCurriculum';
 import { ProgramLearning } from './ProgramLearning';
 import { ProgramEligibility } from './ProgramEligibility';
@@ -937,23 +936,13 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
           </Sec>,
         );
       }
-      // programme pages: personalised admission guidance right under the fee table (replaced the EMI calculator, client 2026-11-24)
+      // programme pages: personalised admission guidance right under the fee table (client 2026-11-24; EMI calculator removed from every programme page)
       if (programLinks) {
         nodes.push(
           <Sec key={`${key}-guidance`} tone="white" compact id="admission-guidance">
             <ProgramGuidance name={progShortName} code={slug.replace(/^online-/, '')} degree={/^(mba|mca)$/.test(slug.replace(/^online-/, '')) ? "Master's degree" : "Bachelor's degree"} dual={dualOn(slug) && !!facts?.find((f) => /^elective$/i.test(f.label)) && !!dualCopy[slug]} />
           </Sec>,
         );
-        // EMI planner after the guidance (client 2026-11-24): every programme except MBA. Shared template, so MBA is skipped here.
-        const totalRow = tables.flatMap((tb) => tb.rows).find((r) => /^total fees?/i.test(r[0] ?? ''));
-        const total = Number((totalRow?.[1] ?? '').replace(/[^\d]/g, ''));
-        if (slug !== 'online-mba' && total > 10000) {
-          nodes.push(
-            <Sec key={`${key}-emi`} tone={nextTone()} eyebrow="Plan Your Payments" title="EMI Calculator">
-              <EmiCalculator total={total} program={({ mca: 'MCA', bba: 'BBA', bca: 'BCA', bcom: 'B.Com' } as Record<string, string>)[slug.replace(/^online-/, '')] ?? 'programme'} />
-            </Sec>,
-          );
-        }
       }
       // (programme pages: "Career Path" + "Industries" under the fee block are shown after the testimonials, see careerNode)
       continue;
