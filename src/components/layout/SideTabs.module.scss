@@ -132,6 +132,21 @@ $w: clamp(40px, #{u(54)}, 54px);
   display: none;
 }
 
+.wa {
+  background: #25d366;
+  color: #fff;
+  border-radius: 50%;
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.55);
+  }
+}
+
+.waIcon {
+  width: 52%;
+  height: 52%;
+}
+
 // ---------- desktop: exact geometry of the 1920 artboard
 @include up($bp-lg) {
   .tabs {
@@ -173,9 +188,13 @@ $w: clamp(40px, #{u(54)}, 54px);
     }
   }
 
-  // no sticky call button on desktop (kept on phones/tablets below)
+  // no sticky call button on desktop (kept on phones/tablets below); WhatsApp takes its place
   .call {
     display: none;
+  }
+
+  .wa {
+    margin-top: u(15);
   }
 }
 
@@ -186,7 +205,7 @@ $w: clamp(40px, #{u(54)}, 54px);
     bottom: 0;
     left: 0;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 52px;
     gap: 0;
     padding-bottom: env(safe-area-inset-bottom);
     background: #fff;
@@ -242,6 +261,11 @@ $w: clamp(40px, #{u(54)}, 54px);
     display: block;
     width: 20px;
     height: 20px;
+  }
+
+  .wa {
+    grid-column: 4;
+    border-radius: 0;
   }
 
   .callTxt {

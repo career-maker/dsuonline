@@ -2,7 +2,7 @@
 export type AdvantageCard = { icon: 'degree' | 'clock' | 'book' | 'play' | 'exam' | 'alumni' | 'globe' | 'growth'; title: string; text: string };
 
 export const advantageCards: AdvantageCard[] = [
-  { icon: 'degree', title: 'UGC-Entitled Degree', text: 'At par with regular on-campus degrees' },
+  { icon: 'degree', title: 'UGC-Entitled Degree', text: 'On par with regular on-campus degrees' },
   { icon: 'clock', title: 'Flexible Learning', text: '100% online learning at a flexible pace' },
   { icon: 'book', title: 'Industry-Relevant', text: 'Curriculum with in-demand electives' },
   { icon: 'play', title: 'Learn Your Way', text: 'Live online sessions and recorded content' },

@@ -986,15 +986,39 @@
   },
   {
    "t": "p",
-   "x": "Yes. A student can pursue two academic programmes, one in full time physical mode and another in Open and Distance Learning ( ODL ) / Online Mode ; or upto two ODL / Online Programmes simultaneously"
+   "x": "Yes. A student can pursue two academic programmes, one in full time physical mode and another in Online Mode; or upto two Online Programmes simultaneously"
   },
   {
    "t": "q",
-   "x": "Is the online BBA /B.Com / BCA / MBA / MCA degree equal to a regular degree?"
+   "x": "Is the online MBA/ MCA/ BBA/ BCA/ B.Com degree equal to a regular degree?"
   },
   {
    "t": "p",
    "x": "Yes. DSU’s online degree courses are equivalent to traditional on‑campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies."
+  },
+  {
+   "t": "q",
+   "x": "How many credits does this program offer?"
+  },
+  {
+   "t": "p",
+   "x": "MBA  - 102"
+  },
+  {
+   "t": "p",
+   "x": "MCA - 84"
+  },
+  {
+   "t": "p",
+   "x": "BBA - 133"
+  },
+  {
+   "t": "p",
+   "x": "BCA - 128"
+  },
+  {
+   "t": "p",
+   "x": "B.Com -129"
   },
   {
    "t": "q",
@@ -1059,11 +1083,11 @@
   },
   {
    "t": "q",
-   "x": "Is the online MBA degree recognised and at par with a regular on-campus degree?"
+   "x": "Is the online MBA degree recognised and on par with a regular on-campus degree?"
   },
   {
    "t": "p",
-   "x": "Yes. The online MBA degree from DSU is considered at par with an on-campus degree."
+   "x": "Yes. The online MBA degree from DSU is considered on par with an on-campus degree."
   },
   {
    "t": "q",

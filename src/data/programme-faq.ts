@@ -29,7 +29,7 @@ export function faqFor(x: FaqInput): { title: string; lead: string; items: FaqIt
         { q: 'What is an Online MBA with dual specialization?', a: 'A dual specialisation MBA means you study two management electives within one MBA programme, for example Financial Management with Business Analytics. You graduate with expertise in two business functions instead of one.' },
         { q: 'Is dual specialisation compulsory in the DSU Online MBA?', a: 'Yes. The DSU Online MBA is offered with a dual specialisation only. Every learner chooses two of the eight electives.' },
         { q: 'Which specialisations can I choose for my dual specialisation?', a: 'The Online MBA offers eight electives: Financial Management, Human Resource Management, Marketing Management, IT & Systems Management, Supply Chain Management, Entrepreneurship, Business Analytics and Artificial Intelligence. Our admission counsellors can confirm the combinations available for your batch.' },
-        { q: 'Is the DSU Online MBA with dual specialisation UGC-Entitled?', a: 'Yes. The Online MBA from Dayananda Sagar University is a UGC-Entitled degree, at par with regular on-campus degrees.' },
+        { q: 'Is the DSU Online MBA with dual specialisation UGC-Entitled?', a: 'Yes. The Online MBA from Dayananda Sagar University is a UGC-Entitled degree, on par with regular on-campus degrees.' },
         { q: 'How long is the Online MBA with dual specialisation?', a: 'The Online MBA runs for 2 years across 4 semesters, with 102 total credits.' },
         { q: 'What are the fees for the DSU Online MBA?', a: 'The total programme fee for the Online MBA with dual specialisation is ₹1,30,000, payable semester-wise.' },
         { q: 'Which dual specialisation is best for my career?', a: 'It depends on your goals. Pairing a core function with a technology area, such as Marketing with Business Analytics or Finance with Artificial Intelligence, suits data-driven roles. Pairing two core functions, such as Marketing with HR, suits general management roles. A counsellor can help you decide.' },
@@ -41,7 +41,7 @@ export function faqFor(x: FaqInput): { title: string; lead: string; items: FaqIt
   const n = x.name;
   const items: FaqItem[] = [];
   if (x.about) items.push({ q: `What is the Online ${n} at DSU Online?`, a: x.about });
-  items.push({ q: `Is the DSU Online ${n} UGC-Entitled?`, a: `Yes. The Online ${n} from Dayananda Sagar University is a UGC-Entitled degree, at par with regular on-campus degrees.` });
+  items.push({ q: `Is the DSU Online ${n} UGC-Entitled?`, a: `Yes. The Online ${n} from Dayananda Sagar University is a UGC-Entitled degree, on par with regular on-campus degrees.` });
   if (x.years && x.semesters) items.push({ q: `How long is the Online ${n}?`, a: `The Online ${n} runs for ${x.years} years across ${x.semesters} semesters${x.credits ? `, with ${x.credits} total credits` : ''}.` });
   if (x.fee) items.push({ q: `What are the fees for the DSU Online ${n}?`, a: `The total programme fee for the Online ${n} is ${rupees(x.fee)}, payable semester-wise.` });
   if (x.electives.length) items.push({ q: `Which specialisations can I choose in the Online ${n}?`, a: `The Online ${n} offers ${x.electives.length} electives: ${list(x.electives)}. Our admission counsellors can confirm the options available for your batch.` });

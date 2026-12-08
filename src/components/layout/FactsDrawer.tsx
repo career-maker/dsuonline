@@ -9,7 +9,7 @@ const rows: [string, string][] = [
   ['UGC & DEB Approved', 'Yes'],
   ['Approved for Higher Education in India', 'Yes'],
   ['Fees', 'Low as compared to On Campus'],
-  ['Education Quality', 'At par with On Campus learning'],
+  ['Education Quality', 'On par with On Campus learning'],
   ['Global Recognition', 'Yes'],
   ['Learning Mode', 'Completely Online at Flexible Pace'],
   ['Learning Session', 'Pre recorded + Live Session over weekend'],

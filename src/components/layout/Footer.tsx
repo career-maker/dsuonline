@@ -1,6 +1,6 @@
 import Image from 'next/image';
+import { programs } from '@/data/programs';
 import Link from 'next/link';
-import { programs, specializationHref } from '@/data/programs';
 import { footerColumns, site } from '@/data/site';
 import { BrochureForm } from './BrochureForm';
 import { FooterGroup } from './FooterGroup';
@@ -77,31 +77,7 @@ export function Footer() {
         </div>
 
         <div className={s.specs}>
-          {programs.slice(0, 4).map((p) => (
-            <FooterGroup key={p.code} tag="section" className={`${s.spec} ${s[p.code]}`} title={`${p.name} Specializations`}>
-              <ul>
-                {p.specializations.map((sp) => (
-                  <li key={sp.slug}>
-                    <Link prefetch={false} href={specializationHref(p, sp)}>{sp.name}</Link>
-                  </li>
-                ))}
-              </ul>
-            </FooterGroup>
-          ))}
-          <div className={s.col5}>
-            {programs.slice(4).map((p) => (
-              <FooterGroup key={p.code} tag="section" className={`${s.spec} ${s[p.code]}`} title={`${p.name} Specializations`}>
-                <ul>
-                  {p.specializations.map((sp) => (
-                    <li key={sp.slug}>
-                      <Link prefetch={false} href={specializationHref(p, sp)}>{sp.name}</Link>
-                    </li>
-                  ))}
-                </ul>
-              </FooterGroup>
-            ))}
-            <BrochureForm />
-          </div>
+          <BrochureForm />
         </div>
       </div>
 

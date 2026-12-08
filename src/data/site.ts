@@ -25,6 +25,7 @@ export type NavLink = { label: string; href: string };
 export const mainNav: NavLink[] = [
   { label: 'About', href: '/about' },
   { label: 'Admission', href: '/admission' },
+  { label: 'International Learners', href: '/international-learners' },
   { label: 'Refer', href: '/refer' },
   { label: 'Contact', href: '/contact-us' },
 ];
@@ -33,7 +34,6 @@ export const mainNav: NavLink[] = [
 export const moreNav: NavLink[] = [
   { label: 'Academics', href: '/academics-at-dsu' },
   { label: 'Why DSU Online', href: '/why-dsu-online' },
-  { label: 'International Learners', href: '/international-learners' },
   { label: 'Student Testimonials', href: '/student-testimonials' },
   { label: 'Placements', href: '/placements' },
   { label: 'Student Support', href: '/student-support' },

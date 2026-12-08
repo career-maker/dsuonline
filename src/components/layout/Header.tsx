@@ -179,8 +179,8 @@ export function Header() {
         <nav className={`${s.nav} ${menuOpen ? s.navOpen : ''} ${held ? s.held : ''}`} data-lenis-prevent aria-label="Primary" onMouseLeave={() => setHeld(false)}>
           <ul>
             <li>
-              <Link prefetch={false} href="/" className={s.homeLink} aria-label="Home" onClick={closeAll}>
-                <Image className={s.ico} src="/icons/hdr-home.png" alt="" width={18} height={19} />
+              <Link prefetch={false} href="/" onClick={closeAll}>
+                Home
               </Link>
             </li>
             <li ref={progRef} className={s.hasMenu}>
@@ -200,9 +200,6 @@ export function Header() {
                       <span className={s.code}>{p.name}</span>
                       <span className={s.txt}>
                         <b>{p.fullName}</b>
-                        <small>
-                          {p.duration} · Total fees INR {p.totalFee}
-                        </small>
                       </span>
                       <span className={s.arr} aria-hidden="true">
                         →
@@ -282,8 +279,11 @@ export function Header() {
               </div>
             )}
           </div>
-          <a href={`tel:${site.phone}`} className={s.phone}>
-            <Image className={s.ico} src="/icons/hdr-phone.png" alt="" width={22} height={23} /> {site.phoneLabel}
+          <a href={`tel:${site.phone}`} className={s.phone} aria-label={`Call ${site.phoneLabel}`}>
+            <span className={s.phonePill}>
+              <Image className={s.ico} src="/icons/hdr-phone.png" alt="" width={22} height={23} />
+              <span className={s.phoneTxt}>{site.phoneLabel}</span>
+            </span>
           </a>
           <a href={site.learnerLogin} className={s.login} target="_blank" rel="noopener noreferrer">
             <Image className={s.ico} src="/icons/hdr-user.png" alt="" width={25} height={25} /> Learner Login

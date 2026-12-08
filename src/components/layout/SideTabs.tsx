@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { site } from '@/data/site';
-import { PhoneIcon } from '@/components/ui/icons';
+import { PhoneIcon, WhatsAppIcon } from '@/components/ui/icons';
 import { useEnquiry } from './EnquiryProvider';
 import s from './SideTabs.module.scss';
 
@@ -20,6 +20,9 @@ export function SideTabs() {
         <Image src="/icons/side-call.png" alt="" width={50} height={50} className={s.callImg} />
         <PhoneIcon className={s.callSvg} aria-hidden="true" />
         <span className={s.callTxt}>Call us</span>
+      </a>
+      <a href={`https://wa.me/${site.phone.replace(/\D/g, '')}`} className={`${s.ico} ${s.wa}`} aria-label="Chat with us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <WhatsAppIcon className={s.waIcon} />
       </a>
     </aside>
   );

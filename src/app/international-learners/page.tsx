@@ -173,7 +173,7 @@ export default function InternationalLearners() {
         <div className={`${s.wrap} ${s.par}`}>
           <div data-reveal>
             <p className={s.eyebrow}>Same degree, new way</p>
-            <h2>At par with DSU&apos;s on-campus degrees</h2>
+            <h2>On par with DSU&apos;s on-campus degrees</h2>
             <p className={s.sub}>An online degree from DSU holds the same academic standing as its regular on-campus degree. The only difference is where you sit while you earn it.</p>
             <ul className={s.checks}>
               {parChecks.map((c) => (

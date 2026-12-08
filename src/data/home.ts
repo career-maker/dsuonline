@@ -244,9 +244,9 @@ export const faqs = [
     q: 'Is DSU Online approved by the UGC?',
     a: 'Yes. All online program programs offered by DSU Online are UGC-Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees.',
   },
-  { q: 'Can I apply for multiple programs at DSU Online?', a: 'Yes. A student can pursue two academic programmes, one in full time physical mode and another in Open and Distance Learning ( ODL ) / Online Mode ; or upto two ODL / Online Programmes simultaneously' },
+  { q: 'Can I apply for multiple programs at DSU Online?', a: 'Yes. A student can pursue two academic programmes, one in full time physical mode and another in Online Mode; or upto two Online Programmes simultaneously' },
   {
-    q: 'Is the online BBA IB.Com I BCA I MBA I MCA degree equal to a regular degree?',
+    q: 'Is the online MBA/ MCA/ BBA/ BCA/ B.Com degree equal to a regular degree?',
     a: 'Yes. DSU’s online program courses are equivalent to traditional on‑campus degrees, as per UGC guidelines, and are recognized across industries and for higher studies.',
   },
   {
