@@ -32,8 +32,9 @@
 .dialog {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 270px) minmax(0, 1fr);
   grid-template-rows: minmax(0, 1fr);
+  align-items: end;
   width: min(900px, 100%);
   max-height: calc(100svh - 32px);
   overflow: hidden;
@@ -45,6 +46,7 @@
   @include down($bp-md) {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
+    align-items: start;
     overflow-y: auto;
     overscroll-behavior: contain;
   }
@@ -64,6 +66,7 @@
   background: #fff;
   color: #0b1f4d;
   box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+  border: 1px solid #e3e8f4;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
 
@@ -75,18 +78,22 @@
 
 .photo {
   position: relative;
-  min-height: 340px;
-  background: linear-gradient(160deg, #102a66, #1d5bd8);
+  align-self: stretch;
+  min-height: 380px;
+  margin: 28px 0 0 24px;
 
   @include down($bp-md) {
+    align-self: auto;
     min-height: 0;
-    height: clamp(220px, 56vw, 320px);
+    height: clamp(240px, 62vw, 340px);
+    margin: 22px 0 0;
   }
 }
 
+// the portrait keeps its own proportions (contain, never stretched), standing on the bottom edge of the card like the old site
 .img {
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
+  object-position: bottom center;
 }
 
 .initials {
@@ -94,7 +101,7 @@
   inset: 0;
   display: grid;
   place-items: center;
-  color: #fff;
+  color: #1d5bd8;
   font-size: 72px;
   font-weight: 700;
   letter-spacing: 0.04em;
