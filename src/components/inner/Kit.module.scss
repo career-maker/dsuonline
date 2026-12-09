@@ -1408,6 +1408,11 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
     line-height: 1.2;
     font-weight: 700;
     color: $ink;
+
+    // designations wrap to 3 lines in the 5-up row: keep every message starting at the same height
+    @media (min-width: 1100px) {
+      min-height: 3.6em;
+    }
   }
 }
 
@@ -1427,7 +1432,7 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .leadRole {
-  min-height: 2.7em;
+  min-height: 1.35em;
   margin-top: 6px;
   font-size: var(--t-sm);
   line-height: 1.35;
