@@ -1,22 +1,22 @@
-# Graph Report - dsu online  (2026-12-08)
+# Graph Report - dsu online  (2026-12-09)
 
 ## Corpus Check
-- 145 files · ~117,008 words
+- 145 files · ~117,182 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 57 file(s) not represented in the graph (top: .scss 54, (none) 2, .ico 1)
 
 ## Summary
-- 822 nodes · 1976 edges · 45 communities (37 shown, 8 thin omitted)
+- 823 nodes · 1978 edges · 41 communities (34 shown, 7 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 32 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8b20a2d5`
+- Built from commit: `d68266f6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- FacultyArticles.tsx
+- Testimonial.tsx
 - Page.tsx
 - CardSlider
 - scrape.py
@@ -30,31 +30,27 @@
 - content.ts
 - DSU Online website (Next.js)
 - AGENTS.md
-- Footer.tsx
+- programs.ts
 - CLAUDE.md
-- Header.tsx
-- home.ts
-- curriculumData.ts
-- ArrowLink
-- parse.ts
+- FacultyArticles.tsx
 - app/page.tsx
+- curriculumData.ts
+- faculty
+- parse.ts
+- SideTabs.tsx
 - site.ts
 - proxy.ts
 - icons.tsx
-- react
+- EnquiryProvider.tsx
 - mailer.ts
-- About.tsx
 - programme-faq.ts
 - InnerPage.tsx
 - specViews
-- Learning.tsx
-- Hero.tsx
 - next
 - layout.tsx
 - ContentPage
-- ProgramEligibility.tsx
 - ProgramAbout.tsx
-- electiveIcons.tsx
+- react
 - ProgramAdvantage.tsx
 - section-heads.ts
 - FeeTabs.tsx
@@ -86,15 +82,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (45 total, 8 thin omitted)
+## Communities (41 total, 7 thin omitted)
 
-### Community 0 - "FacultyArticles.tsx"
-Cohesion: 0.07
-Nodes (37): Card(), initials(), Item, avatar(), FacultyArticles(), FacultyCard(), FacultyCardData, FacultyStrip() (+29 more)
+### Community 0 - "Testimonial.tsx"
+Cohesion: 0.12
+Nodes (20): Avatar(), AvatarFallback(), AvatarImage(), Card(), CardContent(), CardFooter(), cx(), P (+12 more)
 
 ### Community 1 - "Page.tsx"
 Cohesion: 0.09
-Nodes (23): FaqList(), LeaderGrid(), Tabs(), DataTable(), ADMISSION_PHOTOS, BANNERS, BANNERS_MOBILE, contactSocial (+15 more)
+Nodes (17): ADMISSION_PHOTOS, BANNERS, BANNERS_MOBILE, contactSocial, ELECTIVE_PHOTOS, P, Props, Seg (+9 more)
 
 ### Community 2 - "CardSlider"
 Cohesion: 0.06
@@ -105,16 +101,16 @@ Cohesion: 0.06
 Nodes (20): git(), lap(), curl(), local(), main(), optimize_image(), cfmail(), clean() (+12 more)
 
 ### Community 4 - "ContactForm.tsx"
-Cohesion: 0.17
-Nodes (20): ContactForm(), empty, Phase, CallbackForm(), Phase, programmes, CountryPicker(), Flag() (+12 more)
+Cohesion: 0.16
+Nodes (20): ContactForm(), empty, Phase, CallbackForm(), Phase, programmes, formCountries, CountryPicker() (+12 more)
 
 ### Community 5 - "package.json"
-Cohesion: 0.05
-Nodes (37): eslintConfig, dependencies, gsap, lenis, next, nodemailer, react, react-dom (+29 more)
+Cohesion: 0.06
+Nodes (35): eslintConfig, dependencies, gsap, lenis, next, nodemailer, react, react-dom (+27 more)
 
 ### Community 6 - "Kit.tsx"
-Cohesion: 0.09
-Nodes (27): Update: common sections + specialization template, CardGrid(), Checklist(), ContactRow(), CtaLink(), DocList(), FacultyGrid(), FacultyShowcase() (+19 more)
+Cohesion: 0.11
+Nodes (23): Tabs(), CardGrid(), Checklist(), ContactRow(), CtaLink(), DataTable(), DocList(), FacultyShowcase() (+15 more)
 
 ### Community 7 - "compilerOptions"
 Cohesion: 0.11
@@ -122,7 +118,7 @@ Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 
 ### Community 8 - "international-learners/page.tsx"
 Cohesion: 0.09
-Nodes (37): feeRows, heroUsps, img(), InternationalLearners(), metadata, money(), RATE, tints (+29 more)
+Nodes (37): gsap, feeRows, heroUsps, img(), InternationalLearners(), metadata, money(), RATE (+29 more)
 
 ### Community 9 - "DSU Online — CHECKPOINT (read this first in any new session)"
 Cohesion: 0.12
@@ -133,100 +129,88 @@ Cohesion: 0.33
 Nodes (5): Crawling & Beta Stage (SEO), Deploy to Server (dsuonline.intersmarthosting.in), Notes, Quick Deploy Command, SSH & Server Details (For Any AI Agent / Developer)
 
 ### Community 11 - "content.ts"
-Cohesion: 0.06
-Nodes (51): groups, metadata, SitemapPage(), sitemap(), bannerBlurb(), bannerDuration(), BLURB_OVERRIDES, generateMetadata() (+43 more)
+Cohesion: 0.13
+Nodes (27): groups, metadata, SitemapPage(), sitemap(), bannerBlurb(), bannerDuration(), BLURB_OVERRIDES, generateMetadata() (+19 more)
 
 ### Community 12 - "DSU Online website (Next.js)"
 Cohesion: 0.33
 Nodes (5): Configuration (`.env.production`), Deploy, DSU Online website (Next.js), Requirements, Update
 
-### Community 14 - "Footer.tsx"
-Cohesion: 0.35
-Nodes (7): BrochureForm(), Footer(), FooterGroup(), subscribe(), ChevronDown(), DownloadIcon(), footerColumns
+### Community 14 - "programs.ts"
+Cohesion: 0.25
+Nodes (9): BrochureForm(), Footer(), FooterGroup(), subscribe(), ChevronDown(), DownloadIcon(), Program, programs (+1 more)
 
-### Community 16 - "Header.tsx"
-Cohesion: 0.28
-Nodes (7): react-dom, Header(), Hit, MenuIcon(), UserIcon(), mainNav, moreNav
+### Community 16 - "FacultyArticles.tsx"
+Cohesion: 0.13
+Nodes (20): react-dom, Card(), initials(), Item, avatar(), FacultyArticles(), FacultyCard(), FacultyCardData (+12 more)
 
-### Community 18 - "home.ts"
-Cohesion: 0.14
-Nodes (13): articles, awards, BentoTile, blogs, careerTabs, certifications, faculty, faqs (+5 more)
+### Community 18 - "app/page.tsx"
+Cohesion: 0.06
+Nodes (48): Architecture, homeFaqs, HomePage(), StatNumber(), About(), AboutBand(), aboutPhotos, Careers() (+40 more)
 
 ### Community 19 - "curriculumData.ts"
 Cohesion: 0.17
 Nodes (13): bad, buildCurriculum(), CurData, CurElective, CurRow, CurSem, fix(), LETTERS (+5 more)
 
-### Community 21 - "ArrowLink"
-Cohesion: 0.19
-Nodes (12): EnquireButton(), ProgramHero(), ProgramHeroProps, useEnquiry(), order, photos, Rect, ArrowLink() (+4 more)
+### Community 21 - "faculty"
+Cohesion: 0.40
+Nodes (6): Update: common sections + specialization template, FacultyGrid(), StoryCards(), faculty(), ProgramFaculty(), TestimonialGrid()
 
 ### Community 22 - "parse.ts"
-Cohesion: 0.18
-Nodes (12): cleanBlocks(), isNote(), isQuote(), asImg(), Faq, Img, parseFaq(), parseFaqByQuestionMarks() (+4 more)
+Cohesion: 0.15
+Nodes (15): cleanBlocks(), isNote(), isQuote(), FaqList(), LeaderGrid(), short(), asImg(), Faq (+7 more)
 
-### Community 23 - "app/page.tsx"
-Cohesion: 0.27
-Nodes (13): homeFaqs, HomePage(), About(), Careers(), Faq(), Hero(), Learning(), ProgramsBand() (+5 more)
+### Community 23 - "SideTabs.tsx"
+Cohesion: 0.60
+Nodes (3): SideTabs(), PhoneIcon(), WhatsAppIcon()
 
 ### Community 24 - "site.ts"
-Cohesion: 0.18
-Nodes (8): tickerItems, iconSize, announcements, NavLink, showAnnouncement, showFacultyInsights, showHomeBlogs, showHomeCareers
+Cohesion: 0.22
+Nodes (8): announcements, footerColumns, mainNav, moreNav, NavLink, showAnnouncement, showHomeBlogs, showHomeCareers
 
 ### Community 25 - "proxy.ts"
 Cohesion: 0.40
 Nodes (3): legacyRedirects, config, map
 
 ### Community 26 - "icons.tsx"
-Cohesion: 0.23
-Nodes (5): SideTabs(), base, P, PhoneIcon(), WhatsAppIcon()
+Cohesion: 0.15
+Nodes (10): FactsDrawer(), OPEN_FACTS, rows, Header(), Hit, base, CloseIcon(), MenuIcon() (+2 more)
 
-### Community 27 - "react"
-Cohesion: 0.18
-Nodes (9): react, NpfWidget(), EnquiryModal(), EnquiryContext, EnquiryProvider(), OPEN_FACTS, rows, CloseIcon() (+1 more)
+### Community 27 - "EnquiryProvider.tsx"
+Cohesion: 0.25
+Nodes (5): NpfWidget(), EnquiryModal(), EnquiryContext, brochureWidget, site
 
 ### Community 28 - "mailer.ts"
 Cohesion: 0.21
 Nodes (16): nextConfig, clean(), hits, limited(), POST(), adminMail(), Enquiry, esc() (+8 more)
-
-### Community 29 - "About.tsx"
-Cohesion: 0.23
-Nodes (8): Architecture, StatNumber(), AboutBand(), aboutPhotos, Counter(), aboutCopy, aboutFeatures, aboutStats
 
 ### Community 30 - "programme-faq.ts"
 Cohesion: 0.40
 Nodes (4): faqFor(), FaqInput, FaqItem, rupees()
 
 ### Community 31 - "InnerPage.tsx"
-Cohesion: 0.15
-Nodes (24): Accordion(), Flow(), isInternal(), Pic(), Qa(), InnerPage(), isFaq(), isStep() (+16 more)
+Cohesion: 0.09
+Nodes (41): Accordion(), BlogIndex(), BlogPost(), Chunk, EnquireButton(), Flow(), isInternal(), Pic() (+33 more)
 
 ### Community 32 - "specViews"
 Cohesion: 0.24
 Nodes (12): CareerFlip(), Head(), LearningCards(), lsIcon(), careers(), isP(), learningCards(), specEyebrow() (+4 more)
 
-### Community 33 - "Learning.tsx"
-Cohesion: 0.31
-Nodes (5): VideoTile(), Props, Rect, PlayIcon(), bentoTiles
-
-### Community 34 - "Hero.tsx"
-Cohesion: 0.33
-Nodes (4): first, slidePos, slideSize, heroSlides
-
 ### Community 35 - "next"
-Cohesion: 0.17
-Nodes (6): next, app, { createServer }, handle, next, Pic
+Cohesion: 0.15
+Nodes (8): next, app, { createServer }, handle, next, metadata, OG_IMAGE, SITE_URL
 
 ### Community 36 - "layout.tsx"
-Cohesion: 0.16
-Nodes (10): fontMain, metadata, RootLayout(), FactsDrawer(), NavProgress(), mark(), NewTabLinks(), Preloader() (+2 more)
+Cohesion: 0.15
+Nodes (11): lenis, fontMain, metadata, RootLayout(), EnquiryProvider(), NavProgress(), mark(), NewTabLinks() (+3 more)
 
 ### Community 38 - "ContentPage"
-Cohesion: 0.14
-Nodes (26): CertFlip(), slugify(), ClassApart(), LogoWall(), Pic(), Sec(), Split(), Body() (+18 more)
+Cohesion: 0.13
+Nodes (28): CertFlip(), slugify(), ClassApart(), LogoWall(), Pic(), Sec(), Split(), Body() (+20 more)
 
-### Community 39 - "ProgramEligibility.tsx"
-Cohesion: 0.60
-Nodes (3): criteria(), iconOf(), ProgramEligibility()
+### Community 41 - "react"
+Cohesion: 0.12
+Nodes (16): react, Pic, ICON_BY_SLUG, ICONS, MAP, P, Blogs(), MONTHS (+8 more)
 
 ### Community 42 - "ProgramAdvantage.tsx"
 Cohesion: 0.17
@@ -239,22 +223,22 @@ Nodes (4): dash(), FeeTable(), feeTitle(), FeeTabs()
 ## Knowledge Gaps
 - **6 isolated node(s):** `sass`, `@types/node`, `@types/nodemailer`, `@types/react`, `@types/react-dom` (+1 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 274 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `next` connect `next` to `FacultyArticles.tsx`, `Page.tsx`, `CardSlider`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `Footer.tsx`, `Header.tsx`, `home.ts`, `curriculumData.ts`, `ArrowLink`, `app/page.tsx`, `site.ts`, `proxy.ts`, `icons.tsx`, `mailer.ts`, `InnerPage.tsx`, `Learning.tsx`, `Hero.tsx`, `layout.tsx`, `not-found.tsx`, `ProgramAbout.tsx`, `ProgramAdvantage.tsx`?**
+- **Why does `next` connect `next` to `Testimonial.tsx`, `Page.tsx`, `CardSlider`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `SideTabs.tsx`, `proxy.ts`, `icons.tsx`, `mailer.ts`, `InnerPage.tsx`, `layout.tsx`, `not-found.tsx`, `ProgramAbout.tsx`, `react`, `ProgramAdvantage.tsx`?**
   _High betweenness centrality (0.180) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `ContentPage()` (e.g. with `Architecture` and `isP()`) actually correct?**
   _`ContentPage()` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `sass`, `@types/node`, `@types/nodemailer` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `FacultyArticles.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `FacultyArticles.tsx`, `Page.tsx`, `CardSlider`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `Footer.tsx`, `Header.tsx`, `home.ts`, `curriculumData.ts`, `ArrowLink`, `parse.ts`, `app/page.tsx`, `icons.tsx`, `About.tsx`, `InnerPage.tsx`, `Learning.tsx`, `Hero.tsx`, `next`, `layout.tsx`, `electiveIcons.tsx`, `FeeTabs.tsx`?**
+- **Should `Testimonial.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.12298387096774194 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `react` to `Testimonial.tsx`, `Page.tsx`, `CardSlider`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `layout.tsx`, `international-learners/page.tsx`, `FeeTabs.tsx`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `parse.ts`, `icons.tsx`, `EnquiryProvider.tsx`, `InnerPage.tsx`?**
   _High betweenness centrality (0.172) - this node is a cross-community bridge._
 - **Should `Page.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0855614973262032 - nodes in this community are weakly interconnected._
-- **Why does `ArrowLink()` connect `ArrowLink` to `FacultyArticles.tsx`, `Hero.tsx`, `ContactForm.tsx`, `Kit.tsx`, `ProgramEligibility.tsx`, `international-learners/page.tsx`, `DSU Online — CHECKPOINT (read this first in any new session)`, `content.ts`, `app/page.tsx`, `About.tsx`, `InnerPage.tsx`?**
+  _Cohesion score 0.08620689655172414 - nodes in this community are weakly interconnected._
+- **Why does `ArrowLink()` connect `InnerPage.tsx` to `ContactForm.tsx`, `Kit.tsx`, `international-learners/page.tsx`, `DSU Online — CHECKPOINT (read this first in any new session)`, `react`, `FacultyArticles.tsx`, `app/page.tsx`?**
   _High betweenness centrality (0.031) - this node is a cross-community bridge._

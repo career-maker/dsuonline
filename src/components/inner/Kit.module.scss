@@ -2318,54 +2318,58 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   gap: 10px;
 }
 
-// expanded leadership message takes the whole row (photo left, full text right): no blank column space
+// expanded leadership message takes the whole row: boxed profile (photo, designation, name) left, full text right
+.leadProfile {
+  display: contents; // collapsed card: children flow in the card as before
+}
+
 .leadOn {
   grid-column: 1 / -1;
   display: grid !important;
-  grid-template-columns: clamp(120px, 16vw, 180px) minmax(0, 1fr);
-  column-gap: clamp(16px, #{u(32)}, 32px);
+  grid-template-columns: clamp(200px, 22vw, 280px) minmax(0, 1fr);
+  column-gap: clamp(20px, #{u(40)}, 40px);
+  align-items: start;
   justify-items: start;
   text-align: left !important;
 
-  // left column: photo, designation, name; right column: the message
-  .leadPhoto {
+  .leadProfile {
     grid-column: 1;
-    grid-row: 1;
-  }
-
-  h3,
-  .leadRole {
-    grid-column: 1;
-    justify-self: center;
+    grid-row: 1 / span 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: clamp(20px, 2vw, 28px) clamp(14px, 1.4vw, 20px);
+    border: 1px solid $line-soft;
+    border-radius: 18px;
+    background: linear-gradient(180deg, $bg-sky, #fff 70%);
+    box-shadow: 0 10px 30px rgb(11 31 77 / 8%);
     text-align: center;
   }
 
-  h3 {
-    grid-row: 2;
-  }
-
   .leadRole {
-    grid-row: 3;
     min-height: 0;
   }
 
   .leadText {
     grid-column: 2;
-    grid-row: 1 / span 4;
+    grid-row: 1;
   }
 
   .leadMore {
     grid-column: 2;
-    grid-row: 5;
+    grid-row: 2;
   }
 
   @include down($bp-sm) {
     grid-template-columns: 1fr;
     justify-items: center;
 
-    .leadPhoto,
-    h3,
-    .leadRole,
+    .leadProfile {
+      grid-row: auto;
+      max-width: 320px;
+    }
+
     .leadText,
     .leadMore {
       grid-column: 1;

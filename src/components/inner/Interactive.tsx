@@ -152,10 +152,12 @@ export function LeaderGrid({ items }: { items: { name: string; role?: string; im
     const on = open === i;
     return (
       <li key={i} className={on ? s.leadOn : undefined}>
-        <div className={s.leadPhoto}>{l.img}</div>
-        {/* designation leads in the big heading style, the person's name takes the smaller role line */}
-        <h3>{(on ? short(l.role) : l.role) ?? l.name}</h3>
-        {l.role && <p className={s.leadRole}>{l.name}</p>}
+        {/* designation leads in the big heading style, the person's name takes the smaller role line; boxed when expanded */}
+        <div className={s.leadProfile}>
+          <div className={s.leadPhoto}>{l.img}</div>
+          <h3>{(on ? short(l.role) : l.role) ?? l.name}</h3>
+          {l.role && <p className={s.leadRole}>{l.name}</p>}
+        </div>
         <div id={`${uid}-${i}`} className={s.leadText}>
           {l.paras.map((p) => (
             <p key={p}>{p}</p>
