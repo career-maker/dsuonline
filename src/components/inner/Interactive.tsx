@@ -145,7 +145,9 @@ export function Reveal({ count, className, children, more = 'Show More', less = 
 // expanded card heading only: drop the university suffix and a leading 'Professor & ' (full designation stays in the content)
 const short = (r?: string) => r?.replace(/,\s*Dayananda Sagar University$/i, '').replace(/^Professor & /i, '');
 
-export function LeaderGrid({ items }: { items: { name: string; role?: string; img: ReactNode; paras: string[] }[] }) {
+type LeaderDetail = { title: string; name?: string; email: string; phone: string };
+
+export function LeaderGrid({ items }: { items: { name: string; role?: string; img: ReactNode; paras: string[]; detail?: LeaderDetail }[] }) {
   const [open, setOpen] = useState<number | null>(null);
   const uid = useId();
   const openRef = useRef<HTMLUListElement>(null);
@@ -162,8 +164,18 @@ export function LeaderGrid({ items }: { items: { name: string; role?: string; im
         {/* designation leads in the big heading style, the person's name takes the smaller role line; boxed when expanded */}
         <div className={s.leadProfile}>
           <div className={s.leadPhoto}>{l.img}</div>
-          <h3>{(on ? short(l.role) : l.role) ?? l.name}</h3>
-          {l.role && <p className={s.leadRole}>{l.name}</p>}
+          <h3>{(on ? (l.detail?.title ?? short(l.role)) : l.role) ?? l.name}</h3>
+          {l.role && <p className={s.leadRole}>{on ? (l.detail?.name ?? l.name) : l.name}</p>}
+          {on && l.detail && (
+            <ul className={s.leadContact}>
+              <li>
+                <a href={`mailto:${l.detail.email}`}>{l.detail.email}</a>
+              </li>
+              <li>
+                <a href={`tel:+91${l.detail.phone}`}>{l.detail.phone}</a>
+              </li>
+            </ul>
+          )}
         </div>
         <div id={`${uid}-${i}`} className={s.leadText}>
           {l.paras.map((p) => (

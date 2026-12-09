@@ -375,6 +375,13 @@ function learningCards(sec: Section, extra?: { title: string; text: string }): R
   );
 }
 
+// expanded-card details (client-supplied 2026-12-09), matched on the start of the card's designation
+const LEADER_DETAIL: [string, { title: string; name?: string; email: string; phone: string }][] = [
+  ['Vice-Chancellor', { title: 'In-Charge Vice-Chancellor', name: 'Mr. Puttamadappa C', email: 'vicechancellor@dsu.edu.in', phone: '9845716228' }],
+  ['Registrar', { title: 'Registrar', name: 'Dr. Puttamadappa C', email: 'registrar@dsu.edu.in', phone: '9845716228' }],
+  ['Professor & Director', { title: 'Director CDOE', email: 'director-oe@dsu.edu.in', phone: '9739017462' }],
+];
+
 function leaders(sec: Section): ReactNode {
   type L = { name: string; role?: string; img?: Img; paras: string[] };
   const out: L[] = [];
@@ -395,6 +402,7 @@ function leaders(sec: Section): ReactNode {
           name: l.name,
           role: l.role,
           paras: l.paras,
+          detail: LEADER_DETAIL.find(([k]) => l.role?.startsWith(k))?.[1],
           img: l.img ? <Pic img={{ ...l.img, alt: l.img.alt || l.name, w: l.img.w ?? 400, h: l.img.h ?? 400 }} sizes="200px" /> : null,
         }))}
     />

@@ -59,6 +59,19 @@
       "source_location": "L3"
     },
     {
+      "id": "src_components_inner_certflip_pic",
+      "label": "Pic",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "pic",
+      "source_file": "src/components/inner/CertFlip.tsx",
+      "source_location": "L7"
+    },
+    {
       "id": "src_components_inner_page_p",
       "label": "P",
       "_callable": true,
@@ -195,10 +208,23 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "item",
       "source_file": "src/components/inner/ProgramFaculty.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_sections_home_blogslider_slide",
+      "label": "Slide",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "slide",
+      "source_file": "src/components/sections/home/BlogSlider.tsx",
       "source_location": "L10"
     },
     {
@@ -208,7 +234,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultycarddata",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -221,7 +247,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyinfo",
       "source_file": "src/components/ui/FacultyProfile.tsx",
@@ -234,7 +260,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyprofiletext",
       "source_file": "src/data/faculty-profiles.ts",
@@ -247,11 +273,24 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "realfaculty",
       "source_file": "src/data/faculty.ts",
       "source_location": "L4"
+    },
+    {
+      "id": "src_lib_content_blogpost",
+      "label": "BlogPost",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "blogpost",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L17"
     },
     {
       "id": "src_components_sections_home_programsband_rect",
@@ -397,45 +436,6 @@
       "source_location": "L8"
     },
     {
-      "id": "src_components_inner_admissionsteps_step",
-      "label": "Step",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "step",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L5"
-    },
-    {
-      "id": "src_components_inner_careerflip_careeritem",
-      "label": "CareerItem",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "careeritem",
-      "source_file": "src/components/inner/CareerFlip.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "src_components_inner_careerflip_industryitem",
-      "label": "IndustryItem",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "industryitem",
-      "source_file": "src/components/inner/CareerFlip.tsx",
-      "source_location": "L9"
-    },
-    {
       "id": "src_components_inner_careershowcase_role",
       "label": "Role",
       "_callable": true,
@@ -449,19 +449,6 @@
       "source_location": "L5"
     },
     {
-      "id": "src_components_inner_electivegrid_item",
-      "label": "Item",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "item",
-      "source_file": "src/components/inner/ElectiveGrid.tsx",
-      "source_location": "L6"
-    },
-    {
       "id": "src_components_inner_modulecards_item",
       "label": "Item",
       "_callable": true,
@@ -473,32 +460,6 @@
       "norm_label": "item",
       "source_file": "src/components/inner/ModuleCards.tsx",
       "source_location": "L4"
-    },
-    {
-      "id": "src_components_inner_programlearning_learnitem",
-      "label": "LearnItem",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "learnitem",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "src_data_spec_extras_specextra",
-      "label": "SpecExtra",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "specextra",
-      "source_file": "src/data/spec-extras.ts",
-      "source_location": "L3"
     },
     {
       "id": "src_components_inner_parse_faq",
@@ -553,6 +514,45 @@
       "source_location": "L5"
     },
     {
+      "id": "src_components_inner_careerflip_careeritem",
+      "label": "CareerItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "CareerFlip.tsx",
+      "file_type": "code",
+      "norm_label": "careeritem",
+      "source_file": "src/components/inner/CareerFlip.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "src_components_inner_careerflip_industryitem",
+      "label": "IndustryItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "CareerFlip.tsx",
+      "file_type": "code",
+      "norm_label": "industryitem",
+      "source_file": "src/components/inner/CareerFlip.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "src_components_layout_header_hit",
+      "label": "Hit",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "site.ts",
+      "file_type": "code",
+      "norm_label": "hit",
+      "source_file": "src/components/layout/Header.tsx",
+      "source_location": "L13"
+    },
+    {
       "id": "src_data_site_navlink",
       "label": "NavLink",
       "_callable": true,
@@ -564,19 +564,6 @@
       "norm_label": "navlink",
       "source_file": "src/data/site.ts",
       "source_location": "L23"
-    },
-    {
-      "id": "src_components_layout_header_hit",
-      "label": "Hit",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "hit",
-      "source_file": "src/components/layout/Header.tsx",
-      "source_location": "L13"
     },
     {
       "id": "src_components_ui_icons_p",
@@ -603,6 +590,19 @@
       "norm_label": "enquiry",
       "source_file": "src/lib/mailer.ts",
       "source_location": "L10"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_step",
+      "label": "Step",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "step",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L5"
     },
     {
       "id": "src_data_programme_faq_faqinput",
@@ -709,6 +709,19 @@
       "source_location": "L6"
     },
     {
+      "id": "src_components_inner_structure_structure",
+      "label": "structure",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "InnerPage.tsx",
+      "file_type": "code",
+      "norm_label": "structure",
+      "source_file": "src/components/inner/structure.ts",
+      "source_location": "L19"
+    },
+    {
       "id": "src_components_inner_structure_sub",
       "label": "Sub",
       "_callable": true,
@@ -748,17 +761,43 @@
       "source_location": "L6"
     },
     {
-      "id": "src_components_inner_structure_structure",
-      "label": "structure",
+      "id": "src_components_inner_programlearning_learnitem",
+      "label": "LearnItem",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
       "file_type": "code",
-      "norm_label": "structure",
-      "source_file": "src/components/inner/structure.ts",
-      "source_location": "L19"
+      "norm_label": "learnitem",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "src_components_inner_electivegrid_item",
+      "label": "Item",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "code",
+      "norm_label": "item",
+      "source_file": "src/components/inner/ElectiveGrid.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "src_data_spec_extras_specextra",
+      "label": "SpecExtra",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
+      "file_type": "code",
+      "norm_label": "specextra",
+      "source_file": "src/data/spec-extras.ts",
+      "source_location": "L3"
     },
     {
       "id": "src_components_inner_contactform_phase",
@@ -839,45 +878,6 @@
       "source_location": "L7"
     },
     {
-      "id": "src_components_inner_certflip_pic",
-      "label": "Pic",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "pic",
-      "source_file": "src/components/inner/CertFlip.tsx",
-      "source_location": "L7"
-    },
-    {
-      "id": "src_components_sections_home_blogslider_slide",
-      "label": "Slide",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "slide",
-      "source_file": "src/components/sections/home/BlogSlider.tsx",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_lib_content_blogpost",
-      "label": "BlogPost",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "blogpost",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L17"
-    },
-    {
       "id": "src_data_programme_advantage_advantagecard",
       "label": "AdvantageCard",
       "_callable": true,
@@ -941,6 +941,19 @@
       "norm_label": "now",
       "source_file": "src/components/international/TimeZones.tsx",
       "source_location": "L9"
+    },
+    {
+      "id": "src_components_inner_interactive_leaderdetail",
+      "label": "LeaderDetail",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
+      "file_type": "code",
+      "norm_label": "leaderdetail",
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L148"
     },
     {
       "id": "src_components_ui_avatar_avatar",
@@ -1123,6 +1136,54 @@
       "source_location": "L16"
     },
     {
+      "id": "src_components_inner_certflip_certflip",
+      "label": "CertFlip()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "certflip()",
+      "source_file": "src/components/inner/CertFlip.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_components_inner_page_issteptitle",
+      "label": "isStepTitle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "issteptitle()",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L98"
+    },
+    {
+      "id": "src_components_inner_page_programtestimonials",
+      "label": "programTestimonials()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "programtestimonials()",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L596"
+    },
+    {
+      "id": "src_components_inner_page_swapphotos",
+      "label": "swapPhotos()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "swapphotos()",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L567"
+    },
+    {
       "id": "src_components_inner_payoptions_payoptions",
       "label": "PayOptions()",
       "_callable": true,
@@ -1181,6 +1242,18 @@
       "norm_label": "dualon()",
       "source_file": "src/data/programme-architect.ts",
       "source_location": "L3"
+    },
+    {
+      "id": "src_app_robots_robots",
+      "label": "robots()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "robots()",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L5"
     },
     {
       "id": "src_app_sitemap_page_sitemappage",
@@ -1279,6 +1352,18 @@
       "source_location": "L55"
     },
     {
+      "id": "src_app_thank_you_page_thankyou",
+      "label": "ThankYou()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "thankyou()",
+      "source_file": "src/app/thank-you/page.tsx",
+      "source_location": "L8"
+    },
+    {
       "id": "src_data_programs_specializationhref",
       "label": "specializationHref()",
       "_callable": true,
@@ -1327,6 +1412,18 @@
       "source_location": "L32"
     },
     {
+      "id": "src_lib_content_loadaboutwhy",
+      "label": "loadAboutWhy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "loadaboutwhy()",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L69"
+    },
+    {
       "id": "src_lib_content_loadblogpost",
       "label": "loadBlogPost()",
       "_callable": true,
@@ -1349,6 +1446,18 @@
       "norm_label": "loadblogs()",
       "source_file": "src/lib/content.ts",
       "source_location": "L57"
+    },
+    {
+      "id": "src_lib_content_loadfaculty",
+      "label": "loadFaculty()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "loadfaculty()",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L64"
     },
     {
       "id": "src_lib_content_loadpage",
@@ -1483,12 +1592,24 @@
       "source_location": "L17"
     },
     {
+      "id": "src_components_inner_kit_facultyshowcase",
+      "label": "FacultyShowcase()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "facultyshowcase()",
+      "source_file": "src/components/inner/Kit.tsx",
+      "source_location": "L437"
+    },
+    {
       "id": "src_components_inner_programfaculty_card",
       "label": "Card()",
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "card()",
       "source_file": "src/components/inner/ProgramFaculty.tsx",
@@ -1500,11 +1621,83 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "initials()",
       "source_file": "src/components/inner/ProgramFaculty.tsx",
       "source_location": "L12"
+    },
+    {
+      "id": "src_components_sections_home_blogs_blogs",
+      "label": "Blogs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "blogs()",
+      "source_file": "src/components/sections/home/Blogs.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_sections_home_blogs_ord",
+      "label": "ord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "ord()",
+      "source_file": "src/components/sections/home/Blogs.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "src_components_sections_home_blogs_toslide",
+      "label": "toSlide()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "toslide()",
+      "source_file": "src/components/sections/home/Blogs.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "src_components_sections_home_blogslider_arrow",
+      "label": "Arrow()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "arrow()",
+      "source_file": "src/components/sections/home/BlogSlider.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "src_components_sections_home_blogslider_blogslider",
+      "label": "BlogSlider()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "blogslider()",
+      "source_file": "src/components/sections/home/BlogSlider.tsx",
+      "source_location": "L34"
+    },
+    {
+      "id": "src_components_sections_home_blogslider_toisoblogdate",
+      "label": "toIsoBlogDate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "toisoblogdate()",
+      "source_file": "src/components/sections/home/BlogSlider.tsx",
+      "source_location": "L22"
     },
     {
       "id": "src_components_sections_home_facultyarticles_avatar",
@@ -1512,7 +1705,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "avatar()",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -1524,7 +1717,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyarticles()",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -1536,7 +1729,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultycard()",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -1548,7 +1741,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultystrip()",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -1560,7 +1753,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "toisodate()",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -1572,7 +1765,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyprofilelink()",
       "source_file": "src/components/ui/FacultyProfile.tsx",
@@ -1584,11 +1777,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "initials()",
       "source_file": "src/components/ui/FacultyProfile.tsx",
       "source_location": "L12"
+    },
+    {
+      "id": "src_components_ui_usedragscroll_usedragscroll",
+      "label": "useDragScroll()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "usedragscroll()",
+      "source_file": "src/components/ui/useDragScroll.ts",
+      "source_location": "L4"
     },
     {
       "id": "src_data_faculty_profiles_profilekey",
@@ -1596,7 +1801,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "profilekey()",
       "source_file": "src/data/faculty-profiles.ts",
@@ -1608,7 +1813,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "useloopcarousel()",
       "source_file": "src/hooks/useLoopCarousel.ts",
@@ -1620,7 +1825,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "titlename()",
       "source_file": "src/lib/names.ts",
@@ -1903,52 +2108,16 @@
       "source_location": "L16"
     },
     {
-      "id": "src_components_inner_admissionsteps_admissionsteps",
-      "label": "AdmissionSteps()",
+      "id": "src_components_inner_programcurriculum_programcurriculum",
+      "label": "ProgramCurriculum()",
       "_callable": true,
       "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
+      "community": 19,
+      "community_name": "curriculumData.ts",
       "file_type": "code",
-      "norm_label": "admissionsteps()",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L41"
-    },
-    {
-      "id": "src_components_inner_admissionsteps_heading",
-      "label": "heading()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "heading()",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "src_components_inner_admissionsteps_stepcard",
-      "label": "StepCard()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "stepcard()",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L26"
-    },
-    {
-      "id": "src_components_inner_admissionsteps_wrap",
-      "label": "wrap()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "wrap()",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L11"
+      "norm_label": "programcurriculum()",
+      "source_file": "src/components/inner/ProgramCurriculum.tsx",
+      "source_location": "L14"
     },
     {
       "id": "src_components_inner_careershowcase_body",
@@ -1975,30 +2144,6 @@
       "source_location": "L18"
     },
     {
-      "id": "src_components_inner_electivegrid_card",
-      "label": "Card()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "card()",
-      "source_file": "src/components/inner/ElectiveGrid.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "src_components_inner_electivegrid_electivegrid",
-      "label": "ElectiveGrid()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "electivegrid()",
-      "source_file": "src/components/inner/ElectiveGrid.tsx",
-      "source_location": "L28"
-    },
-    {
       "id": "src_components_inner_modulecards_modulecard",
       "label": "ModuleCard()",
       "_callable": true,
@@ -2023,54 +2168,6 @@
       "source_location": "L28"
     },
     {
-      "id": "src_components_inner_programlearning_iconof",
-      "label": "iconOf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "iconof()",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L18"
-    },
-    {
-      "id": "src_components_inner_programlearning_photoof",
-      "label": "photoOf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "photoof()",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L28"
-    },
-    {
-      "id": "src_components_inner_programlearning_programlearning",
-      "label": "ProgramLearning()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "programlearning()",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L45"
-    },
-    {
-      "id": "src_components_inner_programlearning_tabface",
-      "label": "TabFace()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "tabface()",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L30"
-    },
-    {
       "id": "src_components_ui_cardslider_cardslider",
       "label": "CardSlider()",
       "_callable": true,
@@ -2083,48 +2180,12 @@
       "source_location": "L15"
     },
     {
-      "id": "src_data_career_industries_industriesfor",
-      "label": "industriesFor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "industriesfor()",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L59"
-    },
-    {
-      "id": "src_data_career_industries_mk",
-      "label": "mk()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "mk()",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L2"
-    },
-    {
-      "id": "src_data_career_industries_norm",
-      "label": "norm()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "norm()",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L57"
-    },
-    {
       "id": "src_components_inner_kit_facultygrid",
       "label": "FacultyGrid()",
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "faculty",
+      "community_name": "ProgramFaculty",
       "file_type": "code",
       "norm_label": "facultygrid()",
       "source_file": "src/components/inner/Kit.tsx",
@@ -2136,23 +2197,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "faculty",
+      "community_name": "ProgramFaculty",
       "file_type": "code",
       "norm_label": "storycards()",
       "source_file": "src/components/inner/Kit.tsx",
       "source_location": "L380"
-    },
-    {
-      "id": "src_components_inner_page_faculty",
-      "label": "faculty()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "faculty",
-      "file_type": "code",
-      "norm_label": "faculty()",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L344"
     },
     {
       "id": "src_components_inner_programfaculty_programfaculty",
@@ -2160,7 +2209,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "faculty",
+      "community_name": "ProgramFaculty",
       "file_type": "code",
       "norm_label": "programfaculty()",
       "source_file": "src/components/inner/ProgramFaculty.tsx",
@@ -2172,7 +2221,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "faculty",
+      "community_name": "ProgramFaculty",
       "file_type": "code",
       "norm_label": "testimonialgrid()",
       "source_file": "src/components/ui/Testimonial.tsx",
@@ -2213,42 +2262,6 @@
       "norm_label": "isquote()",
       "source_file": "src/components/inner/clean.ts",
       "source_location": "L26"
-    },
-    {
-      "id": "src_components_inner_interactive_faqlist",
-      "label": "FaqList()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "parse.ts",
-      "file_type": "code",
-      "norm_label": "faqlist()",
-      "source_file": "src/components/inner/Interactive.tsx",
-      "source_location": "L9"
-    },
-    {
-      "id": "src_components_inner_interactive_leadergrid",
-      "label": "LeaderGrid()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "parse.ts",
-      "file_type": "code",
-      "norm_label": "leadergrid()",
-      "source_file": "src/components/inner/Interactive.tsx",
-      "source_location": "L148"
-    },
-    {
-      "id": "src_components_inner_interactive_short",
-      "label": "short()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "parse.ts",
-      "file_type": "code",
-      "norm_label": "short()",
-      "source_file": "src/components/inner/Interactive.tsx",
-      "source_location": "L146"
     },
     {
       "id": "src_components_inner_parse_asimg",
@@ -2311,40 +2324,76 @@
       "source_location": "L8"
     },
     {
-      "id": "src_components_layout_sidetabs_sidetabs",
-      "label": "SideTabs()",
+      "id": "src_data_career_industries_industriesfor",
+      "label": "industriesFor()",
       "_callable": true,
       "_origin": "ast",
       "community": 23,
-      "community_name": "SideTabs.tsx",
+      "community_name": "CareerFlip.tsx",
       "file_type": "code",
-      "norm_label": "sidetabs()",
-      "source_file": "src/components/layout/SideTabs.tsx",
-      "source_location": "L9"
+      "norm_label": "industriesfor()",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L59"
     },
     {
-      "id": "src_components_ui_icons_phoneicon",
-      "label": "PhoneIcon()",
+      "id": "src_data_career_industries_mk",
+      "label": "mk()",
       "_callable": true,
       "_origin": "ast",
       "community": 23,
-      "community_name": "SideTabs.tsx",
+      "community_name": "CareerFlip.tsx",
       "file_type": "code",
-      "norm_label": "phoneicon()",
-      "source_file": "src/components/ui/icons.tsx",
-      "source_location": "L33"
+      "norm_label": "mk()",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L2"
     },
     {
-      "id": "src_components_ui_icons_whatsappicon",
-      "label": "WhatsAppIcon()",
+      "id": "src_data_career_industries_norm",
+      "label": "norm()",
       "_callable": true,
       "_origin": "ast",
       "community": 23,
-      "community_name": "SideTabs.tsx",
+      "community_name": "CareerFlip.tsx",
       "file_type": "code",
-      "norm_label": "whatsappicon()",
+      "norm_label": "norm()",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L57"
+    },
+    {
+      "id": "src_components_layout_header_header",
+      "label": "Header()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "site.ts",
+      "file_type": "code",
+      "norm_label": "header()",
+      "source_file": "src/components/layout/Header.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "src_components_ui_icons_menuicon",
+      "label": "MenuIcon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "site.ts",
+      "file_type": "code",
+      "norm_label": "menuicon()",
       "source_file": "src/components/ui/icons.tsx",
-      "source_location": "L120"
+      "source_location": "L55"
+    },
+    {
+      "id": "src_components_ui_icons_usericon",
+      "label": "UserIcon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "site.ts",
+      "file_type": "code",
+      "norm_label": "usericon()",
+      "source_file": "src/components/ui/icons.tsx",
+      "source_location": "L38"
     },
     {
       "id": "src_proxy_proxy",
@@ -2359,40 +2408,16 @@
       "source_location": "L7"
     },
     {
-      "id": "src_components_layout_factsdrawer_factsdrawer",
-      "label": "FactsDrawer()",
+      "id": "src_components_layout_sidetabs_sidetabs",
+      "label": "SideTabs()",
       "_callable": true,
       "_origin": "ast",
       "community": 26,
       "community_name": "icons.tsx",
       "file_type": "code",
-      "norm_label": "factsdrawer()",
-      "source_file": "src/components/layout/FactsDrawer.tsx",
-      "source_location": "L21"
-    },
-    {
-      "id": "src_components_layout_header_header",
-      "label": "Header()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "header()",
-      "source_file": "src/components/layout/Header.tsx",
-      "source_location": "L15"
-    },
-    {
-      "id": "src_components_ui_icons_closeicon",
-      "label": "CloseIcon()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "closeicon()",
-      "source_file": "src/components/ui/icons.tsx",
-      "source_location": "L50"
+      "norm_label": "sidetabs()",
+      "source_file": "src/components/layout/SideTabs.tsx",
+      "source_location": "L9"
     },
     {
       "id": "src_components_ui_icons_homeicon",
@@ -2419,16 +2444,16 @@
       "source_location": "L65"
     },
     {
-      "id": "src_components_ui_icons_menuicon",
-      "label": "MenuIcon()",
+      "id": "src_components_ui_icons_phoneicon",
+      "label": "PhoneIcon()",
       "_callable": true,
       "_origin": "ast",
       "community": 26,
       "community_name": "icons.tsx",
       "file_type": "code",
-      "norm_label": "menuicon()",
+      "norm_label": "phoneicon()",
       "source_file": "src/components/ui/icons.tsx",
-      "source_location": "L55"
+      "source_location": "L33"
     },
     {
       "id": "src_components_ui_icons_searchicon",
@@ -2455,16 +2480,16 @@
       "source_location": "L83"
     },
     {
-      "id": "src_components_ui_icons_usericon",
-      "label": "UserIcon()",
+      "id": "src_components_ui_icons_whatsappicon",
+      "label": "WhatsAppIcon()",
       "_callable": true,
       "_origin": "ast",
       "community": 26,
       "community_name": "icons.tsx",
       "file_type": "code",
-      "norm_label": "usericon()",
+      "norm_label": "whatsappicon()",
       "source_file": "src/components/ui/icons.tsx",
-      "source_location": "L38"
+      "source_location": "L120"
     },
     {
       "id": "src_components_inner_npfwidget_npfwidget",
@@ -2489,6 +2514,18 @@
       "norm_label": "enquirymodal()",
       "source_file": "src/components/layout/EnquiryModal.tsx",
       "source_location": "L13"
+    },
+    {
+      "id": "src_components_layout_enquiryprovider_enquiryprovider",
+      "label": "EnquiryProvider()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "EnquiryProvider.tsx",
+      "file_type": "code",
+      "norm_label": "enquiryprovider()",
+      "source_file": "src/components/layout/EnquiryProvider.tsx",
+      "source_location": "L19"
     },
     {
       "id": "src_data_brochures_brochurehref",
@@ -2657,6 +2694,54 @@
       "norm_label": "usermail()",
       "source_file": "src/lib/mailer.ts",
       "source_location": "L64"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_admissionsteps",
+      "label": "AdmissionSteps()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "admissionsteps()",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L41"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_heading",
+      "label": "heading()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "heading()",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_stepcard",
+      "label": "StepCard()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "stepcard()",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_wrap",
+      "label": "wrap()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "wrap()",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L11"
     },
     {
       "id": "deploy_git",
@@ -3175,6 +3260,18 @@
       "source_location": "L36"
     },
     {
+      "id": "src_components_inner_page_legalpage",
+      "label": "LegalPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "InnerPage.tsx",
+      "file_type": "code",
+      "norm_label": "legalpage()",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L488"
+    },
+    {
       "id": "src_components_inner_programeligibility_criteria",
       "label": "criteria()",
       "_callable": true,
@@ -3487,28 +3584,76 @@
       "source_location": "L94"
     },
     {
-      "id": "src_app_robots_robots",
-      "label": "robots()",
+      "id": "src_components_inner_programlearning_iconof",
+      "label": "iconOf()",
       "_callable": true,
       "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
       "file_type": "code",
-      "norm_label": "robots()",
-      "source_file": "src/app/robots.ts",
-      "source_location": "L5"
+      "norm_label": "iconof()",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L18"
     },
     {
-      "id": "src_app_thank_you_page_thankyou",
-      "label": "ThankYou()",
+      "id": "src_components_inner_programlearning_photoof",
+      "label": "photoOf()",
       "_callable": true,
       "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
       "file_type": "code",
-      "norm_label": "thankyou()",
-      "source_file": "src/app/thank-you/page.tsx",
+      "norm_label": "photoof()",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L28"
+    },
+    {
+      "id": "src_components_inner_programlearning_programlearning",
+      "label": "ProgramLearning()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "file_type": "code",
+      "norm_label": "programlearning()",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L45"
+    },
+    {
+      "id": "src_components_inner_programlearning_tabface",
+      "label": "TabFace()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "file_type": "code",
+      "norm_label": "tabface()",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "src_components_inner_electivegrid_card",
+      "label": "Card()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "code",
+      "norm_label": "card()",
+      "source_file": "src/components/inner/ElectiveGrid.tsx",
       "source_location": "L8"
+    },
+    {
+      "id": "src_components_inner_electivegrid_electivegrid",
+      "label": "ElectiveGrid()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "code",
+      "norm_label": "electivegrid()",
+      "source_file": "src/components/inner/ElectiveGrid.tsx",
+      "source_location": "L28"
     },
     {
       "id": "src_app_layout_rootlayout",
@@ -3516,23 +3661,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "rootlayout()",
       "source_file": "src/app/layout.tsx",
       "source_location": "L39"
-    },
-    {
-      "id": "src_components_layout_enquiryprovider_enquiryprovider",
-      "label": "EnquiryProvider()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "layout.tsx",
-      "file_type": "code",
-      "norm_label": "enquiryprovider()",
-      "source_file": "src/components/layout/EnquiryProvider.tsx",
-      "source_location": "L19"
     },
     {
       "id": "src_components_layout_navprogress_navprogress",
@@ -3540,7 +3673,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "navprogress()",
       "source_file": "src/components/layout/NavProgress.tsx",
@@ -3552,7 +3685,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "mark()",
       "source_file": "src/components/layout/NewTabLinks.tsx",
@@ -3564,7 +3697,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "newtablinks()",
       "source_file": "src/components/layout/NewTabLinks.tsx",
@@ -3576,7 +3709,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "preloader()",
       "source_file": "src/components/layout/Preloader.tsx",
@@ -3588,7 +3721,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "smoothscroll()",
       "source_file": "src/components/layout/SmoothScroll.tsx",
@@ -3600,7 +3733,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "titlereveal()",
       "source_file": "src/components/layout/TitleReveal.tsx",
@@ -3629,18 +3762,6 @@
       "norm_label": "notfound()",
       "source_file": "src/app/not-found.tsx",
       "source_location": "L4"
-    },
-    {
-      "id": "src_components_inner_certflip_certflip",
-      "label": "CertFlip()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "certflip()",
-      "source_file": "src/components/inner/CertFlip.tsx",
-      "source_location": "L13"
     },
     {
       "id": "src_components_inner_clean_slugify",
@@ -3736,7 +3857,7 @@
       "file_type": "code",
       "norm_label": "certificates()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L404"
+      "source_location": "L412"
     },
     {
       "id": "src_components_inner_page_contentpage",
@@ -3748,7 +3869,19 @@
       "file_type": "code",
       "norm_label": "contentpage()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L594"
+      "source_location": "L602"
+    },
+    {
+      "id": "src_components_inner_page_faculty",
+      "label": "faculty()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "ContentPage",
+      "file_type": "code",
+      "norm_label": "faculty()",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L344"
     },
     {
       "id": "src_components_inner_page_flat",
@@ -3772,7 +3905,7 @@
       "file_type": "code",
       "norm_label": "icontiles()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L419"
+      "source_location": "L427"
     },
     {
       "id": "src_components_inner_page_imgof",
@@ -3787,18 +3920,6 @@
       "source_location": "L91"
     },
     {
-      "id": "src_components_inner_page_issteptitle",
-      "label": "isStepTitle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "issteptitle()",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L98"
-    },
-    {
       "id": "src_components_inner_page_leaders",
       "label": "leaders()",
       "_callable": true,
@@ -3808,31 +3929,7 @@
       "file_type": "code",
       "norm_label": "leaders()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L378"
-    },
-    {
-      "id": "src_components_inner_page_legalpage",
-      "label": "LegalPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "legalpage()",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L480"
-    },
-    {
-      "id": "src_components_inner_page_programtestimonials",
-      "label": "programTestimonials()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "programtestimonials()",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L588"
+      "source_location": "L385"
     },
     {
       "id": "src_components_inner_page_referpage",
@@ -3844,7 +3941,7 @@
       "file_type": "code",
       "norm_label": "referpage()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L446"
+      "source_location": "L454"
     },
     {
       "id": "src_components_inner_page_segments",
@@ -3859,18 +3956,6 @@
       "source_location": "L104"
     },
     {
-      "id": "src_components_inner_page_swapphotos",
-      "label": "swapPhotos()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "swapphotos()",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L559"
-    },
-    {
       "id": "src_components_inner_page_witheyebrow",
       "label": "withEyebrow()",
       "_callable": true,
@@ -3880,43 +3965,7 @@
       "file_type": "code",
       "norm_label": "witheyebrow()",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L576"
-    },
-    {
-      "id": "src_components_inner_programadvantage_programadvantage",
-      "label": "ProgramAdvantage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "programadvantage()",
-      "source_file": "src/components/inner/ProgramAdvantage.tsx",
-      "source_location": "L38"
-    },
-    {
-      "id": "src_components_inner_programcurriculum_programcurriculum",
-      "label": "ProgramCurriculum()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "programcurriculum()",
-      "source_file": "src/components/inner/ProgramCurriculum.tsx",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_components_inner_speccore_speccore",
-      "label": "SpecCore()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "speccore()",
-      "source_file": "src/components/inner/SpecCore.tsx",
-      "source_location": "L9"
+      "source_location": "L584"
     },
     {
       "id": "src_data_section_heads_headfor",
@@ -3931,28 +3980,16 @@
       "source_location": "L22"
     },
     {
-      "id": "src_lib_content_loadaboutwhy",
-      "label": "loadAboutWhy()",
+      "id": "src_components_inner_speccore_speccore",
+      "label": "SpecCore()",
       "_callable": true,
       "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
       "file_type": "code",
-      "norm_label": "loadaboutwhy()",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L69"
-    },
-    {
-      "id": "src_lib_content_loadfaculty",
-      "label": "loadFaculty()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "ContentPage",
-      "file_type": "code",
-      "norm_label": "loadfaculty()",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L64"
+      "norm_label": "speccore()",
+      "source_file": "src/components/inner/SpecCore.tsx",
+      "source_location": "L9"
     },
     {
       "id": "src_components_inner_contactform_contactform",
@@ -4063,88 +4100,28 @@
       "source_location": "L17"
     },
     {
-      "id": "src_components_sections_home_blogs_blogs",
-      "label": "Blogs()",
+      "id": "src_components_layout_factsdrawer_factsdrawer",
+      "label": "FactsDrawer()",
       "_callable": true,
       "_origin": "ast",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "file_type": "code",
-      "norm_label": "blogs()",
-      "source_file": "src/components/sections/home/Blogs.tsx",
-      "source_location": "L26"
+      "norm_label": "factsdrawer()",
+      "source_file": "src/components/layout/FactsDrawer.tsx",
+      "source_location": "L21"
     },
     {
-      "id": "src_components_sections_home_blogs_ord",
-      "label": "ord()",
+      "id": "src_components_ui_icons_closeicon",
+      "label": "CloseIcon()",
       "_callable": true,
       "_origin": "ast",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "file_type": "code",
-      "norm_label": "ord()",
-      "source_file": "src/components/sections/home/Blogs.tsx",
-      "source_location": "L6"
-    },
-    {
-      "id": "src_components_sections_home_blogs_toslide",
-      "label": "toSlide()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "toslide()",
-      "source_file": "src/components/sections/home/Blogs.tsx",
-      "source_location": "L9"
-    },
-    {
-      "id": "src_components_sections_home_blogslider_arrow",
-      "label": "Arrow()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "arrow()",
-      "source_file": "src/components/sections/home/BlogSlider.tsx",
-      "source_location": "L15"
-    },
-    {
-      "id": "src_components_sections_home_blogslider_blogslider",
-      "label": "BlogSlider()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "blogslider()",
-      "source_file": "src/components/sections/home/BlogSlider.tsx",
-      "source_location": "L34"
-    },
-    {
-      "id": "src_components_sections_home_blogslider_toisoblogdate",
-      "label": "toIsoBlogDate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "toisoblogdate()",
-      "source_file": "src/components/sections/home/BlogSlider.tsx",
-      "source_location": "L22"
-    },
-    {
-      "id": "src_components_ui_usedragscroll_usedragscroll",
-      "label": "useDragScroll()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "usedragscroll()",
-      "source_file": "src/components/ui/useDragScroll.ts",
-      "source_location": "L4"
+      "norm_label": "closeicon()",
+      "source_file": "src/components/ui/icons.tsx",
+      "source_location": "L50"
     },
     {
       "id": "src_components_inner_programadvantage_card",
@@ -4169,6 +4146,18 @@
       "norm_label": "ico()",
       "source_file": "src/components/inner/ProgramAdvantage.tsx",
       "source_location": "L29"
+    },
+    {
+      "id": "src_components_inner_programadvantage_programadvantage",
+      "label": "ProgramAdvantage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 42,
+      "community_name": "ProgramAdvantage.tsx",
+      "file_type": "code",
+      "norm_label": "programadvantage()",
+      "source_file": "src/components/inner/ProgramAdvantage.tsx",
+      "source_location": "L38"
     },
     {
       "id": "src_data_programme_advantage_feetext",
@@ -4325,18 +4314,6 @@
       "norm_label": "doclist()",
       "source_file": "src/components/inner/Kit.tsx",
       "source_location": "L344"
-    },
-    {
-      "id": "src_components_inner_kit_facultyshowcase",
-      "label": "FacultyShowcase()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Kit.tsx",
-      "file_type": "code",
-      "norm_label": "facultyshowcase()",
-      "source_file": "src/components/inner/Kit.tsx",
-      "source_location": "L437"
     },
     {
       "id": "src_components_inner_kit_highlight",
@@ -4627,6 +4604,30 @@
       "source_location": "L18"
     },
     {
+      "id": "src_components_inner_interactive_faqlist",
+      "label": "FaqList()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
+      "file_type": "code",
+      "norm_label": "faqlist()",
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "src_components_inner_interactive_leadergrid",
+      "label": "LeaderGrid()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
+      "file_type": "code",
+      "norm_label": "leadergrid()",
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L150"
+    },
+    {
       "id": "src_components_inner_interactive_reveal",
       "label": "Reveal()",
       "_callable": true,
@@ -4637,6 +4638,18 @@
       "norm_label": "reveal()",
       "source_file": "src/components/inner/Interactive.tsx",
       "source_location": "L110"
+    },
+    {
+      "id": "src_components_inner_interactive_short",
+      "label": "short()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
+      "file_type": "code",
+      "norm_label": "short()",
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L146"
     },
     {
       "id": "src_components_ui_avatar",
@@ -4727,6 +4740,17 @@
       "source_location": "L40"
     },
     {
+      "id": "src_components_inner_certflip",
+      "label": "CertFlip.tsx",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "certflip.tsx",
+      "source_file": "src/components/inner/CertFlip.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_components_inner_page",
       "label": "Page.tsx",
       "_origin": "ast",
@@ -4746,7 +4770,7 @@
       "file_type": "code",
       "norm_label": "admission_photos",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L552"
+      "source_location": "L560"
     },
     {
       "id": "src_components_inner_page_banners",
@@ -4757,7 +4781,7 @@
       "file_type": "code",
       "norm_label": "banners",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L556"
+      "source_location": "L564"
     },
     {
       "id": "src_components_inner_page_banners_mobile",
@@ -4768,7 +4792,7 @@
       "file_type": "code",
       "norm_label": "banners_mobile",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L557"
+      "source_location": "L565"
     },
     {
       "id": "src_components_inner_page_contactsocial",
@@ -4790,7 +4814,18 @@
       "file_type": "code",
       "norm_label": "elective_photos",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L551"
+      "source_location": "L559"
+    },
+    {
+      "id": "src_components_inner_page_leader_detail",
+      "label": "LEADER_DETAIL",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "file_type": "code",
+      "norm_label": "leader_detail",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L379"
     },
     {
       "id": "src_components_inner_payoptions",
@@ -4953,6 +4988,17 @@
       "source_location": "L5"
     },
     {
+      "id": "src_app_robots",
+      "label": "robots.ts",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "robots.ts",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "src_app_sitemap",
       "label": "sitemap.ts",
       "_origin": "ast",
@@ -5019,6 +5065,28 @@
       "source_location": "L37"
     },
     {
+      "id": "src_app_thank_you_page",
+      "label": "thank-you/page.tsx",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "thank-you/page.tsx",
+      "source_file": "src/app/thank-you/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_thank_you_page_metadata",
+      "label": "metadata",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "metadata",
+      "source_file": "src/app/thank-you/page.tsx",
+      "source_location": "L6"
+    },
+    {
       "id": "src_lib_content",
       "label": "content.ts",
       "_origin": "ast",
@@ -5050,6 +5118,39 @@
       "norm_label": "root",
       "source_file": "src/lib/content.ts",
       "source_location": "L19"
+    },
+    {
+      "id": "src_lib_seo",
+      "label": "seo.ts",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "seo.ts",
+      "source_file": "src/lib/seo.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_lib_seo_og_image",
+      "label": "OG_IMAGE",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "og_image",
+      "source_file": "src/lib/seo.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "src_lib_seo_site_url",
+      "label": "SITE_URL",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "site_url",
+      "source_file": "src/lib/seo.ts",
+      "source_location": "L4"
     },
     {
       "id": "readme",
@@ -5227,14 +5328,80 @@
       "source_location": "L1"
     },
     {
+      "id": "src_components_inner_electiveicons",
+      "label": "electiveIcons.tsx",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "electiveicons.tsx",
+      "source_file": "src/components/inner/electiveIcons.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_electiveicons_icon_by_slug",
+      "label": "ICON_BY_SLUG",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "icon_by_slug",
+      "source_file": "src/components/inner/electiveIcons.tsx",
+      "source_location": "L37"
+    },
+    {
+      "id": "src_components_inner_electiveicons_icons",
+      "label": "ICONS",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "icons",
+      "source_file": "src/components/inner/electiveIcons.tsx",
+      "source_location": "L4"
+    },
+    {
       "id": "src_components_inner_programfaculty",
       "label": "ProgramFaculty.tsx",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "programfaculty.tsx",
       "source_file": "src/components/inner/ProgramFaculty.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_sections_home_blogs",
+      "label": "Blogs.tsx",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "blogs.tsx",
+      "source_file": "src/components/sections/home/Blogs.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_sections_home_blogs_months",
+      "label": "MONTHS",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "months",
+      "source_file": "src/components/sections/home/Blogs.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "src_components_sections_home_blogslider",
+      "label": "BlogSlider.tsx",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "blogslider.tsx",
+      "source_file": "src/components/sections/home/BlogSlider.tsx",
       "source_location": "L1"
     },
     {
@@ -5242,7 +5409,7 @@
       "label": "FacultyArticles.tsx",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyarticles.tsx",
       "source_file": "src/components/sections/home/FacultyArticles.tsx",
@@ -5253,10 +5420,21 @@
       "label": "FacultyProfile.tsx",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyprofile.tsx",
       "source_file": "src/components/ui/FacultyProfile.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_usedragscroll",
+      "label": "useDragScroll.ts",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "usedragscroll.ts",
+      "source_file": "src/components/ui/useDragScroll.ts",
       "source_location": "L1"
     },
     {
@@ -5264,7 +5442,7 @@
       "label": "faculty.ts",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "faculty.ts",
       "source_file": "src/data/faculty.ts",
@@ -5275,7 +5453,7 @@
       "label": "faculty-profiles.ts",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "faculty-profiles.ts",
       "source_file": "src/data/faculty-profiles.ts",
@@ -5286,40 +5464,51 @@
       "label": "facultyProfiles",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "facultyprofiles",
       "source_file": "src/data/faculty-profiles.ts",
       "source_location": "L5"
     },
     {
-      "id": "src_data_site_showfacultyinsights",
-      "label": "showFacultyInsights",
+      "id": "src_hooks_useloopcarousel",
+      "label": "useLoopCarousel.ts",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
-      "norm_label": "showfacultyinsights",
-      "source_file": "src/data/site.ts",
-      "source_location": "L88"
+      "norm_label": "useloopcarousel.ts",
+      "source_file": "src/hooks/useLoopCarousel.ts",
+      "source_location": "L1"
     },
     {
       "id": "src_lib_names",
       "label": "names.ts",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "code",
       "norm_label": "names.ts",
       "source_file": "src/lib/names.ts",
       "source_location": "L1"
     },
     {
+      "id": "ref_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "react",
+      "file_type": "concept",
+      "norm_label": "react",
+      "source_file": "package.json",
+      "source_location": "L16"
+    },
+    {
       "id": "ref_react_dom",
       "label": "react-dom",
       "_origin": "ast",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "file_type": "concept",
       "norm_label": "react-dom",
       "source_file": "package.json",
@@ -5777,6 +5966,17 @@
       "source_location": "L2"
     },
     {
+      "id": "src_data_site_showannouncement",
+      "label": "showAnnouncement",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "app/page.tsx",
+      "file_type": "code",
+      "norm_label": "showannouncement",
+      "source_file": "src/data/site.ts",
+      "source_location": "L85"
+    },
+    {
       "id": "checkpoint_architecture",
       "label": "Architecture",
       "_origin": "ast",
@@ -5833,50 +6033,6 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_inner_admissionsteps",
-      "label": "AdmissionSteps.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "admissionsteps.tsx",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_admissionsteps_ic",
-      "label": "ic",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "ic",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_components_inner_admissionsteps_icons",
-      "label": "icons",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "icons",
-      "source_file": "src/components/inner/AdmissionSteps.tsx",
-      "source_location": "L16"
-    },
-    {
-      "id": "src_components_inner_careerflip",
-      "label": "CareerFlip.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "careerflip.tsx",
-      "source_file": "src/components/inner/CareerFlip.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "src_components_inner_careershowcase",
       "label": "CareerShowcase.tsx",
       "_origin": "ast",
@@ -5885,17 +6041,6 @@
       "file_type": "code",
       "norm_label": "careershowcase.tsx",
       "source_file": "src/components/inner/CareerShowcase.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_electivegrid",
-      "label": "ElectiveGrid.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "electivegrid.tsx",
-      "source_file": "src/components/inner/ElectiveGrid.tsx",
       "source_location": "L1"
     },
     {
@@ -5908,127 +6053,6 @@
       "norm_label": "modulecards.tsx",
       "source_file": "src/components/inner/ModuleCards.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_programlearning",
-      "label": "ProgramLearning.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "programlearning.tsx",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_programlearning_icon",
-      "label": "ICON",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "icon",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L11"
-    },
-    {
-      "id": "src_components_inner_programlearning_photo",
-      "label": "PHOTO",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "photo",
-      "source_file": "src/components/inner/ProgramLearning.tsx",
-      "source_location": "L21"
-    },
-    {
-      "id": "src_components_inner_speccore",
-      "label": "SpecCore.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "speccore.tsx",
-      "source_file": "src/components/inner/SpecCore.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_ui_cardslider",
-      "label": "CardSlider.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "cardslider.tsx",
-      "source_file": "src/components/ui/CardSlider.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_career_industries",
-      "label": "career-industries.ts",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "career-industries.ts",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_career_industries_bizrows",
-      "label": "bizRows",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "bizrows",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L4"
-    },
-    {
-      "id": "src_data_career_industries_careerindustries",
-      "label": "careerIndustries",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "careerindustries",
-      "source_file": "src/data/career-industries.ts",
-      "source_location": "L17"
-    },
-    {
-      "id": "src_data_spec_extras",
-      "label": "spec-extras.ts",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "spec-extras.ts",
-      "source_file": "src/data/spec-extras.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_spec_extras_spec_extras",
-      "label": "SPEC_EXTRAS",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "code",
-      "norm_label": "spec_extras",
-      "source_file": "src/data/spec-extras.ts",
-      "source_location": "L21"
-    },
-    {
-      "id": "ref_swiper",
-      "label": "swiper",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "CardSlider",
-      "file_type": "concept",
-      "norm_label": "swiper",
-      "source_file": "package.json",
-      "source_location": "L19"
     },
     {
       "id": "checkpoint_latest_change",
@@ -6054,11 +6078,23 @@
       "source_location": "L1"
     },
     {
+      "id": "checkpoint_update_2026_11_12_shared_programme_hero_template",
+      "label": "Update 2026-11-12: shared programme hero template",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "ProgramFaculty",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "update 2026-11-12: shared programme hero template",
+      "source_file": "CHECKPOINT.md",
+      "source_location": "L308"
+    },
+    {
       "id": "checkpoint_update_common_sections_specialization_template",
       "label": "Update: common sections + specialization template",
       "_origin": "ast",
       "community": 21,
-      "community_name": "faculty",
+      "community_name": "ProgramFaculty",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "update: common sections + specialization template",
@@ -6074,17 +6110,6 @@
       "file_type": "code",
       "norm_label": "clean.ts",
       "source_file": "src/components/inner/clean.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_interactive",
-      "label": "Interactive.tsx",
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "parse.ts",
-      "file_type": "code",
-      "norm_label": "interactive.tsx",
-      "source_file": "src/components/inner/Interactive.tsx",
       "source_location": "L1"
     },
     {
@@ -6110,14 +6135,58 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_layout_sidetabs",
-      "label": "SideTabs.tsx",
+      "id": "src_components_inner_careerflip",
+      "label": "CareerFlip.tsx",
       "_origin": "ast",
       "community": 23,
-      "community_name": "SideTabs.tsx",
+      "community_name": "CareerFlip.tsx",
       "file_type": "code",
-      "norm_label": "sidetabs.tsx",
-      "source_file": "src/components/layout/SideTabs.tsx",
+      "norm_label": "careerflip.tsx",
+      "source_file": "src/components/inner/CareerFlip.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_career_industries",
+      "label": "career-industries.ts",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "CareerFlip.tsx",
+      "file_type": "code",
+      "norm_label": "career-industries.ts",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_career_industries_bizrows",
+      "label": "bizRows",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "CareerFlip.tsx",
+      "file_type": "code",
+      "norm_label": "bizrows",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "src_data_career_industries_careerindustries",
+      "label": "careerIndustries",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "CareerFlip.tsx",
+      "file_type": "code",
+      "norm_label": "careerindustries",
+      "source_file": "src/data/career-industries.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "src_components_layout_header",
+      "label": "Header.tsx",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "site.ts",
+      "file_type": "code",
+      "norm_label": "header.tsx",
+      "source_file": "src/components/layout/Header.tsx",
       "source_location": "L1"
     },
     {
@@ -6176,15 +6245,15 @@
       "source_location": "L34"
     },
     {
-      "id": "src_data_site_showannouncement",
-      "label": "showAnnouncement",
+      "id": "src_data_site_showfacultyinsights",
+      "label": "showFacultyInsights",
       "_origin": "ast",
       "community": 24,
       "community_name": "site.ts",
       "file_type": "code",
-      "norm_label": "showannouncement",
+      "norm_label": "showfacultyinsights",
       "source_file": "src/data/site.ts",
-      "source_location": "L85"
+      "source_location": "L88"
     },
     {
       "id": "src_data_site_showhomeblogs",
@@ -6264,47 +6333,14 @@
       "source_location": "L4"
     },
     {
-      "id": "src_components_layout_factsdrawer",
-      "label": "FactsDrawer.tsx",
+      "id": "src_components_layout_sidetabs",
+      "label": "SideTabs.tsx",
       "_origin": "ast",
       "community": 26,
       "community_name": "icons.tsx",
       "file_type": "code",
-      "norm_label": "factsdrawer.tsx",
-      "source_file": "src/components/layout/FactsDrawer.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_layout_factsdrawer_open_facts",
-      "label": "OPEN_FACTS",
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "open_facts",
-      "source_file": "src/components/layout/FactsDrawer.tsx",
-      "source_location": "L18"
-    },
-    {
-      "id": "src_components_layout_factsdrawer_rows",
-      "label": "rows",
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "rows",
-      "source_file": "src/components/layout/FactsDrawer.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "src_components_layout_header",
-      "label": "Header.tsx",
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "file_type": "code",
-      "norm_label": "header.tsx",
-      "source_file": "src/components/layout/Header.tsx",
+      "norm_label": "sidetabs.tsx",
+      "source_file": "src/components/layout/SideTabs.tsx",
       "source_location": "L1"
     },
     {
@@ -6396,17 +6432,6 @@
       "source_location": "L2"
     },
     {
-      "id": "src_data_site_site",
-      "label": "site",
-      "_origin": "ast",
-      "community": 27,
-      "community_name": "EnquiryProvider.tsx",
-      "file_type": "code",
-      "norm_label": "site",
-      "source_file": "src/data/site.ts",
-      "source_location": "L2"
-    },
-    {
       "id": "next_config",
       "label": "next.config.ts",
       "_origin": "ast",
@@ -6460,6 +6485,39 @@
       "norm_label": "mailer.ts",
       "source_file": "src/lib/mailer.ts",
       "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_admissionsteps",
+      "label": "AdmissionSteps.tsx",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "admissionsteps.tsx",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_ic",
+      "label": "ic",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "ic",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_icons",
+      "label": "icons",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "file_type": "code",
+      "norm_label": "icons",
+      "source_file": "src/components/inner/AdmissionSteps.tsx",
+      "source_location": "L16"
     },
     {
       "id": "deploy",
@@ -6781,11 +6839,77 @@
       "source_location": "L1"
     },
     {
+      "id": "src_components_inner_programlearning",
+      "label": "ProgramLearning.tsx",
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "file_type": "code",
+      "norm_label": "programlearning.tsx",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_programlearning_icon",
+      "label": "ICON",
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "file_type": "code",
+      "norm_label": "icon",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "src_components_inner_programlearning_photo",
+      "label": "PHOTO",
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "file_type": "code",
+      "norm_label": "photo",
+      "source_file": "src/components/inner/ProgramLearning.tsx",
+      "source_location": "L21"
+    },
+    {
+      "id": "src_components_inner_electivegrid",
+      "label": "ElectiveGrid.tsx",
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "code",
+      "norm_label": "electivegrid.tsx",
+      "source_file": "src/components/inner/ElectiveGrid.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_cardslider",
+      "label": "CardSlider.tsx",
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "code",
+      "norm_label": "cardslider.tsx",
+      "source_file": "src/components/ui/CardSlider.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_swiper",
+      "label": "swiper",
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "file_type": "concept",
+      "norm_label": "swiper",
+      "source_file": "package.json",
+      "source_location": "L19"
+    },
+    {
       "id": "server",
       "label": "server.js",
       "_origin": "ast",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "file_type": "code",
       "norm_label": "server.js",
       "source_file": "server.js",
@@ -6796,7 +6920,7 @@
       "label": "app",
       "_origin": "ast",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "file_type": "code",
       "norm_label": "app",
       "source_file": "server.js",
@@ -6807,7 +6931,7 @@
       "label": "{ createServer }",
       "_origin": "ast",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "file_type": "code",
       "norm_label": "{ createserver }",
       "source_file": "server.js",
@@ -6818,7 +6942,7 @@
       "label": "handle",
       "_origin": "ast",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "file_type": "code",
       "norm_label": "handle",
       "source_file": "server.js",
@@ -6829,95 +6953,18 @@
       "label": "next",
       "_origin": "ast",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "file_type": "code",
       "norm_label": "next",
       "source_file": "server.js",
       "source_location": "L4"
     },
     {
-      "id": "src_app_robots",
-      "label": "robots.ts",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "robots.ts",
-      "source_file": "src/app/robots.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_app_thank_you_page",
-      "label": "thank-you/page.tsx",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "thank-you/page.tsx",
-      "source_file": "src/app/thank-you/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_app_thank_you_page_metadata",
-      "label": "metadata",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "metadata",
-      "source_file": "src/app/thank-you/page.tsx",
-      "source_location": "L6"
-    },
-    {
-      "id": "src_lib_seo",
-      "label": "seo.ts",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "seo.ts",
-      "source_file": "src/lib/seo.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_lib_seo_og_image",
-      "label": "OG_IMAGE",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "og_image",
-      "source_file": "src/lib/seo.ts",
-      "source_location": "L6"
-    },
-    {
-      "id": "src_lib_seo_site_url",
-      "label": "SITE_URL",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "code",
-      "norm_label": "site_url",
-      "source_file": "src/lib/seo.ts",
-      "source_location": "L4"
-    },
-    {
-      "id": "ref_next",
-      "label": "next",
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "next",
-      "file_type": "concept",
-      "norm_label": "next",
-      "source_file": "package.json",
-      "source_location": "L14"
-    },
-    {
       "id": "src_app_layout",
       "label": "layout.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "layout.tsx",
       "source_file": "src/app/layout.tsx",
@@ -6928,7 +6975,7 @@
       "label": "fontMain",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "fontmain",
       "source_file": "src/app/layout.tsx",
@@ -6939,7 +6986,7 @@
       "label": "metadata",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "src/app/layout.tsx",
@@ -6950,7 +6997,7 @@
       "label": "NavProgress.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "navprogress.tsx",
       "source_file": "src/components/layout/NavProgress.tsx",
@@ -6961,7 +7008,7 @@
       "label": "NewTabLinks.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "newtablinks.tsx",
       "source_file": "src/components/layout/NewTabLinks.tsx",
@@ -6972,7 +7019,7 @@
       "label": "Preloader.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "preloader.tsx",
       "source_file": "src/components/layout/Preloader.tsx",
@@ -6983,7 +7030,7 @@
       "label": "SmoothScroll.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "smoothscroll.tsx",
       "source_file": "src/components/layout/SmoothScroll.tsx",
@@ -6994,22 +7041,22 @@
       "label": "TitleReveal.tsx",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "code",
       "norm_label": "titlereveal.tsx",
       "source_file": "src/components/layout/TitleReveal.tsx",
       "source_location": "L1"
     },
     {
-      "id": "ref_lenis",
-      "label": "lenis",
+      "id": "ref_next",
+      "label": "next",
       "_origin": "ast",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "file_type": "concept",
-      "norm_label": "lenis",
+      "norm_label": "next",
       "source_file": "package.json",
-      "source_location": "L13"
+      "source_location": "L14"
     },
     {
       "id": "src_app_error",
@@ -7032,6 +7079,39 @@
       "norm_label": "not-found.tsx",
       "source_file": "src/app/not-found.tsx",
       "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_speccore",
+      "label": "SpecCore.tsx",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
+      "file_type": "code",
+      "norm_label": "speccore.tsx",
+      "source_file": "src/components/inner/SpecCore.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_spec_extras",
+      "label": "spec-extras.ts",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
+      "file_type": "code",
+      "norm_label": "spec-extras.ts",
+      "source_file": "src/data/spec-extras.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_spec_extras_spec_extras",
+      "label": "SPEC_EXTRAS",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
+      "file_type": "code",
+      "norm_label": "spec_extras",
+      "source_file": "src/data/spec-extras.ts",
+      "source_location": "L21"
     },
     {
       "id": "src_components_inner_contactform",
@@ -7076,17 +7156,6 @@
       "norm_label": "programmes",
       "source_file": "src/components/international/CallbackForm.tsx",
       "source_location": "L14"
-    },
-    {
-      "id": "src_components_international_data_formcountries",
-      "label": "formCountries",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "ContactForm.tsx",
-      "file_type": "code",
-      "norm_label": "formcountries",
-      "source_file": "src/components/international/data.ts",
-      "source_location": "L143"
     },
     {
       "id": "src_components_layout_countrypicker",
@@ -7166,6 +7235,17 @@
       "source_location": "L39"
     },
     {
+      "id": "src_data_site_site",
+      "label": "site",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "ContactForm.tsx",
+      "file_type": "code",
+      "norm_label": "site",
+      "source_file": "src/data/site.ts",
+      "source_location": "L2"
+    },
+    {
       "id": "src_lib_enquiry",
       "label": "enquiry.ts",
       "_origin": "ast",
@@ -7188,147 +7268,37 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_inner_certflip",
-      "label": "CertFlip.tsx",
+      "id": "src_components_layout_factsdrawer",
+      "label": "FactsDrawer.tsx",
       "_origin": "ast",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "file_type": "code",
-      "norm_label": "certflip.tsx",
-      "source_file": "src/components/inner/CertFlip.tsx",
+      "norm_label": "factsdrawer.tsx",
+      "source_file": "src/components/layout/FactsDrawer.tsx",
       "source_location": "L1"
     },
     {
-      "id": "src_components_inner_electiveicons",
-      "label": "electiveIcons.tsx",
+      "id": "src_components_layout_factsdrawer_open_facts",
+      "label": "OPEN_FACTS",
       "_origin": "ast",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "file_type": "code",
-      "norm_label": "electiveicons.tsx",
-      "source_file": "src/components/inner/electiveIcons.tsx",
-      "source_location": "L1"
+      "norm_label": "open_facts",
+      "source_file": "src/components/layout/FactsDrawer.tsx",
+      "source_location": "L18"
     },
     {
-      "id": "src_components_inner_electiveicons_icon_by_slug",
-      "label": "ICON_BY_SLUG",
+      "id": "src_components_layout_factsdrawer_rows",
+      "label": "rows",
       "_origin": "ast",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "file_type": "code",
-      "norm_label": "icon_by_slug",
-      "source_file": "src/components/inner/electiveIcons.tsx",
-      "source_location": "L37"
-    },
-    {
-      "id": "src_components_inner_electiveicons_icons",
-      "label": "ICONS",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "icons",
-      "source_file": "src/components/inner/electiveIcons.tsx",
-      "source_location": "L4"
-    },
-    {
-      "id": "src_components_inner_roleicon",
-      "label": "RoleIcon.tsx",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "roleicon.tsx",
-      "source_file": "src/components/inner/RoleIcon.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_inner_roleicon_map",
-      "label": "MAP",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "map",
-      "source_file": "src/components/inner/RoleIcon.tsx",
-      "source_location": "L50"
-    },
-    {
-      "id": "src_components_inner_roleicon_p",
-      "label": "P",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "p",
-      "source_file": "src/components/inner/RoleIcon.tsx",
-      "source_location": "L3"
-    },
-    {
-      "id": "src_components_sections_home_blogs",
-      "label": "Blogs.tsx",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "blogs.tsx",
-      "source_file": "src/components/sections/home/Blogs.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_sections_home_blogs_months",
-      "label": "MONTHS",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "months",
-      "source_file": "src/components/sections/home/Blogs.tsx",
-      "source_location": "L5"
-    },
-    {
-      "id": "src_components_sections_home_blogslider",
-      "label": "BlogSlider.tsx",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "blogslider.tsx",
-      "source_file": "src/components/sections/home/BlogSlider.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_ui_usedragscroll",
-      "label": "useDragScroll.ts",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "usedragscroll.ts",
-      "source_file": "src/components/ui/useDragScroll.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_hooks_useloopcarousel",
-      "label": "useLoopCarousel.ts",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "code",
-      "norm_label": "useloopcarousel.ts",
-      "source_file": "src/hooks/useLoopCarousel.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "react",
-      "file_type": "concept",
-      "norm_label": "react",
-      "source_file": "package.json",
-      "source_location": "L16"
+      "norm_label": "rows",
+      "source_file": "src/components/layout/FactsDrawer.tsx",
+      "source_location": "L8"
     },
     {
       "id": "src_components_inner_programadvantage",
@@ -7804,6 +7774,17 @@
       "source_location": "L27"
     },
     {
+      "id": "ref_lenis",
+      "label": "lenis",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "package.json",
+      "file_type": "concept",
+      "norm_label": "lenis",
+      "source_file": "package.json",
+      "source_location": "L13"
+    },
+    {
       "id": "ref_nodemailer",
       "label": "nodemailer",
       "_origin": "ast",
@@ -7923,6 +7904,39 @@
       "norm_label": "wi",
       "source_file": "src/components/inner/Kit.tsx",
       "source_location": "L87"
+    },
+    {
+      "id": "src_components_inner_roleicon",
+      "label": "RoleIcon.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Kit.tsx",
+      "file_type": "code",
+      "norm_label": "roleicon.tsx",
+      "source_file": "src/components/inner/RoleIcon.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_inner_roleicon_map",
+      "label": "MAP",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Kit.tsx",
+      "file_type": "code",
+      "norm_label": "map",
+      "source_file": "src/components/inner/RoleIcon.tsx",
+      "source_location": "L50"
+    },
+    {
+      "id": "src_components_inner_roleicon_p",
+      "label": "P",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Kit.tsx",
+      "file_type": "code",
+      "norm_label": "p",
+      "source_file": "src/components/inner/RoleIcon.tsx",
+      "source_location": "L3"
     },
     {
       "id": "tsconfig",
@@ -8244,6 +8258,17 @@
       "source_location": "L57"
     },
     {
+      "id": "src_components_international_data_formcountries",
+      "label": "formCountries",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "international-learners/page.tsx",
+      "file_type": "code",
+      "norm_label": "formcountries",
+      "source_file": "src/components/international/data.ts",
+      "source_location": "L143"
+    },
+    {
       "id": "src_components_international_data_herobadges",
       "label": "heroBadges",
       "_origin": "ast",
@@ -8497,6 +8522,17 @@
       "source_location": "L12"
     },
     {
+      "id": "src_components_inner_interactive",
+      "label": "Interactive.tsx",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
+      "file_type": "code",
+      "norm_label": "interactive.tsx",
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "checkpoint",
       "label": "CHECKPOINT.md",
       "_origin": "ast",
@@ -8653,18 +8689,6 @@
       "source_location": "L280"
     },
     {
-      "id": "checkpoint_update_2026_11_12_shared_programme_hero_template",
-      "label": "Update 2026-11-12: shared programme hero template",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "DSU Online \u2014 CHECKPOINT (read this first in any new session)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "update 2026-11-12: shared programme hero template",
-      "source_file": "CHECKPOINT.md",
-      "source_location": "L308"
-    },
-    {
       "id": "checkpoint_what_this_is",
       "label": "What this is",
       "_origin": "ast",
@@ -8728,6 +8752,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_ui_testimonialshowcase_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_inner_certflip_module",
+      "label": "src_components_inner_certflip_module",
+      "community": 1,
+      "community_name": "Page.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_inner_certflip_module",
       "source_file": "",
       "type": "external"
     },
@@ -8820,6 +8855,17 @@
       "type": "external"
     },
     {
+      "id": "src_app_thank_you_page_module",
+      "label": "src_app_thank_you_page_module",
+      "community": 11,
+      "community_name": "content.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_app_thank_you_page_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "src_components_layout_footer_module",
       "label": "src_components_layout_footer_module",
       "community": 14,
@@ -8834,7 +8880,7 @@
       "id": "src_components_inner_programfaculty_module",
       "label": "src_components_inner_programfaculty_module",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_inner_programfaculty_module",
@@ -8842,10 +8888,21 @@
       "type": "external"
     },
     {
+      "id": "src_components_sections_home_blogs_module",
+      "label": "src_components_sections_home_blogs_module",
+      "community": 16,
+      "community_name": "react",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_sections_home_blogs_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "src_components_sections_home_facultyarticles_module",
       "label": "src_components_sections_home_facultyarticles_module",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_sections_home_facultyarticles_module",
@@ -8856,7 +8913,7 @@
       "id": "src_components_ui_facultyprofile_module",
       "label": "src_components_ui_facultyprofile_module",
       "community": 16,
-      "community_name": "FacultyArticles.tsx",
+      "community_name": "react",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_ui_facultyprofile_module",
@@ -8963,28 +9020,6 @@
       "type": "external"
     },
     {
-      "id": "src_components_inner_admissionsteps_module",
-      "label": "src_components_inner_admissionsteps_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_inner_admissionsteps_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_inner_careerflip_module",
-      "label": "src_components_inner_careerflip_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_inner_careerflip_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "src_components_inner_careershowcase_module",
       "label": "src_components_inner_careershowcase_module",
       "community": 2,
@@ -8992,17 +9027,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_inner_careershowcase_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_inner_electivegrid_module",
-      "label": "src_components_inner_electivegrid_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_inner_electivegrid_module",
       "source_file": "",
       "type": "external"
     },
@@ -9018,39 +9042,6 @@
       "type": "external"
     },
     {
-      "id": "src_components_inner_programlearning_module",
-      "label": "src_components_inner_programlearning_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_inner_programlearning_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_inner_speccore_module",
-      "label": "src_components_inner_speccore_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_inner_speccore_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_ui_cardslider_module",
-      "label": "src_components_ui_cardslider_module",
-      "community": 2,
-      "community_name": "CardSlider",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_ui_cardslider_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "src_components_sections_home_faq_module",
       "label": "src_components_sections_home_faq_module",
       "community": 22,
@@ -9062,35 +9053,35 @@
       "type": "external"
     },
     {
-      "id": "src_components_layout_sidetabs_module",
-      "label": "src_components_layout_sidetabs_module",
+      "id": "src_components_inner_careerflip_module",
+      "label": "src_components_inner_careerflip_module",
       "community": 23,
-      "community_name": "SideTabs.tsx",
+      "community_name": "CareerFlip.tsx",
       "external": true,
       "file_type": "concept",
-      "norm_label": "src_components_layout_sidetabs_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_layout_factsdrawer_module",
-      "label": "src_components_layout_factsdrawer_module",
-      "community": 26,
-      "community_name": "icons.tsx",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_layout_factsdrawer_module",
+      "norm_label": "src_components_inner_careerflip_module",
       "source_file": "",
       "type": "external"
     },
     {
       "id": "src_components_layout_header_module",
       "label": "src_components_layout_header_module",
+      "community": 24,
+      "community_name": "site.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_layout_header_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_layout_sidetabs_module",
+      "label": "src_components_layout_sidetabs_module",
       "community": 26,
       "community_name": "icons.tsx",
       "external": true,
       "file_type": "concept",
-      "norm_label": "src_components_layout_header_module",
+      "norm_label": "src_components_layout_sidetabs_module",
       "source_file": "",
       "type": "external"
     },
@@ -9113,6 +9104,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_node_path",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_inner_admissionsteps_module",
+      "label": "src_components_inner_admissionsteps_module",
+      "community": 29,
+      "community_name": "AdmissionSteps.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_inner_admissionsteps_module",
       "source_file": "",
       "type": "external"
     },
@@ -9381,10 +9383,43 @@
       "type": "external"
     },
     {
+      "id": "src_components_inner_programlearning_module",
+      "label": "src_components_inner_programlearning_module",
+      "community": 33,
+      "community_name": "ProgramLearning.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_inner_programlearning_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_inner_electivegrid_module",
+      "label": "src_components_inner_electivegrid_module",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_inner_electivegrid_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_ui_cardslider_module",
+      "label": "src_components_ui_cardslider_module",
+      "community": 34,
+      "community_name": "CardSlider.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_ui_cardslider_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ref_node_http",
       "label": "ref_node_http",
       "community": 35,
-      "community_name": "next",
+      "community_name": "server.js",
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_node_http",
@@ -9392,21 +9427,10 @@
       "type": "external"
     },
     {
-      "id": "src_app_thank_you_page_module",
-      "label": "src_app_thank_you_page_module",
-      "community": 35,
-      "community_name": "next",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_app_thank_you_page_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "src_app_globals",
       "label": "src_app_globals",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_app_globals",
@@ -9417,7 +9441,7 @@
       "id": "src_components_layout_navprogress_module",
       "label": "src_components_layout_navprogress_module",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_layout_navprogress_module",
@@ -9428,7 +9452,7 @@
       "id": "src_components_layout_preloader_module",
       "label": "src_components_layout_preloader_module",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_layout_preloader_module",
@@ -9439,7 +9463,7 @@
       "id": "src_components_layout_titlereveal_module",
       "label": "src_components_layout_titlereveal_module",
       "community": 36,
-      "community_name": "layout.tsx",
+      "community_name": "next",
       "external": true,
       "file_type": "concept",
       "norm_label": "src_components_layout_titlereveal_module",
@@ -9454,6 +9478,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "src_app_status_module",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "src_components_inner_speccore_module",
+      "label": "src_components_inner_speccore_module",
+      "community": 39,
+      "community_name": "SpecCore.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "src_components_inner_speccore_module",
       "source_file": "",
       "type": "external"
     },
@@ -9480,24 +9515,13 @@
       "type": "external"
     },
     {
-      "id": "src_components_inner_certflip_module",
-      "label": "src_components_inner_certflip_module",
+      "id": "src_components_layout_factsdrawer_module",
+      "label": "src_components_layout_factsdrawer_module",
       "community": 41,
-      "community_name": "react",
+      "community_name": "FactsDrawer.tsx",
       "external": true,
       "file_type": "concept",
-      "norm_label": "src_components_inner_certflip_module",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "src_components_sections_home_blogs_module",
-      "label": "src_components_sections_home_blogs_module",
-      "community": 41,
-      "community_name": "react",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "src_components_sections_home_blogs_module",
+      "norm_label": "src_components_layout_factsdrawer_module",
       "source_file": "",
       "type": "external"
     },
@@ -11008,7 +11032,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Interactive.tsx",
-      "source_location": "L165",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
@@ -11308,883 +11332,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L410",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programlearning_programlearning",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1018",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programeligibility_programeligibility",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1024",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_learningcards",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1032",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_issteptitle",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1039",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_admissionsteps_admissionsteps",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1047",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_steps",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1051",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_prose",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1065",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_ctalink",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1068",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_leaders",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1109",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programcertificate_programcertificate",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1121",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_certflip_certflip",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1122",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_certificates",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1127",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_icontiles",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1135",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_statnumber_statnumber",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1155",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_body",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1187",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_segments",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1240",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_subview",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1245",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programhero_programhero",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1269",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_data_programme_architect_dualon",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1280",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_data_programme_faq_faqfor",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1331",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_innerpage_innerhero",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1353",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programadvantage_programadvantage",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1355",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_innerpage_ctaband",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1380",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_clean_cleanblocks",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L595",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_swapphotos",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L595",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_legalpage",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L596",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_referpage",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L597",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_structure_structure",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L598",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_structure_facts",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L601",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_parse_parsepairs",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L650",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_sec",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L655",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_careerflip_careerflip",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L656",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_flat",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L667",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programabout_programabout",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L682",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_imgof",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L690",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_speccore_speccore",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L699",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_specviews",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L706",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_lib_content_loadfaculty",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L715",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_facultyshowcase",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L718",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_sections_home_about_aboutband",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L728",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_ui_framedimage_framedimage",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L740",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_sections_home_whychoose_whychoose",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L754",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_lib_content_loadaboutwhy",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L755",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_whytabs_whytabs",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L759",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_checklist",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L765",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_clean_slugify",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L777",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_pic",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L778",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_split",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L778",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_head",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L779",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_payoptions_payoptions",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L780",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_classapart",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L802",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_logowall",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L808",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_doclist",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L822",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_contactrow",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L832",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_officecard",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L843",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_contactform_contactform",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L871",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_parse_parsefaq",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L886",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_parse_parsefaqbyquestionmarks",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L887",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_sections_home_faq_faq",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L889",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_parse_parsequotes",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L894",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_storycards",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L899",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_programtestimonials",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L899",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_ui_testimonial_testimonialgrid",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L899",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_electivegrid_electivegrid",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L912",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_data_section_heads_headfor",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L937",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programfees_programfees",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L940",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_feetable_feetable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L941",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_feetabs_feetabs",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L941",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_kit_datatable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L948",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_curriculumdata_buildcurriculum",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L961",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_programcurriculum_programcurriculum",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L968",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_curriculum",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L975",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_inner_page_contentpage",
-      "target": "src_components_inner_page_faculty",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L985",
+      "source_location": "L418",
       "weight": 1.0
     },
     {
@@ -12196,7 +11344,883 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L995",
+      "source_location": "L1003",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programlearning_programlearning",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1026",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programeligibility_programeligibility",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1032",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_learningcards",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1040",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_issteptitle",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1047",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_admissionsteps_admissionsteps",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1055",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_steps",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1059",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_prose",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1073",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_ctalink",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1076",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_leaders",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1117",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programcertificate_programcertificate",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1129",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_certflip_certflip",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1130",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_certificates",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1135",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_icontiles",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1143",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_statnumber_statnumber",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1163",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_body",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1195",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_segments",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1248",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_subview",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1253",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programhero_programhero",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1277",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_data_programme_architect_dualon",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1288",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_data_programme_faq_faqfor",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1339",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_innerpage_innerhero",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1361",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programadvantage_programadvantage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1363",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_innerpage_ctaband",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L1388",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_clean_cleanblocks",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L603",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_swapphotos",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L603",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_legalpage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L604",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_referpage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L605",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_structure_structure",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L606",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_structure_facts",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L609",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_parse_parsepairs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L658",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_sec",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L663",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_careerflip_careerflip",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L664",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_flat",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L675",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programabout_programabout",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L690",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_imgof",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L698",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_speccore_speccore",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L707",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_specviews",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L714",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_lib_content_loadfaculty",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L723",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_facultyshowcase",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L726",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_sections_home_about_aboutband",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L736",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_ui_framedimage_framedimage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L748",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_sections_home_whychoose_whychoose",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L762",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_lib_content_loadaboutwhy",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L763",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_whytabs_whytabs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L767",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_checklist",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L773",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_clean_slugify",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L785",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_pic",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L786",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_split",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L786",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_head",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L787",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_payoptions_payoptions",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L788",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_classapart",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L810",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_logowall",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L816",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_doclist",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L830",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_contactrow",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L840",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_officecard",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L851",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_contactform_contactform",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L879",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_parse_parsefaq",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L894",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_parse_parsefaqbyquestionmarks",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L895",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_sections_home_faq_faq",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L897",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_parse_parsequotes",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L902",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_storycards",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L907",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_programtestimonials",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L907",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_ui_testimonial_testimonialgrid",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L907",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_electivegrid_electivegrid",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L920",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_data_section_heads_headfor",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L945",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programfees_programfees",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L948",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_feetable_feetable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L949",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_feetabs_feetabs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L949",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_kit_datatable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L956",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_curriculumdata_buildcurriculum",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L969",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_programcurriculum_programcurriculum",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L976",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_curriculum",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L983",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page_contentpage",
+      "target": "src_components_inner_page_faculty",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L993",
       "weight": 1.0
     },
     {
@@ -12268,7 +12292,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L424",
+      "source_location": "L432",
       "weight": 1.0
     },
     {
@@ -12280,7 +12304,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L382",
+      "source_location": "L389",
       "weight": 1.0
     },
     {
@@ -12292,7 +12316,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L384",
+      "source_location": "L391",
       "weight": 1.0
     },
     {
@@ -12304,7 +12328,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L391",
+      "source_location": "L398",
       "weight": 1.0
     },
     {
@@ -12316,7 +12340,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L398",
+      "source_location": "L406",
       "weight": 1.0
     },
     {
@@ -12352,7 +12376,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L481",
+      "source_location": "L489",
       "weight": 1.0
     },
     {
@@ -12364,7 +12388,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L519",
+      "source_location": "L527",
       "weight": 1.0
     },
     {
@@ -12376,7 +12400,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L528",
+      "source_location": "L536",
       "weight": 1.0
     },
     {
@@ -12388,7 +12412,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L534",
+      "source_location": "L542",
       "weight": 1.0
     },
     {
@@ -12400,7 +12424,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L545",
+      "source_location": "L553",
       "weight": 1.0
     },
     {
@@ -12412,7 +12436,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L447",
+      "source_location": "L455",
       "weight": 1.0
     },
     {
@@ -12424,7 +12448,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L456",
+      "source_location": "L464",
       "weight": 1.0
     },
     {
@@ -12436,7 +12460,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L456",
+      "source_location": "L464",
       "weight": 1.0
     },
     {
@@ -12448,7 +12472,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L458",
+      "source_location": "L466",
       "weight": 1.0
     },
     {
@@ -12460,7 +12484,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L459",
+      "source_location": "L467",
       "weight": 1.0
     },
     {
@@ -12472,7 +12496,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L462",
+      "source_location": "L470",
       "weight": 1.0
     },
     {
@@ -12484,7 +12508,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L475",
+      "source_location": "L483",
       "weight": 1.0
     },
     {
@@ -12760,7 +12784,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L580",
+      "source_location": "L588",
       "weight": 1.0
     },
     {
@@ -12772,7 +12796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L581",
+      "source_location": "L589",
       "weight": 1.0
     },
     {
@@ -14944,7 +14968,7 @@
       "confidence_score": 1.0,
       "context": "export",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1388",
+      "source_location": "L1396",
       "weight": 1.0
     },
     {
@@ -27694,13 +27718,24 @@
     },
     {
       "source": "src_components_inner_interactive",
-      "target": "src_components_inner_interactive_leadergrid",
+      "target": "src_components_inner_interactive_leaderdetail",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Interactive.tsx",
       "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_interactive",
+      "target": "src_components_inner_interactive_leadergrid",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/inner/Interactive.tsx",
+      "source_location": "L150",
       "weight": 1.0
     },
     {
@@ -28222,13 +28257,24 @@
     },
     {
       "source": "src_components_inner_page",
+      "target": "src_components_inner_page_leader_detail",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/inner/Page.tsx",
+      "source_location": "L379",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_inner_page",
       "target": "src_components_inner_page_leaders",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L378",
+      "source_location": "L385",
       "weight": 1.0
     },
     {
@@ -28239,7 +28285,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L404",
+      "source_location": "L412",
       "weight": 1.0
     },
     {
@@ -28250,7 +28296,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L429",
+      "source_location": "L437",
       "weight": 1.0
     },
     {
@@ -28261,7 +28307,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L446",
+      "source_location": "L454",
       "weight": 1.0
     },
     {
@@ -28272,7 +28318,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L480",
+      "source_location": "L488",
       "weight": 1.0
     },
     {
@@ -28283,7 +28329,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L551",
+      "source_location": "L559",
       "weight": 1.0
     },
     {
@@ -28294,7 +28340,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L552",
+      "source_location": "L560",
       "weight": 1.0
     },
     {
@@ -28305,7 +28351,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L556",
+      "source_location": "L564",
       "weight": 1.0
     },
     {
@@ -28316,7 +28362,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L557",
+      "source_location": "L565",
       "weight": 1.0
     },
     {
@@ -28327,7 +28373,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L559",
+      "source_location": "L567",
       "weight": 1.0
     },
     {
@@ -28338,7 +28384,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L576",
+      "source_location": "L584",
       "weight": 1.0
     },
     {
@@ -28349,7 +28395,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L588",
+      "source_location": "L596",
       "weight": 1.0
     },
     {
@@ -28360,7 +28406,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L594",
+      "source_location": "L602",
       "weight": 1.0
     },
     {
@@ -32366,7 +32412,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L405",
+      "source_location": "L413",
       "weight": 1.0
     },
     {
@@ -32378,7 +32424,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L1377",
+      "source_location": "L1385",
       "weight": 1.0
     },
     {
@@ -32390,7 +32436,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L599",
+      "source_location": "L607",
       "weight": 1.0
     },
     {
@@ -32426,7 +32472,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/inner/Page.tsx",
-      "source_location": "L450",
+      "source_location": "L458",
       "weight": 1.0
     },
     {
@@ -32731,5 +32777,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "78b1c5eecb7013e8f27117bc10a8f907617381b4"
+  "built_at_commit": "7dd28260957ca8ec61917606717621f47c824433"
 }

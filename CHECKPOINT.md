@@ -381,3 +381,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 About leader expanded card: boxed profile (photo, short title, name) left, message right (.leadProfile in Kit.module.scss + Interactive.tsx). Git only, NOT deployed live yet.
 2026-12-09 DEPLOYED LIVE: boxed profile panel on expanded leader cards (both files verified on server).
 2026-12-09 About leaders: Read More auto-scrolls expanded card into view (Interactive.tsx useEffect + .leadOpen scroll-margin-top 110px). Git only, NOT deployed live yet.
+2026-12-09 About leaders expanded: contact details (VC In-Charge/Registrar/Director CDOE) in LEADER_DETAIL (Page.tsx); Registrar photo = public/content/registrar-puttamadappa.jpg (cropped from Desktop Incharge_VC.jpeg). Git only, NOT deployed live. Deploy files: about.json, Page.tsx, Interactive.tsx, Kit.module.scss, the jpg (+ earlier auto-scroll change in Interactive/Kit).

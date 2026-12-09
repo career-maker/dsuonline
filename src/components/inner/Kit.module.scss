@@ -2351,6 +2351,27 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
     min-height: 0;
   }
 
+  .leadContact {
+    display: grid;
+    gap: 4px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid $line-soft;
+    width: 100%;
+    font-size: var(--t-sm);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+
+    a {
+      color: $blue;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
   .leadText {
     grid-column: 2;
     grid-row: 1;
