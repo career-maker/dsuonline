@@ -142,7 +142,7 @@ export function Reveal({ count, className, children, more = 'Show More', less = 
 }
 
 /** Leadership cards side by side; each message is clamped and expands in place. */
-// card heading: drop the university suffix and a leading 'Professor & ' (full designation stays in the content)
+// expanded card heading only: drop the university suffix and a leading 'Professor & ' (full designation stays in the content)
 const short = (r?: string) => r?.replace(/,\s*Dayananda Sagar University$/i, '').replace(/^Professor & /i, '');
 
 export function LeaderGrid({ items }: { items: { name: string; role?: string; img: ReactNode; paras: string[] }[] }) {
@@ -154,7 +154,7 @@ export function LeaderGrid({ items }: { items: { name: string; role?: string; im
       <li key={i} className={on ? s.leadOn : undefined}>
         <div className={s.leadPhoto}>{l.img}</div>
         {/* designation leads in the big heading style, the person's name takes the smaller role line */}
-        <h3>{short(l.role) ?? l.name}</h3>
+        <h3>{(on ? short(l.role) : l.role) ?? l.name}</h3>
         {l.role && <p className={s.leadRole}>{l.name}</p>}
         <div id={`${uid}-${i}`} className={s.leadText}>
           {l.paras.map((p) => (
