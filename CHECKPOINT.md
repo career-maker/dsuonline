@@ -388,3 +388,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 DEPLOYED LIVE: Vice-Chancellor photo update (old putt.svg no longer referenced on live /about).
 2026-12-09 DEPLOYED LIVE: VC + Registrar both use the client 'I heartily welcome you...' 5-paragraph message (about.json).
 2026-12-09 About intro paragraph (.after in sections/home/About.module.scss) now full width (was capped 1100px, blank gap right). Git only, NOT deployed live.
+2026-12-09 DEPLOYED LIVE: About intro paragraph full width.
