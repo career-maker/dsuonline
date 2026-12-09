@@ -377,3 +377,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 About leadership cards: designation now in big heading style, name in small line (Interactive.tsx LeaderGrid, Kit.module.scss h3 min-height 3.6em >=1100px). Local + git only, NOT yet deployed live.
 2026-12-09 DEPLOYED LIVE: About leader cards show short designation (Chancellor/Pro-Chancellor/Vice-Chancellor/Registrar/Director CDOE) + name; expanded = photo, designation, name in left column, message right (Interactive.tsx short(), Kit.module.scss .leadOn).
 2026-12-09 DEPLOYED LIVE: About leader cards: full designation collapsed; short designation + name under photo only when expanded.
+2026-12-09: live About leader cards now really on left-column layout (earlier deploys had skipped uploading Kit.module.scss; fixed, verified h3 under photo on live origin at 1920).
