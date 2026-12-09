@@ -384,3 +384,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 About leaders expanded: contact details (VC In-Charge/Registrar/Director CDOE) in LEADER_DETAIL (Page.tsx); Registrar photo = public/content/registrar-puttamadappa.jpg (cropped from Desktop Incharge_VC.jpeg). Git only, NOT deployed live. Deploy files: about.json, Page.tsx, Interactive.tsx, Kit.module.scss, the jpg (+ earlier auto-scroll change in Interactive/Kit).
 2026-12-09 About: Chancellor + Pro-Chancellor photos replaced (public/content/chancellor-hemachandra-sagar.jpg, pro-chancellor-premachandra-sagar.jpg). Git only, NOT deployed live (pending with previous round).
 2026-12-09 DEPLOYED LIVE: all About leader changes (photos, contacts, boxed profile, auto-scroll) verified on origin; Cloudflare purge needed.
+2026-12-09 About: Vice-Chancellor photo = registrar-puttamadappa.jpg (same as Registrar). Git only, NOT deployed live.
