@@ -822,9 +822,9 @@
     "semantic_hash": ""
   },
   "src/proxy.ts": {
-    "mtime": 1796712557.0710146,
-    "seen": 1796713687.5067992,
-    "ast_hash": "5c9f557c72b8eff055bf5b8305f4249c",
+    "mtime": 1796732059.8652954,
+    "seen": 1796797635.9562201,
+    "ast_hash": "dbe0c0dbebd2e2318b8769949d567520",
     "semantic_hash": ""
   },
   "tools/check_redirects.py": {
