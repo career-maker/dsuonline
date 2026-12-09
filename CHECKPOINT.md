@@ -385,3 +385,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 About: Chancellor + Pro-Chancellor photos replaced (public/content/chancellor-hemachandra-sagar.jpg, pro-chancellor-premachandra-sagar.jpg). Git only, NOT deployed live (pending with previous round).
 2026-12-09 DEPLOYED LIVE: all About leader changes (photos, contacts, boxed profile, auto-scroll) verified on origin; Cloudflare purge needed.
 2026-12-09 About: Vice-Chancellor photo = registrar-puttamadappa.jpg (same as Registrar). Git only, NOT deployed live.
+2026-12-09 DEPLOYED LIVE: Vice-Chancellor photo update (old putt.svg no longer referenced on live /about).
