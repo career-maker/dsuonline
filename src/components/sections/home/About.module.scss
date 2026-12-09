@@ -450,7 +450,7 @@
 .after {
   display: grid;
   gap: clamp(12px, #{u(18)}, 18px);
-  max-width: min(1100px, 100%);
+  max-width: 100%; // full content width: a 1100px cap left a blank gap on the right
   margin-top: clamp(28px, #{u(48)}, 48px);
   padding-top: clamp(20px, #{u(32)}, 32px);
   border-top: 1px solid rgb(0 0 0 / 8%);
