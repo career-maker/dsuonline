@@ -2511,6 +2511,7 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
 .leadOpen {
   display: grid;
+  scroll-margin-top: 110px; // clear the sticky header
 }
 
 .leadGrid {

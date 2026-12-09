@@ -148,6 +148,13 @@ const short = (r?: string) => r?.replace(/,\s*Dayananda Sagar University$/i, '')
 export function LeaderGrid({ items }: { items: { name: string; role?: string; img: ReactNode; paras: string[] }[] }) {
   const [open, setOpen] = useState<number | null>(null);
   const uid = useId();
+  const openRef = useRef<HTMLUListElement>(null);
+  // bring the expanded message into view (it opens in its own row below the cards)
+  useEffect(() => {
+    if (open === null) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    openRef.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }, [open]);
   const card = (l: (typeof items)[number], i: number) => {
     const on = open === i;
     return (
@@ -173,7 +180,7 @@ export function LeaderGrid({ items }: { items: { name: string; role?: string; im
   return (
     <div className={s.leadWrap}>
       <ul className={s.leadGrid}>{items.map((l, i) => (i === open ? null : card(l, i)))}</ul>
-      {open !== null && <ul className={s.leadOpen}>{card(items[open], open)}</ul>}
+      {open !== null && <ul ref={openRef} className={s.leadOpen}>{card(items[open], open)}</ul>}
     </div>
   );
 }
