@@ -102,9 +102,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Interactive.tsx": {
-    "mtime": 1796804400.9139183,
-    "seen": 1796804581.0233476,
-    "ast_hash": "36366bb0625796f52bc97b34f130bed9",
+    "mtime": 1796888462.9933143,
+    "seen": 1796888622.180929,
+    "ast_hash": "5ccb7bc7aac952a7b526eb8ff519adbb",
     "semantic_hash": ""
   },
   "src/components/inner/Kit.tsx": {
@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Page.tsx": {
-    "mtime": 1796804400.9139183,
-    "seen": 1796804581.023363,
-    "ast_hash": "fb9a42138aaa61a372e14708f5995617",
+    "mtime": 1796880729.6969311,
+    "seen": 1796882049.8409877,
+    "ast_hash": "1b5f0d02aba867de7cb3efcaa60f2353",
     "semantic_hash": ""
   },
   "src/components/inner/PayOptions.tsx": {
@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/About.tsx": {
-    "mtime": 1796713312.7214496,
-    "seen": 1796713687.506724,
-    "ast_hash": "e07bca794be2e9dba4053c5764389b43",
+    "mtime": 1796880753.3745377,
+    "seen": 1796882049.8410826,
+    "ast_hash": "6090b484aab508c31d2a7e2c7cd8c79f",
     "semantic_hash": ""
   },
   "src/components/sections/home/BlogSlider.tsx": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
-    "mtime": 1796713100.4927075,
-    "seen": 1796713687.506735,
-    "ast_hash": "282c89c7de59076d4a42b3d3c3ae26a8",
+    "mtime": 1796880780.4867842,
+    "seen": 1796882049.8410978,
+    "ast_hash": "98b4dd2f49be936090a87d3b5c4efc4d",
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796806782.150509,
-    "seen": 1796879598.49047,
-    "ast_hash": "3512f6f458609efd02bd308428cf3f12",
+    "mtime": 1796882914.9736435,
+    "seen": 1796888622.1812983,
+    "ast_hash": "834affaff0bea2a4b60a1b1699ef2735",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -891,6 +891,12 @@
     "mtime": 1796725255.091753,
     "seen": 1796725460.860586,
     "ast_hash": "689138a26db5d6ee2cf9d98b50840200",
+    "semantic_hash": ""
+  },
+  "src/components/sections/home/PlayInPlace.tsx": {
+    "mtime": 1796880753.3091092,
+    "seen": 1796882049.8411002,
+    "ast_hash": "59a432420d96f032d75b8d753f167674",
     "semantic_hash": ""
   }
 }

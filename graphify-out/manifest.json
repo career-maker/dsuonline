@@ -102,9 +102,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Interactive.tsx": {
-    "mtime": 1796888462.9933143,
-    "seen": 1796888622.180929,
-    "ast_hash": "5ccb7bc7aac952a7b526eb8ff519adbb",
+    "mtime": 1796888882.443073,
+    "seen": 1796902977.863495,
+    "ast_hash": "0bacb681a8ef83d9ed97340149338ffd",
     "semantic_hash": ""
   },
   "src/components/inner/Kit.tsx": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
-    "mtime": 1796880780.4867842,
-    "seen": 1796882049.8410978,
-    "ast_hash": "98b4dd2f49be936090a87d3b5c4efc4d",
+    "mtime": 1796902846.6757946,
+    "seen": 1796902977.8636181,
+    "ast_hash": "ccbc74f57713417dd16de73cf5cf967b",
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
@@ -294,9 +294,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/VideoTile.tsx": {
-    "mtime": 1796725275.7665918,
-    "seen": 1796725460.860521,
-    "ast_hash": "313247f1d2588b27482c161aa82beb11",
+    "mtime": 1796900342.9127617,
+    "seen": 1796902977.8636293,
+    "ast_hash": "ef4b71ad704f05be4879b76ece09636a",
     "semantic_hash": ""
   },
   "src/components/sections/home/WhyChoose.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796882914.9736435,
-    "seen": 1796888622.1812983,
-    "ast_hash": "834affaff0bea2a4b60a1b1699ef2735",
+    "mtime": 1796888622.5768409,
+    "seen": 1796902977.8637578,
+    "ast_hash": "3e5c9ad2138fd98c5dedf0e9070d24ef",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -894,9 +894,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/PlayInPlace.tsx": {
-    "mtime": 1796880753.3091092,
-    "seen": 1796882049.8411002,
-    "ast_hash": "59a432420d96f032d75b8d753f167674",
+    "mtime": 1796902846.6752071,
+    "seen": 1796902977.8636205,
+    "ast_hash": "a4285bebdc3d0d0a8fa707bfe2cd362b",
     "semantic_hash": ""
   }
 }

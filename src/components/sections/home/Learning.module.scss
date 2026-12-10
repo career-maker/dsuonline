@@ -272,7 +272,7 @@
   &:has(.player) {
     background: #000;
 
-    > :not(.player, .fs) {
+    > :not(.player) {
       visibility: hidden;
     }
   }
@@ -289,6 +289,7 @@
   translate: 0 -50%;
   border: 0;
   background: #000;
+  object-fit: contain;
 
   // browser full screen: fill the whole screen (the tile sizing above would leave it half width and shifted)
   &:fullscreen {
@@ -297,32 +298,5 @@
     height: 100vh;
     aspect-ratio: auto;
     translate: none;
-  }
-}
-
-// full-screen button over the video tile (top right, clear of YouTube's own bottom controls)
-.fs {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 3;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: 0 12px;
-  border: 1px solid rgb(255 255 255 / 55%);
-  border-radius: 999px;
-  background: rgb(11 31 77 / 72%);
-  color: #fff;
-  font-size: var(--t-sm);
-  font-weight: 600;
-  cursor: pointer;
-  backdrop-filter: blur(4px);
-  transition: background-color 0.2s;
-
-  &:hover,
-  &:focus-visible {
-    background: #1d5bd8;
   }
 }
