@@ -72,7 +72,7 @@
   @include down($bp-lg) {
     grid-column: 1 / -1;
     grid-row: auto;
-    aspect-ratio: 562 / 330;
+    aspect-ratio: 16 / 9;
   }
 }
 
@@ -191,18 +191,12 @@
     }
   }
 
-  // columns x 95 / 680 / 973 / 1266 / 1559, rows y4276 / 4599
+  // landscape 16:9 player (720 wide) on the left; the eight cards share the remaining width in two rows of the same total height
   .grid {
-    grid-template-columns: u(562) repeat(4, u(267));
-    grid-template-rows: u(298) u(298);
+    grid-template-columns: u(720) repeat(4, 1fr);
+    grid-template-rows: u(190) u(190);
     gap: u(25) u(26);
     margin-top: u(43.8);
-
-    > :nth-child(n + 2) {
-      justify-self: start;
-      width: u(267);
-      margin-left: u(-3);
-    }
   }
 
   .tile {
@@ -212,6 +206,7 @@
 
   .dedicated {
     margin: 0;
+    aspect-ratio: 16 / 9;
   }
 
   // label baseline sits 27px above the tile bottom (design varies per tile)
@@ -244,10 +239,10 @@
   }
 
   .play {
-    top: u(289);
+    top: 50%;
     width: u(34);
     height: u(34);
-    margin: 0 0 0 u(-17);
+    margin: u(-17) 0 0 u(-17);
     background: rgb(255 255 255 / 80%);
   }
 }

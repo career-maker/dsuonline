@@ -394,3 +394,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-10 DEPLOYED LIVE: client doc items 1,3-16,18-21,24-30 (commit 24aaef2) verified on origin; evidence PDF D:\downloads\DSU-client-image-changes-applied-evidence.pdf. Cloudflare purge needed. Open: 2, 17, 23.
 2026-12-10 About leadership: card designations use ', DSU' (not full university name); Registrar message replaced with client text. Local+git only, NOT live.
 2026-12-10 Video: self-hosted public/videos/dsu-online.mp4 (client DSU_30_Mb.mp4; dsu.edu.in blocks hotlinking). Plays in place on About-band tile (home+about) and Learning tile (no Full screen button). Local+git, NOT live.
+2026-12-10 Learning grid: landscape 16:9 video tile (u720) + 8 cards in 2 rows beside it, same height; section shorter. DEPLOYED LIVE.
