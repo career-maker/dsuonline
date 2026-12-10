@@ -164,7 +164,7 @@ export function LeaderGrid({ items }: { items: { name: string; role?: string; im
         {/* designation leads in the big heading style, the person's name takes the smaller role line; boxed when expanded */}
         <div className={s.leadProfile}>
           <div className={s.leadPhoto}>{l.img}</div>
-          <h3>{(on ? (l.detail?.title ?? short(l.role)) : l.role) ?? l.name}</h3>
+          <h3>{on ? (l.detail?.title ?? short(l.role) ?? l.name) : l.role ? <>{l.role.replace(/,\s*DSU$/i, '')}<br />DSU</> : l.name}</h3>
           {l.role && <p className={s.leadRole}>{on ? (l.detail?.name ?? l.name) : l.name}</p>}
           {on && l.detail && (
             <ul className={s.leadContact}>
