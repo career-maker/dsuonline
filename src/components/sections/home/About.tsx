@@ -2,7 +2,6 @@ import { Counter } from '@/components/ui/Counter';
 import { ArrowLink } from '@/components/ui/ArrowLink';
 import { FramedImage } from '@/components/ui/FramedImage';
 import { Icon } from '@/components/ui/Icon';
-import { PlayIcon } from '@/components/ui/icons';
 import { aboutCopy, aboutFeatures, aboutStats } from '@/data/home';
 
 export const aboutPhotos = {
@@ -26,6 +25,7 @@ export const aboutPhotos = {
   ),
 };
 import type { ReactNode } from 'react';
+import { PlayInPlace } from './PlayInPlace';
 import s from './About.module.scss';
 
 /** The home 'About DSU Online' block; reused on /about with its own copy and photos. */
@@ -83,30 +83,7 @@ export function AboutBand({ title, copy, left, right, href = '/about', cta = 'Kn
 
           <div className={`${s.photo} ${s.right}`}>
             {right}
-            {play && (
-              <a
-                className={s.play}
-                href="https://www.youtube.com/watch?v=3SehRLST_Uo"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Explore DSU - watch the brand video"
-              >
-                <svg className={s.ring} viewBox="0 0 118 118" aria-hidden="true">
-                  <defs>
-                    <path id="ring" d="M25.9 76.6A37.5 37.5 0 1 1 57.7 96.5" />
-                  </defs>
-                  {/* wording (incl. "EXLPORE") as in the approved design */}
-                  <text>
-                    <textPath href="#ring" textLength="171" lengthAdjust="spacing">
-                      UNIVERSITY EXLPORE DSU
-                    </textPath>
-                  </text>
-                </svg>
-                <span>
-                  <PlayIcon />
-                </span>
-              </a>
-            )}
+            {play && <PlayInPlace />}
           </div>
         </div>
         {after && after.length > 0 && (

@@ -1,6 +1,7 @@
 import { FramedImage } from '@/components/ui/FramedImage';
 import { Icon } from '@/components/ui/Icon';
 import { bentoTiles } from '@/data/home';
+import { iconSize } from '@/data/icon-sizes';
 import { VideoTile } from './VideoTile';
 import s from './Learning.module.scss';
 
@@ -40,14 +41,15 @@ export function Learning() {
                   </div>
                 </VideoTile>
               ) : (
-                <>
-                  <FramedImage src={t.src} alt={`${t.label} at DSU Online`} frame={t.frame} box={t.box} sizes="(max-width: 900px) 50vw, 267px" />
-                  <span className={s.shade} />
-                  <div className={s.label}>
-                    <Icon name={t.icon} />
-                    <h3>{t.label}</h3>
-                  </div>
-                </>
+                <div className={s.line}>
+                  {/* line drawing only (client request): the icon is a mask so it takes the brand blue */}
+                  <span
+                    className={s.lineIco}
+                    aria-hidden="true"
+                    style={{ aspectRatio: `${iconSize[t.icon][0]} / ${iconSize[t.icon][1]}`, maskImage: `url(/icons/${t.icon}.png)`, WebkitMaskImage: `url(/icons/${t.icon}.png)` }}
+                  />
+                  <h3>{t.label}</h3>
+                </div>
               )}
             </li>
           ))}

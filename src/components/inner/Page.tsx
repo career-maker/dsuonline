@@ -461,7 +461,7 @@ function ReferPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
   void prog;
   return (
     <>
-      <InnerHero banner={3} aside={<NpfWidget height="540px" card />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
+      <InnerHero banner={3} bannerSrc="/images/inner/banner-refer.webp" bannerMobileSrc="/images/inner/banner-refer-mobile.webp" aside={<NpfWidget height="540px" card />} crumbs={crumbs} eyebrow={batch} title="Refer & Earn" extra={[]} />
       {logos.length > 0 && (
         <Sec tone="white" center compact>
           <LogoWall imgs={logos} />
@@ -558,11 +558,14 @@ function LegalPage({ blocks, crumbs }: { blocks: Block[]; crumbs: Crumb[] }) {
 // photos supplied for the inner pages (public/images/inner), swapped in for the scraped live-site ones
 const ELECTIVE_PHOTOS = new Set(['artificial_intelligence', 'big_data_analytics', 'business_analytics', 'database_administration', 'devops', 'digital-marketing', 'entrepreneurship-management', 'financial_management', 'fintech', 'full_stack_develpoment', 'game_programming', 'human-resource', 'itandsystems-management', 'machine_learning', 'marketing-management', 'supply_chain_management']);
 const ADMISSION_PHOTOS: Record<string, { src: string; w: number; h: number }> = {
-  '/content/3796bafc-point-to-remember.png': { src: '/images/inner/eligibility.webp', w: 742, h: 692 },
-  '/content/336e799b-document-required.png': { src: '/images/inner/doc-required.webp', w: 742, h: 677 },
+  '/content/3796bafc-point-to-remember.png': { src: '/images/inner/eligibility.webp', w: 742, h: 742 },
+  '/content/336e799b-document-required.png': { src: '/images/inner/doc-required.webp', w: 742, h: 495 },
 };
-const BANNERS: Record<string, string> = { admission: '/images/inner/banner-admission.webp', 'contact-us': '/images/inner/banner-contact.webp', 'online-mba': '/images/inner/banner-mba.webp', about: '/images/inner/banner-about.webp' };
-const BANNERS_MOBILE: Record<string, string> = { 'online-mba': '/images/inner/banner-mba-mobile.webp' };
+const PROGS = ['mba', 'mca', 'bba', 'bca', 'bcom'] as const;
+const BANNERS: Record<string, string> = { admission: '/images/inner/banner-admission.webp', 'contact-us': '/images/inner/banner-contact.webp', about: '/images/inner/banner-about.webp', ...Object.fromEntries(PROGS.map((k) => [`online-${k}`, `/images/inner/banner-${k}.webp`])) };
+const BANNERS_MOBILE: Record<string, string> = Object.fromEntries(PROGS.map((k) => [`online-${k}`, `/images/inner/banner-${k}-mobile.webp`]));
+// fee-structure counselling photo per programme (client images, 2026-12-10)
+const FEE_PHOTO = (slug: string) => (PROGS.some((k) => slug === `online-${k}`) ? `/images/inner/fee-${slug.replace('online-', '')}.webp` : '/images/career/handshake.webp');
 
 function swapPhotos(blocks: Block[], slug: string): Block[] {
   const seg = slug.split('/');
@@ -945,7 +948,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
         const h = headFor(title);
         nodes.push(
           <Sec key={key} tone={nextTone()} id={slugify(title)}>
-            <ProgramFees eyebrow={h.eyebrow} title={feeCopy[slug]?.title ?? h.title ?? title} desc={feeCopy[slug]?.desc ?? desc} photo="/images/career/handshake.webp" note={note}>
+            <ProgramFees eyebrow={h.eyebrow} title={feeCopy[slug]?.title ?? h.title ?? title} desc={feeCopy[slug]?.desc ?? desc} photo={FEE_PHOTO(slug)} note={note}>
               <div className={s.tables}>{tables.length > 1 ? <FeeTabs tables={tables.map((t) => t.rows)} /> : tables.map((t, i) => <FeeTable key={i} rows={t.rows} />)}</div>
             </ProgramFees>
           </Sec>,
