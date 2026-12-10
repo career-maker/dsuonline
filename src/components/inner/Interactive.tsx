@@ -143,7 +143,7 @@ export function Reveal({ count, className, children, more = 'Show More', less = 
 
 /** Leadership cards side by side; each message is clamped and expands in place. */
 // expanded card heading only: drop the university suffix and a leading 'Professor & ' (full designation stays in the content)
-const short = (r?: string) => r?.replace(/,\s*Dayananda Sagar University$/i, '').replace(/^Professor & /i, '');
+const short = (r?: string) => r?.replace(/,\s*(Dayananda Sagar University|DSU)$/i, '').replace(/^Professor & /i, '');
 
 type LeaderDetail = { title: string; name?: string; email: string; phone: string };
 
