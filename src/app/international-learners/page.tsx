@@ -6,7 +6,6 @@ import { ArrowLink } from '@/components/ui/ArrowLink';
 import { CallbackForm } from '@/components/international/CallbackForm';
 import { ContinentCards } from '@/components/international/ContinentCards';
 import { compare, intlPrograms, modes, parChecks, steps, usps } from '@/components/international/data';
-import { HeroMap } from '@/components/international/HeroMap';
 import { Ico } from '@/components/international/Ico';
 import { IntlMotion } from '@/components/international/IntlMotion';
 import { Rail } from '@/components/international/Rail';
@@ -45,6 +44,10 @@ export default function InternationalLearners() {
 
       {/* HERO */}
       <section className={s.hero}>
+        {/* photo on the right, dissolving into the navy: same mask as the programme (MBA) hero */}
+        <picture className={s.heroBg}>
+          <Image src="/images/international/hero-students.jpg" alt="" fill priority sizes="100vw" className={s.heroBgImg} />
+        </picture>
         <div className={`${s.wrap} ${s.heroGrid}`}>
           <div className={s.heroCopy}>
             <nav aria-label="Breadcrumb" className={s.crumbs}>
@@ -89,7 +92,6 @@ export default function InternationalLearners() {
               ))}
             </ul>
           </div>
-          <HeroMap />
         </div>
       </section>
 
@@ -162,7 +164,7 @@ export default function InternationalLearners() {
           <div className={`${s.head} ${s.center}`} data-reveal>
             <p className={s.eyebrow}>Rooted in Bengaluru · Open to every continent</p>
             <h2>From Bengaluru to learners worldwide</h2>
-            <p className={s.sub}>Dayananda Sagar University is based in Bengaluru, Karnataka. With DSU Online, your classroom reaches you on any continent. Select a continent to trace its route on the map above.</p>
+            <p className={s.sub}>Dayananda Sagar University is based in Bengaluru, Karnataka. With DSU Online, your classroom reaches you on any continent.</p>
           </div>
           <ContinentCards />
         </div>

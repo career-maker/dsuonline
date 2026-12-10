@@ -389,3 +389,4 @@ Round 2026-12-09: About page: removed Prof B. S. Satyanarayana (VC) block; Dr. P
 2026-12-09 DEPLOYED LIVE: VC + Registrar both use the client 'I heartily welcome you...' 5-paragraph message (about.json).
 2026-12-09 About intro paragraph (.after in sections/home/About.module.scss) now full width (was capped 1100px, blank gap right). Git only, NOT deployed live.
 2026-12-09 DEPLOYED LIVE: About intro paragraph full width.
+2026-12-10 DEPLOYED LIVE: client item 22 - International Learners hero: India map removed, hero-students.jpg background with MBA-style half gradient (mask) + mobile band; continent cards no longer tied to the map. Evidence PDF made. Remaining client items (1-21 except 3.., 23-30) NOT built yet.

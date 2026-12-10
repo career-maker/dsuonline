@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796806292.7671554,
-    "seen": 1796806631.4028335,
-    "ast_hash": "9c712d8453e0705ad53e5ee122a3245c",
+    "mtime": 1796806782.150509,
+    "seen": 1796879598.49047,
+    "ast_hash": "3512f6f458609efd02bd308428cf3f12",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -570,9 +570,9 @@
     "semantic_hash": ""
   },
   "src/app/international-learners/page.tsx": {
-    "mtime": 1796714511.8604903,
-    "seen": 1796715297.8781955,
-    "ast_hash": "cc7ab7bf5281037903a247177d375fe2",
+    "mtime": 1796879221.6882713,
+    "seen": 1796879598.487804,
+    "ast_hash": "df734dc5483863d480c5ecc321cb8927",
     "semantic_hash": ""
   },
   "src/components/international/CallbackForm.tsx": {
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "src/components/international/ContinentCards.tsx": {
-    "mtime": 1794909020.76301,
-    "seen": 1794909077.6378644,
-    "ast_hash": "de96315c11cbdaaa03f198d48b3fa62f",
+    "mtime": 1796879221.6892745,
+    "seen": 1796879598.4897444,
+    "ast_hash": "f05ed50051e90e303236e7e1c4cf393b",
     "semantic_hash": ""
   },
   "src/components/international/HeroMap.tsx": {

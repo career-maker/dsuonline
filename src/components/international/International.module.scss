@@ -110,11 +110,41 @@ $gold-ink: #8c6500; // gold that passes AA on white
     min-height: 100svh;
     padding-block: 108px 56px;
   }
+
+  // phones + small tablets: photo band on top, copy underneath
+  @include down($bp-md) {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 0;
+    padding-top: 0;
+  }
 }
 
-.heroImg {
+.heroBg {
+  position: absolute;
+  inset: 0;
+  // same fade as the programme (MBA) hero: ~10% of the photo behind the copy, full strength on the right
+  mask-image: linear-gradient(90deg, rgb(0 0 0 / 4%) 0%, rgb(0 0 0 / 4%) 40%, rgb(0 0 0 / 25%) 48%, rgb(0 0 0 / 52%) 56%, rgb(0 0 0 / 79%) 64%, rgb(0 0 0 / 97%) 72%, #000 76%);
+
+  @include down($bp-lg) {
+    mask-image: linear-gradient(90deg, rgb(0 0 0 / 4%) 0%, rgb(0 0 0 / 4%) 48%, rgb(0 0 0 / 37%) 63%, rgb(0 0 0 / 79%) 75%, #000 86%);
+  }
+
+  // phones + small tablets: the photo is its own band at the top, the copy starts below it (as on the programme pages)
+  @include down($bp-md) {
+    position: relative;
+    inset: auto;
+    display: block;
+    flex: none;
+    height: clamp(300px, 72vw, 420px);
+    mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+  }
+}
+
+.heroBgImg {
   object-fit: cover;
-  opacity: 0.3;
+  object-position: 62% 30%;
 }
 
 .heroShade {
@@ -129,7 +159,7 @@ $gold-ink: #8c6500; // gold that passes AA on white
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: clamp(32px, #{u(60)}, 60px);
 
