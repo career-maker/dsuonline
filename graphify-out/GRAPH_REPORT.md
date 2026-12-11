@@ -1,17 +1,17 @@
-# Graph Report - dsu online  (2026-12-10)
+# Graph Report - dsu online  (2026-12-11)
 
 ## Corpus Check
-- 146 files · ~117,801 words
+- 146 files · ~117,968 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 57 file(s) not represented in the graph (top: .scss 54, (none) 2, .ico 1)
 
 ## Summary
-- 829 nodes · 1985 edges · 46 communities (38 shown, 8 thin omitted)
+- 829 nodes · 1986 edges · 46 communities (38 shown, 8 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 32 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d43569a5`
+- Built from commit: `278b2088`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -41,7 +41,7 @@
 - site.ts
 - proxy.ts
 - icons.tsx
-- react
+- EnquiryProvider.tsx
 - mailer.ts
 - AdmissionSteps.tsx
 - programme-faq.ts
@@ -51,6 +51,7 @@
 - ElectiveGrid.tsx
 - server.js
 - next
+- react
 - ContentPage
 - SpecCore.tsx
 - ProgramAbout.tsx
@@ -62,7 +63,7 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `ContentPage()` - 81 edges
-2. `react` - 61 edges
+2. `react` - 62 edges
 3. `next` - 52 edges
 4. `ArrowLink()` - 36 edges
 5. `CardSlider()` - 20 edges
@@ -177,9 +178,9 @@ Nodes (3): legacyRedirects, config, map
 Cohesion: 0.23
 Nodes (5): SideTabs(), base, P, PhoneIcon(), WhatsAppIcon()
 
-### Community 27 - "react"
-Cohesion: 0.16
-Nodes (8): react, Pic, ICON_BY_SLUG, ICONS, NpfWidget(), EnquiryModal(), EnquiryContext, brochureWidget
+### Community 27 - "EnquiryProvider.tsx"
+Cohesion: 0.27
+Nodes (5): NpfWidget(), EnquiryModal(), EnquiryContext, CloseIcon(), brochureWidget
 
 ### Community 28 - "mailer.ts"
 Cohesion: 0.21
@@ -214,16 +215,16 @@ Cohesion: 0.33
 Nodes (4): app, { createServer }, handle, next
 
 ### Community 36 - "next"
+Cohesion: 0.16
+Nodes (12): next, fontMain, metadata, RootLayout(), EnquiryProvider(), FactsDrawer(), NavProgress(), mark() (+4 more)
+
+### Community 37 - "react"
 Cohesion: 0.17
-Nodes (11): next, fontMain, metadata, RootLayout(), EnquiryProvider(), NavProgress(), mark(), NewTabLinks() (+3 more)
+Nodes (4): react, Pic, ICON_BY_SLUG, ICONS
 
 ### Community 38 - "ContentPage"
 Cohesion: 0.14
 Nodes (25): Architecture, CertFlip(), CardGrid(), Checklist(), ClassApart(), ContactRow(), LogoWall(), Pic() (+17 more)
-
-### Community 41 - "FactsDrawer.tsx"
-Cohesion: 0.40
-Nodes (4): FactsDrawer(), OPEN_FACTS, rows, CloseIcon()
 
 ### Community 42 - "ProgramAdvantage.tsx"
 Cohesion: 0.17
@@ -249,16 +250,16 @@ Nodes (4): dash(), FeeTable(), feeTitle(), FeeTabs()
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `react` to `Testimonial.tsx`, `Page.tsx`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `CardSlider.tsx`, `parse.ts`, `CareerFlip.tsx`, `site.ts`, `icons.tsx`, `AdmissionSteps.tsx`, `InnerPage.tsx`, `ProgramLearning.tsx`, `next`, `FactsDrawer.tsx`, `Interactive.tsx`, `FeeTabs.tsx`?**
-  _High betweenness centrality (0.180) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `Testimonial.tsx`, `Page.tsx`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `CardSlider.tsx`, `parse.ts`, `CareerFlip.tsx`, `site.ts`, `icons.tsx`, `EnquiryProvider.tsx`, `AdmissionSteps.tsx`, `InnerPage.tsx`, `ProgramLearning.tsx`, `next`, `FactsDrawer.tsx`, `Interactive.tsx`, `FeeTabs.tsx`?**
+  _High betweenness centrality (0.185) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `ContentPage()` (e.g. with `Architecture` and `isP()`) actually correct?**
   _`ContentPage()` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `sass`, `@types/node`, `@types/nodemailer` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Page.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.09116809116809117 - nodes in this community are weakly interconnected._
-- **Why does `next` connect `next` to `Testimonial.tsx`, `Page.tsx`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `CardSlider.tsx`, `site.ts`, `proxy.ts`, `icons.tsx`, `react`, `mailer.ts`, `InnerPage.tsx`, `ProgramLearning.tsx`, `ElectiveGrid.tsx`, `server.js`, `not-found.tsx`, `ProgramAbout.tsx`, `ProgramAdvantage.tsx`, `Interactive.tsx`?**
-  _High betweenness centrality (0.176) - this node is a cross-community bridge._
+- **Why does `next` connect `next` to `Testimonial.tsx`, `Page.tsx`, `ContactForm.tsx`, `package.json`, `Kit.tsx`, `international-learners/page.tsx`, `content.ts`, `programs.ts`, `FacultyArticles.tsx`, `app/page.tsx`, `curriculumData.ts`, `CardSlider.tsx`, `site.ts`, `proxy.ts`, `icons.tsx`, `mailer.ts`, `InnerPage.tsx`, `ProgramLearning.tsx`, `ElectiveGrid.tsx`, `server.js`, `react`, `ProgramAbout.tsx`, `ProgramAdvantage.tsx`, `Interactive.tsx`?**
+  _High betweenness centrality (0.171) - this node is a cross-community bridge._
 - **Should `scrape.py` be split into smaller, more focused modules?**
   _Cohesion score 0.061952074810052604 - nodes in this community are weakly interconnected._
 - **Why does `ArrowLink()` connect `InnerPage.tsx` to `ContactForm.tsx`, `Kit.tsx`, `international-learners/page.tsx`, `DSU Online — CHECKPOINT (read this first in any new session)`, `content.ts`, `FacultyArticles.tsx`, `app/page.tsx`?**
