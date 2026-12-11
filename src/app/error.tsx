@@ -23,6 +23,10 @@ export default function ErrorPage({ error, reset }: { error: Error & { digest?: 
       <button type="button" className={s.btn} onClick={reset}>
         Try again
       </button>
+      {/* Support reference: lets a user screenshot the cause. Prod React messages are generic, nothing sensitive. */}
+      <p style={{ marginTop: 24, fontSize: 11, opacity: 0.55, maxWidth: 480, wordBreak: 'break-word' }}>
+        Ref: {String(error?.message || 'unknown').slice(0, 160)} {error?.digest ? `(${error.digest})` : ''} · {typeof location !== 'undefined' ? location.pathname : ''}
+      </p>
     </section>
   );
 }

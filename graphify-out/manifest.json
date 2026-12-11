@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "src/app/error.tsx": {
-    "mtime": 1796965263.6299856,
-    "seen": 1796965311.6882424,
-    "ast_hash": "c63c82ac75bdfbbc239614f216f5f071",
+    "mtime": 1796967761.061943,
+    "seen": 1796967832.6822295,
+    "ast_hash": "367f75a4eb347ed31618533a17d9b80d",
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796965297.0800843,
-    "seen": 1796965311.6886935,
-    "ast_hash": "31d9482063b30b174ae32569b9cec6d7",
+    "mtime": 1796967816.6169424,
+    "seen": 1796967832.6825626,
+    "ast_hash": "3340b824a3c6728dbd53ac9e7a8610cb",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
