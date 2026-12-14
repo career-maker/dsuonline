@@ -1,6 +1,6 @@
 'use client';
 
-import Image, { getImageProps } from 'next/image';
+import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { ArrowLink } from '@/components/ui/ArrowLink';
 import { heroSlides } from '@/data/home';
@@ -13,10 +13,11 @@ const slideSize = [
   [1920, 970],
 ] as const;
 
-const first = {
-  d: getImageProps({ src: heroSlides[0].desktop, alt: '', width: slideSize[0][0], height: slideSize[0][1], sizes: '100vw', priority: true }).props,
-  m: getImageProps({ src: heroSlides[0].mobile, alt: '', width: 790, height: 987, sizes: '100vw', priority: true }).props,
-};
+// Hero photos are plain pre-sized static files (public/images/hero/sized, made from the originals):
+// Cloudflare caches them at the edge, unlike /_next/image responses (Vary: Accept), so the LCP image arrives fast.
+const sized = (src: string, widths: readonly number[]) =>
+  widths.map((w) => `${src.replace('/images/hero/', '/images/hero/sized/').replace(/\.webp$/, '')}-${w}.webp ${w}w`).join(', ');
+const pics = heroSlides.map((sl) => ({ d: sized(sl.desktop, [1280, 1920]), m: sized(sl.mobile, [480, 828]), src: sized(sl.desktop, [1920]).split(' ')[0] }));
 
 export function Hero() {
   const [active, setActive] = useState(0);
@@ -40,16 +41,14 @@ export function Hero() {
     <>
     <section className={s.hero} aria-roledescription="carousel" aria-label="Featured">
       {/* LCP: the first slide is requested at the top of the document instead of after CSS + JS */}
-      <link rel="preload" as="image" media="(min-width: 760px)" imageSrcSet={first.d.srcSet} imageSizes="100vw" fetchPriority="high" />
-      <link rel="preload" as="image" media="(max-width: 759.98px)" imageSrcSet={first.m.srcSet} imageSizes="100vw" fetchPriority="high" />
+      <link rel="preload" as="image" media="(min-width: 760px)" imageSrcSet={pics[0].d} imageSizes="100vw" fetchPriority="high" />
+      <link rel="preload" as="image" media="(max-width: 759.98px)" imageSrcSet={pics[0].m} imageSizes="100vw" fetchPriority="high" />
       {heroSlides.map((slide, i) => {
-        const desktop = getImageProps({ src: slide.desktop, alt: '', width: slideSize[i][0], height: slideSize[i][1], sizes: '100vw', priority: i === 0 }).props;
-        const mobile = getImageProps({ src: slide.mobile, alt: '', width: 790, height: 987, sizes: '100vw', priority: i === 0 }).props;
         return (
           <div key={slide.desktop} className={`${s.bg} ${i === active ? s.bgOn : ''}`} aria-hidden={i !== active}>
             {(i === 0 || loaded || i === active) && <picture>
-              <source media="(max-width: 759.98px)" srcSet={mobile.srcSet} sizes="100vw" />
-              <img {...desktop} alt="" fetchPriority={i === 0 ? 'high' : 'low'} loading={i === 0 ? 'eager' : 'lazy'} className={i ? s.slide1 : s.slide0} style={{ objectPosition: slidePos[i] }} />
+              <source media="(max-width: 759.98px)" srcSet={pics[i].m} sizes="100vw" />
+              <img src={pics[i].src} srcSet={pics[i].d} sizes="100vw" width={slideSize[i][0]} height={slideSize[i][1]} decoding="async" alt="" fetchPriority={i === 0 ? 'high' : 'low'} loading={i === 0 ? 'eager' : 'lazy'} className={i ? s.slide1 : s.slide0} style={{ objectPosition: slidePos[i] }} />
             </picture>}
           </div>
         );
