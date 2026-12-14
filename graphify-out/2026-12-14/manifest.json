@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "next.config.ts": {
-    "mtime": 1796105309.5634224,
-    "seen": 1796105673.5102165,
-    "ast_hash": "f6e06e61081f2b42e9c6283f20cfb384",
+    "mtime": 1797248082.5112953,
+    "seen": 1797249015.2820733,
+    "ast_hash": "9491d2512d3241aeda5e769a06ae2419",
     "semantic_hash": ""
   },
   "package.json": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1796725286.8766005,
-    "seen": 1796725460.8603137,
-    "ast_hash": "766f4e7a686ddd2f923749218236e00d",
+    "mtime": 1797247872.887858,
+    "seen": 1797249015.2820902,
+    "ast_hash": "a253c0954890d665b48887a09890be14",
     "semantic_hash": ""
   },
   "src/app/not-found.tsx": {
@@ -204,9 +204,9 @@
     "semantic_hash": ""
   },
   "src/components/layout/Preloader.tsx": {
-    "mtime": 1794464350.421898,
-    "seen": 1794464565.0963273,
-    "ast_hash": "fa0e7f8e40aad3a48c34b16805a55ffb",
+    "mtime": 1797247880.424461,
+    "seen": 1797249015.282224,
+    "ast_hash": "f67ceae3860be8b5a9615d0f73f102ee",
     "semantic_hash": ""
   },
   "src/components/layout/SideTabs.tsx": {
@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/About.tsx": {
-    "mtime": 1796880753.3745377,
-    "seen": 1796882049.8410826,
-    "ast_hash": "6090b484aab508c31d2a7e2c7cd8c79f",
+    "mtime": 1797248391.6495984,
+    "seen": 1797249015.2822316,
+    "ast_hash": "2f5edf9caf8bf785a8982a93c1b71672",
     "semantic_hash": ""
   },
   "src/components/sections/home/BlogSlider.tsx": {
@@ -264,9 +264,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Hero.tsx": {
-    "mtime": 1796713071.1624076,
-    "seen": 1796713687.506734,
-    "ast_hash": "bab1ed3b3a38114ba1bb0e40deff4960",
+    "mtime": 1797248619.7162287,
+    "seen": 1797249015.2822442,
+    "ast_hash": "437898ce89df88b5155c55c808124fa9",
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
-    "mtime": 1796721193.172954,
-    "seen": 1796721724.8983386,
-    "ast_hash": "c290e503ed52316b0959535b44b372f5",
+    "mtime": 1797248394.4217775,
+    "seen": 1797249015.2822504,
+    "ast_hash": "dff6ba2ca120c5598be032358c553cd2",
     "semantic_hash": ""
   },
   "src/components/sections/home/Recognitions.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797247570.288352,
-    "seen": 1797247580.778545,
-    "ast_hash": "69a3c30fc0d81e96bce7aef9b1900707",
+    "mtime": 1797249004.7545314,
+    "seen": 1797249015.2823677,
+    "ast_hash": "e622f9df1a96c4d566d8dd40bd245185",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
