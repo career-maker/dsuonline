@@ -78,6 +78,7 @@ export function AboutBand({ title, copy, left, right, href = '/about', cta = 'Kn
 
             <ArrowLink href={href} className={s.more}>
               {cta}
+              {cta === 'Know More' && <span className="sr-only"> about DSU Online</span>}
             </ArrowLink>
           </div>
 

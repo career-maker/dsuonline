@@ -1,82 +1,5 @@
 @use 'tokens' as *;
 
-// first-load logo reveal (logo rises in, gold rule grows under it). Exists only while the inline script in layout.tsx has put .is-loading on <html>
-// (so: never without JS, never with prefers-reduced-motion).
-.boot {
-  position: fixed;
-  inset: 0;
-  z-index: 300;
-  display: none;
-  place-items: center;
-  background: $blue;
-  pointer-events: none;
-}
-
-:global(html.is-loading) .boot {
-  display: grid;
-}
-
-:global(html.is-leaving) .boot {
-  animation: boot-out 0.7s cubic-bezier(0.7, 0, 0.3, 1) forwards;
-
-  .lockup {
-    animation: lockup-out 0.7s cubic-bezier(0.7, 0, 0.3, 1) forwards;
-  }
-}
-
-.lockup {
-  display: grid;
-  justify-items: center;
-  gap: 18px;
-  width: min(86vw, 360px);
-
-  img {
-    width: 100%;
-    height: auto;
-    opacity: 0;
-    scale: 0.94;
-    translate: 0 14px;
-    animation: logo-in 0.9s cubic-bezier(0.2, 0.75, 0.2, 1) 0.1s forwards;
-  }
-}
-
-// gold rule grows out from the centre under the logo
-.rule {
-  width: 38%;
-  height: 3px;
-  border-radius: 2px;
-  background: $logo-yellow;
-  scale: 0 1;
-  animation: rule-in 0.7s cubic-bezier(0.6, 0, 0.3, 1) 0.7s forwards;
-}
-
-@keyframes logo-in {
-  to {
-    opacity: 1;
-    scale: 1;
-    translate: 0 0;
-  }
-}
-
-@keyframes rule-in {
-  to {
-    scale: 1 1;
-  }
-}
-
-@keyframes boot-out {
-  to {
-    opacity: 0;
-  }
-}
-
-@keyframes lockup-out {
-  to {
-    transform: translateY(-28px) scale(1.06);
-    opacity: 0;
-  }
-}
-
 // route changes: panel fades in over the page, then slides up (a single upward motion)
 .sweep {
   position: fixed;
@@ -87,32 +10,7 @@
   animation: sweep 0.9s cubic-bezier(0.76, 0, 0.24, 1) forwards;
 }
 
-@keyframes expand {
-  to {
-    scale: 9;
-  }
-}
-
-@keyframes logo-out {
-  to {
-    opacity: 0;
-  }
-}
-
-@keyframes cover-fade {
-  to {
-    opacity: 0;
-    visibility: hidden;
-  }
-}
-
-@keyframes slide-up {
-  to {
-    translate: 0 -100%;
-  }
-}
-
-// one upward pass only: the panel fades in over the page, then slides up and away (same motion as the first load)
+// one upward pass only: the panel fades in over the page, then slides up and away
 @keyframes sweep {
   0% {
     opacity: 0;
@@ -135,7 +33,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .boot,
   .sweep {
     display: none !important;
   }

@@ -998,15 +998,14 @@
   }
 }
 
+// slide only, no fade: the subtitle is the phone LCP element, and text at opacity 0 does not count as painted
 @keyframes fade-up {
   from {
     translate: 0 14px;
-    opacity: 0;
   }
 
   to {
     translate: 0 0;
-    opacity: 1;
   }
 }
 

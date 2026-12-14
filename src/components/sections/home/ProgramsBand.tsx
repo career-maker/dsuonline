@@ -247,7 +247,7 @@ export function ProgramsBand({
                     {p.specializations.length > 3 && (
                       <li>
                         <Link prefetch={false} href={p.href} className={s.more}>
-                          More +
+                          More +<span className="sr-only"> {p.name} specialisations</span>
                         </Link>
                       </li>
                     )}

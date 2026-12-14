@@ -40,19 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={fontMain.variable} suppressHydrationWarning>
       <head>
-        {/* lead-form widget (NoPaperForms): warm the connection and fetch its script early so the popup form appears at once; it still only runs when a form opens */}
+        {/* lead-form widget (NoPaperForms): only warm the connection; its script loads when a form opens */}
         <link rel="preconnect" href="https://nq9rxwz9dw.in6.widgets.nopaperforms.com" />
-        <link rel="preload" as="script" href="https://nq9rxwz9dw.in6.widgets.nopaperforms.com/vemwgts.js" />
         <script
           // Google Tag Manager
           dangerouslySetInnerHTML={{
             __html: "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-T6T6WRRW');",
-          }}
-        />
-        <script
-          // first-load preloader: min 1s, hide on load, failsafe 5.3s; skipped for reduced motion; absent without JS
-          dangerouslySetInnerHTML={{
-            __html: "(function(d){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var h=d.documentElement,t=Date.now(),f;h.classList.add('is-loading');function o(){if(f)return;f=1;h.classList.add('is-leaving');setTimeout(function(){h.classList.remove('is-loading','is-leaving')},500)}function g(){setTimeout(o,Math.max(0,1000-(Date.now()-t)))}d.readyState=='complete'?g():addEventListener('load',g);setTimeout(o,5300)})(document)",
           }}
         />
       </head>

@@ -21,6 +21,14 @@ const first = {
 export function Hero() {
   const [active, setActive] = useState(0);
   const go = (d: number) => setActive((i) => (i + d + heroSlides.length) % heroSlides.length);
+  // later slides are only requested after the page has loaded, so they never compete with the first one (LCP)
+  const [loaded, setLoaded] = useState(false);
+  useEffect(() => {
+    const on = () => setLoaded(true);
+    if (document.readyState === 'complete') on();
+    else window.addEventListener('load', on, { once: true });
+    return () => window.removeEventListener('load', on);
+  }, []);
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -39,10 +47,10 @@ export function Hero() {
         const mobile = getImageProps({ src: slide.mobile, alt: '', width: 790, height: 987, sizes: '100vw', priority: i === 0 }).props;
         return (
           <div key={slide.desktop} className={`${s.bg} ${i === active ? s.bgOn : ''}`} aria-hidden={i !== active}>
-            <picture>
+            {(i === 0 || loaded || i === active) && <picture>
               <source media="(max-width: 759.98px)" srcSet={mobile.srcSet} sizes="100vw" />
               <img {...desktop} alt="" fetchPriority={i === 0 ? 'high' : 'low'} loading={i === 0 ? 'eager' : 'lazy'} className={i ? s.slide1 : s.slide0} style={{ objectPosition: slidePos[i] }} />
-            </picture>
+            </picture>}
           </div>
         );
       })}

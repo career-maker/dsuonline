@@ -7,7 +7,7 @@ const indexing = process.env.ALLOW_INDEXING === "true";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
-  experimental: { inlineCss: true }, // stylesheets inlined: no render-blocking CSS requests
+  // inlineCss was on: it put ~500 KB of CSS (every page's, twice) into each HTML response; plain cacheable CSS files load faster
   images: {
     deviceSizes: [640, 828, 1080, 1280, 1440, 1600, 1920],
     formats: ['image/webp'], // avif encoding is too slow on the server (WASM image encoder) and made images time out
