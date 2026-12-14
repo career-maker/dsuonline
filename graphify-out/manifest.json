@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1796967816.6169424,
-    "seen": 1796967832.6825626,
-    "ast_hash": "3340b824a3c6728dbd53ac9e7a8610cb",
+    "mtime": 1797247147.9883375,
+    "seen": 1797247163.8590648,
+    "ast_hash": "9bcd85539181688f75881fa1dbcfab27",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "src/data/faculty.ts": {
-    "mtime": 1796725275.7613628,
-    "seen": 1796725460.8605673,
-    "ast_hash": "9153bcb5a71b4f17c549c3e19c3e0388",
+    "mtime": 1797246969.6528835,
+    "seen": 1797247163.8589737,
+    "ast_hash": "80ab0e7e0a6a4eb176a4818cbe51bf45",
     "semantic_hash": ""
   },
   "src/components/ui/avatar.tsx": {
