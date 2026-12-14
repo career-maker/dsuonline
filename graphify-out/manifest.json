@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "src/data/home.ts": {
-    "mtime": 1796714512.0888956,
-    "seen": 1796715297.878439,
-    "ast_hash": "4f681770429a71dd711e7af6c23d3926",
+    "mtime": 1797250606.4545715,
+    "seen": 1797250730.8453958,
+    "ast_hash": "e4ef3c9e3274a87107ca71d9af68705c",
     "semantic_hash": ""
   },
   "src/data/icon-sizes.ts": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797249316.3633368,
-    "seen": 1797249328.45451,
-    "ast_hash": "6f5157c45b07d02ddd186b2884bfa2d9",
+    "mtime": 1797250722.6999083,
+    "seen": 1797250730.8454616,
+    "ast_hash": "c4b5a697d7bb92d8ed9202475b2ec22e",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "src/data/faculty.ts": {
-    "mtime": 1797249198.3626218,
-    "seen": 1797249328.4543982,
-    "ast_hash": "8e5d30cbec696532a87f02235e051826",
+    "mtime": 1797250606.4525602,
+    "seen": 1797250730.845393,
+    "ast_hash": "94e442b62d0ddbab1b7b189ccc2d7f24",
     "semantic_hash": ""
   },
   "src/components/ui/avatar.tsx": {
