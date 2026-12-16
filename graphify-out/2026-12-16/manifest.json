@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Blog.tsx": {
-    "mtime": 1796721193.1739616,
-    "seen": 1796721724.8981924,
-    "ast_hash": "b2dcec5839b69d188522b47d7161a73e",
+    "mtime": 1797397897.5385795,
+    "seen": 1797414360.935058,
+    "ast_hash": "7cbcd06aca954ddef82ad9d9046cf56d",
     "semantic_hash": ""
   },
   "src/components/inner/ContactForm.tsx": {
@@ -252,9 +252,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/FacultyArticles.tsx": {
-    "mtime": 1796719957.6701295,
-    "seen": 1796720964.3166769,
-    "ast_hash": "b0f090d5c3884a38c5cca8943a793eec",
+    "mtime": 1797413884.962603,
+    "seen": 1797414360.9352658,
+    "ast_hash": "4ffc74296c2c10e6cc000c3287a38da4",
     "semantic_hash": ""
   },
   "src/components/sections/home/Faq.tsx": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
-    "mtime": 1796902846.6757946,
-    "seen": 1796902977.8636181,
-    "ast_hash": "ccbc74f57713417dd16de73cf5cf967b",
+    "mtime": 1797413884.9043612,
+    "seen": 1797414360.9352753,
+    "ast_hash": "c940f8d1ed77b0d72f893753b3df03a5",
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/WhyChoose.tsx": {
-    "mtime": 1795456159.1589932,
-    "seen": 1796032421.0540092,
-    "ast_hash": "7fbada3ff9b393fe0d37b4fb2337fbc3",
+    "mtime": 1797398171.5830042,
+    "seen": 1797414360.9352932,
+    "ast_hash": "0cdb1bfe193457dfb12a3b0c9e92ef3c",
     "semantic_hash": ""
   },
   "src/components/ui/ArrowLink.tsx": {
@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "src/data/home.ts": {
-    "mtime": 1797250606.4545715,
-    "seen": 1797250730.8453958,
-    "ast_hash": "e4ef3c9e3274a87107ca71d9af68705c",
+    "mtime": 1797397897.5597503,
+    "seen": 1797414360.9353545,
+    "ast_hash": "79f05f64e75b893d4958c6cb581106ac",
     "semantic_hash": ""
   },
   "src/data/icon-sizes.ts": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797397705.9509196,
-    "seen": 1797397724.2015274,
-    "ast_hash": "7902d963c2e768342e38422061913412",
+    "mtime": 1797414330.604342,
+    "seen": 1797414360.9354503,
+    "ast_hash": "b23a06bd7e4307e97b9ae540894a40f0",
     "semantic_hash": ""
   },
   "CLAUDE.md": {

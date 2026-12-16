@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
-    "mtime": 1797413884.9043612,
-    "seen": 1797414360.9352753,
-    "ast_hash": "c940f8d1ed77b0d72f893753b3df03a5",
+    "mtime": 1797414529.0421996,
+    "seen": 1797414740.1901088,
+    "ast_hash": "97037c7fb753fdcf899c5ab63269f5d9",
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797414330.604342,
-    "seen": 1797414360.9354503,
-    "ast_hash": "b23a06bd7e4307e97b9ae540894a40f0",
+    "mtime": 1797414718.583117,
+    "seen": 1797414740.190433,
+    "ast_hash": "3b79fcdb0715b258ea26d211d7409fe5",
     "semantic_hash": ""
   },
   "CLAUDE.md": {

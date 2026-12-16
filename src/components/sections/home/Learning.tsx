@@ -46,7 +46,7 @@ export function Learning() {
                   <span
                     className={s.lineIco}
                     aria-hidden="true"
-                    style={{ aspectRatio: `${iconSize[t.icon][0]} / ${iconSize[t.icon][1]}`, maskImage: `url(/icons/${t.icon}.png)`, WebkitMaskImage: `url(/icons/${t.icon}.png)` }}
+                    style={{ aspectRatio: `${iconSize[t.icon][0]} / ${iconSize[t.icon][1]}`, maskImage: `url(/icons/${t.icon}.svg)`, WebkitMaskImage: `url(/icons/${t.icon}.svg)` }}
                   />
                   <h3>{t.label}</h3>
                 </div>
