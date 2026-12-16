@@ -34,7 +34,7 @@ export const aboutStats = [
 
 export const aboutCopy = [
   'A true visionary, late Sri Dayananda Sagar, founded Dayananda Sagar Institutions in the 60s. Dayananda Sagar University (DSU) was created by an Act of the Karnataka State in 2014, rooted in its glorious legacy and inspired by its milestones.',
-  'Our aim of meeting the needs of quality higher education continues with DSU Online, one of the best online universities offering the best online program programs and industry-relevant online university degrees in India.',
+  'Our aim of meeting the needs of quality higher education continues with DSU Online, one of the best online universities offering the best online programs and industry-relevant online university degrees in India.',
 ];
 
 export const aboutFeatures = [
@@ -137,7 +137,7 @@ export const careerTabs = [
     icon: 'career-5',
     title: ['Leadership', 'Programs'],
     intro: [
-      'Develop strong leadership capabilities through experiential learning, team projects, and executive coaching sessions offered as part of the best online program programs at DSU, empowering learners enrolled in DSU online program programs to take on leadership roles across industries.',
+      'Develop strong leadership capabilities through experiential learning, team projects, and executive coaching sessions offered as part of the best online programs at DSU, empowering learners enrolled in DSU online program programs to take on leadership roles across industries.',
     ],
     points: [],
   },
@@ -242,7 +242,7 @@ export const blogs = [
 export const faqs = [
   {
     q: 'Is DSU Online approved by the UGC?',
-    a: 'Yes. All online program programs offered by DSU Online are UGC-Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees.',
+    a: 'Yes. All online programs offered by DSU Online are UGC-Entitled, ensuring they are recognized and equivalent to regular on‑campus degrees.',
   },
   { q: 'Can I apply for multiple programs at DSU Online?', a: 'Yes. A student can pursue two academic programmes, one in full time physical mode and another in Online Mode; or upto two Online Programmes simultaneously' },
   {
