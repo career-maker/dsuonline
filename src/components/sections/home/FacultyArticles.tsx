@@ -143,7 +143,7 @@ export function FacultyArticles() {
       <div className={s.inner}>
         <header className={s.head}>
           <div>
-            <p className={s.eyebrow}>Learning Experience</p>
+            <p className={s.eyebrow}>Expert Faculty</p>
             <h2>Meet Our Faculty</h2>
           </div>
           <p className={s.lead}>

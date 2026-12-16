@@ -13,7 +13,7 @@ export function Learning() {
       <div className={s.inner}>
         <header className={s.head}>
           <div>
-            <p className={s.eyebrow}>How You Learn</p>
+            <p className={s.eyebrow}>Learning Experience</p>
             <h2>
               Everything You Need to
               <br />
