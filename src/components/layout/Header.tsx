@@ -120,26 +120,7 @@ export function Header() {
 
   const moreItems = (
     <>
-      {moreNav.map((n) =>
-        n.label === 'Facts' ? (
-          <li key={n.href}>
-            <a
-              href="#facts"
-              onClick={(e) => {
-                e.preventDefault();
-                closeAll();
-                window.dispatchEvent(new Event('open-facts'));
-              }}
-            >
-              <span className={s.txt}>
-                <b>{n.label}</b>
-              </span>
-              <span className={s.arr} aria-hidden="true">
-                →
-              </span>
-            </a>
-          </li>
-        ) : (
+      {moreNav.map((n) => (
         <li key={n.href}>
           <Link prefetch={false} href={n.href} onClick={closeAll}>
             <span className={s.txt}>
@@ -150,8 +131,7 @@ export function Header() {
             </span>
           </Link>
         </li>
-        ),
-      )}
+      ))}
       <li className={s.moreCtas}>
         <a href={site.apply} target="_blank" rel="noopener noreferrer" onClick={closeAll}>
           Apply Now

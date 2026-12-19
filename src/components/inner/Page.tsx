@@ -562,7 +562,7 @@ const ADMISSION_PHOTOS: Record<string, { src: string; w: number; h: number }> = 
   '/content/336e799b-document-required.png': { src: '/images/inner/doc-required.webp', w: 742, h: 495 },
 };
 const PROGS = ['mba', 'mca', 'bba', 'bca', 'bcom'] as const;
-const BANNERS: Record<string, string> = { admission: '/images/inner/banner-admission.webp', 'contact-us': '/images/inner/banner-contact.webp', about: '/images/inner/banner-about.webp', ...Object.fromEntries(PROGS.map((k) => [`online-${k}`, `/images/inner/banner-${k}.webp`])) };
+const BANNERS: Record<string, string> = { admission: '/images/inner/banner-admission.webp', 'contact-us': '/images/inner/banner-about.webp', about: '/images/inner/banner-contact.webp', /* swapped on client request (sheet #62) */ ...Object.fromEntries(PROGS.map((k) => [`online-${k}`, `/images/inner/banner-${k}.webp`])) };
 const BANNERS_MOBILE: Record<string, string> = Object.fromEntries(PROGS.map((k) => [`online-${k}`, `/images/inner/banner-${k}-mobile.webp`]));
 // fee-structure counselling photo per programme (client images, 2026-12-10)
 const FEE_PHOTO = (slug: string) => (PROGS.some((k) => slug === `online-${k}`) ? `/images/inner/fee-${slug.replace('online-', '')}.webp` : '/images/career/handshake.webp');
@@ -1280,6 +1280,7 @@ export function ContentPage({ slug, crumbs, blocks: raw, programLinks, withFacts
       <ProgramHero
         code={slug.split('/')[0].replace(/^online-/, '')}
         crumbs={crumbs}
+        badges
         bgSrc={BANNERS[slug]}
         bgMobileSrc={BANNERS_MOBILE[slug]}
         bgIndex={[...slug].reduce((n, c) => n + c.charCodeAt(0), 0)}

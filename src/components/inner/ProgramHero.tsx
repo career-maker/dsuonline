@@ -5,6 +5,7 @@ import { Counter } from '@/components/ui/Counter';
 import { site } from '@/data/site';
 import { BrochureButton } from '@/components/ui/BrochureButton';
 import Link from 'next/link';
+import { HeroBadges } from './InnerPage';
 import s from './ProgramHero.module.scss';
 
 export type ProgramHeroProps = {
@@ -30,10 +31,12 @@ export type ProgramHeroProps = {
   /** specialization pages: reversed gradient, no photo, yellow accent text */
   reverse?: boolean;
   crumbs?: { label: string; href?: string }[];
+  /** NAAC / UGC / 7 decades logos under the breadcrumb (the five programme pages) */
+  badges?: boolean;
 };
 
 /** One hero for every programme page: all text comes from props so the CMS can drive it. Nothing on the right. */
-export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, glance, bgSrc, bgMobileSrc, bgIndex = 0, grow = 'Grow with', reverse, code, crumbs }: ProgramHeroProps) {
+export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, glance, bgSrc, bgMobileSrc, bgIndex = 0, grow = 'Grow with', reverse, code, crumbs, badges }: ProgramHeroProps) {
   const slide = heroSlides[bgIndex % heroSlides.length];
   const head = (
     <>
@@ -54,6 +57,7 @@ export function ProgramHero({ eyebrow, lines, name, closing, desc, pill, stats, 
           </ol>
         </nav>
       )}
+      {badges && <HeroBadges className={s.badges} />}
       <p className={s.eyebrow}>{eyebrow}</p>
       <h1>
         {grow === '' ? (

@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1797247872.887858,
-    "seen": 1797249015.2820902,
-    "ast_hash": "a253c0954890d665b48887a09890be14",
+    "mtime": 1797657209.3676856,
+    "seen": 1797657296.2919207,
+    "ast_hash": "c962878fe979861f89d41f7d5f6cceec",
     "semantic_hash": ""
   },
   "src/app/not-found.tsx": {
@@ -96,9 +96,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/InnerPage.tsx": {
-    "mtime": 1796721193.172954,
-    "seen": 1796721724.8982162,
-    "ast_hash": "ec036464f907c42f6bd51135b425e9be",
+    "mtime": 1797657209.383773,
+    "seen": 1797657296.2920017,
+    "ast_hash": "0d2e702c6a232e60879f4da9f2926360",
     "semantic_hash": ""
   },
   "src/components/inner/Interactive.tsx": {
@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/Page.tsx": {
-    "mtime": 1796880729.6969311,
-    "seen": 1796882049.8409877,
-    "ast_hash": "1b5f0d02aba867de7cb3efcaa60f2353",
+    "mtime": 1797657209.3994641,
+    "seen": 1797657296.2920215,
+    "ast_hash": "f3b725dbdbe1dbfe971207a541ddf533",
     "semantic_hash": ""
   },
   "src/components/inner/PayOptions.tsx": {
@@ -179,12 +179,6 @@
     "ast_hash": "b35816f6ab55eb103984cc11c3a0300e",
     "semantic_hash": ""
   },
-  "src/components/layout/FactsDrawer.tsx": {
-    "mtime": 1796714511.8895066,
-    "seen": 1796715297.8783488,
-    "ast_hash": "0085b11c3b3b55ffd8c1813883a767e3",
-    "semantic_hash": ""
-  },
   "src/components/layout/Footer.tsx": {
     "mtime": 1796720689.7006984,
     "seen": 1796720964.3166497,
@@ -198,9 +192,9 @@
     "semantic_hash": ""
   },
   "src/components/layout/Header.tsx": {
-    "mtime": 1796716870.365634,
-    "seen": 1796717785.9639833,
-    "ast_hash": "7ba1ab095430538aaa9a47ee21d0249f",
+    "mtime": 1797657209.462863,
+    "seen": 1797657296.2921638,
+    "ast_hash": "8c5c3fb883fbc1f6dea0edfa9fc311f1",
     "semantic_hash": ""
   },
   "src/components/layout/Preloader.tsx": {
@@ -270,9 +264,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/Learning.tsx": {
-    "mtime": 1797414529.0421996,
-    "seen": 1797414740.1901088,
-    "ast_hash": "97037c7fb753fdcf899c5ab63269f5d9",
+    "mtime": 1797657209.5105405,
+    "seen": 1797657296.2922187,
+    "ast_hash": "6320a8be835faf90cbd49944cebca945",
     "semantic_hash": ""
   },
   "src/components/sections/home/ProgramsBand.tsx": {
@@ -378,9 +372,9 @@
     "semantic_hash": ""
   },
   "src/data/site.ts": {
-    "mtime": 1796715587.5634632,
-    "seen": 1796715690.5202074,
-    "ast_hash": "31d8a59f68be93e921e82dbdb178fcbc",
+    "mtime": 1797657209.546011,
+    "seen": 1797657296.2923717,
+    "ast_hash": "957854490ce93645caf09eb82e828ea1",
     "semantic_hash": ""
   },
   "src/empty.js": {
@@ -450,9 +444,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797414718.583117,
-    "seen": 1797414740.190433,
-    "ast_hash": "3b79fcdb0715b258ea26d211d7409fe5",
+    "mtime": 1797657277.2832725,
+    "seen": 1797657296.292459,
+    "ast_hash": "4329d8c109760c36eab270cff1b9aa8a",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -570,9 +564,9 @@
     "semantic_hash": ""
   },
   "src/app/international-learners/page.tsx": {
-    "mtime": 1796879221.6882713,
-    "seen": 1796879598.487804,
-    "ast_hash": "df734dc5483863d480c5ecc321cb8927",
+    "mtime": 1797657209.3519444,
+    "seen": 1797657296.2919154,
+    "ast_hash": "c30fde108ddf765a449f59e0eccc6f79",
     "semantic_hash": ""
   },
   "src/components/international/CallbackForm.tsx": {
@@ -630,9 +624,9 @@
     "semantic_hash": ""
   },
   "src/components/inner/ProgramHero.tsx": {
-    "mtime": 1796721193.1713336,
-    "seen": 1796721724.8982477,
-    "ast_hash": "c72b94d7fb450efdb456b5fb17495f87",
+    "mtime": 1797657209.4309807,
+    "seen": 1797657296.2920585,
+    "ast_hash": "ff222ceb5bf01d3439bb3adfb8d05b75",
     "semantic_hash": ""
   },
   "src/components/inner/ProgramAdvantage.tsx": {
@@ -858,9 +852,9 @@
     "semantic_hash": ""
   },
   "src/components/layout/NewTabLinks.tsx": {
-    "mtime": 1796719031.607983,
-    "seen": 1796719171.717227,
-    "ast_hash": "1c8be0cb3d467445b6ea9cd188839c5e",
+    "mtime": 1797657209.479038,
+    "seen": 1797657296.2921715,
+    "ast_hash": "b8028a1c310276a3c933a6d156fba473",
     "semantic_hash": ""
   },
   "src/components/ui/FacultyProfile.tsx": {
@@ -888,9 +882,9 @@
     "semantic_hash": ""
   },
   "src/data/programme-faqs.json": {
-    "mtime": 1796725255.091753,
-    "seen": 1796725460.860586,
-    "ast_hash": "689138a26db5d6ee2cf9d98b50840200",
+    "mtime": 1797657209.526701,
+    "seen": 1797657296.292356,
+    "ast_hash": "158f2eaba0b8da79469f9b6c641d396d",
     "semantic_hash": ""
   },
   "src/components/sections/home/PlayInPlace.tsx": {

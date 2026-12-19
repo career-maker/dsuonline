@@ -101,6 +101,19 @@ function SectionView({ sec, tone, programLinks }: { sec: Section; tone: 'white' 
   );
 }
 
+/** NAAC, UGC and 7-decades logos on a dark banner (About + the five programme pages) */
+export function HeroBadges({ className = '' }: { className?: string }) {
+  return (
+    <div className={`${s.heroBadges} ${className}`}>
+      <Image src="/images/brand/naac-light.png" alt="NAAC A+ grade accredited" width={147} height={50} />
+      <i aria-hidden="true" />
+      <Image src="/images/brand/ugc.png" alt="UGC-Entitled" width={101} height={51} />
+      <i aria-hidden="true" />
+      <Image src="/images/brand/legacy-light.png" alt="7 decades legacy in education and healthcare" width={58} height={51} />
+    </div>
+  );
+}
+
 export function InnerHero({
   crumbs,
   eyebrow,
@@ -153,15 +166,7 @@ export function InnerHero({
             ))}
           </ol>
         </nav>
-        {badges && (
-          <div className={s.heroBadges}>
-            <Image src="/images/brand/naac-light.png" alt="NAAC A+ grade accredited" width={147} height={50} />
-            <i aria-hidden="true" />
-            <Image src="/images/brand/ugc.png" alt="UGC-Entitled" width={101} height={51} />
-            <i aria-hidden="true" />
-            <Image src="/images/brand/legacy-light.png" alt="7 decades legacy in education and healthcare" width={58} height={51} />
-          </div>
-        )}
+        {badges && <HeroBadges />}
         {eyebrow && <p className={s.heroEyebrow}>{eyebrow}</p>}
         <h1>{title}</h1>
         {subtitle && <p className={s.heroSub}>{subtitle}</p>}

@@ -273,6 +273,72 @@ export default function InternationalLearners() {
         </div>
       </section>
 
+      {/* ELIGIBILITY (client copy, sheet #66; section title is ours) */}
+      <section className={`${s.sec} ${s.white}`} id="eligibility">
+        <div className={s.wrap}>
+          <div className={`${s.head} ${s.center}`} data-reveal>
+            <p className={s.eyebrow}>Eligibility</p>
+            <h2>Who can apply</h2>
+          </div>
+          <div className={s.elig} data-reveal>
+            <article className={s.eligCard}>
+              <h3>Undergraduate (BBA, BCA, B.Com)</h3>
+              <dl>
+                <dt>Educational qualification</dt>
+                <dd>A pass in 10+2 or an equivalent examination.</dd>
+                <dt>Minimum marks</dt>
+                <dd>At least 45% aggregate marks.</dd>
+                <dt>Documents &amp; other requirements</dt>
+                <dd>
+                  You apply fully online with scanned originals. You need:
+                  <ul>
+                    <li>a passport-size colour photograph</li>
+                    <li>your signature</li>
+                    <li>qualification documents from 10th onwards</li>
+                    <li>a valid photo ID issued by your government</li>
+                    <li>address proof, if it differs from your ID</li>
+                  </ul>
+                </dd>
+              </dl>
+            </article>
+            <article className={s.eligCard}>
+              <h3>Postgraduate (MBA, MCA)</h3>
+              <dl>
+                <dt>Educational qualification</dt>
+                <dd>
+                  A bachelor&apos;s degree of at least three years from a recognised university, or an equivalent qualification. For MCA, graduates of B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA are
+                  eligible.
+                </dd>
+                <dt>Minimum marks</dt>
+                <dd>
+                  <table className={s.eligMarks}>
+                    <caption className={s.sr}>Minimum aggregate marks</caption>
+                    <tbody>
+                      <tr>
+                        <th scope="row">MBA</th>
+                        <td>50%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">MCA</th>
+                        <td>50%</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  in aggregate.
+                </dd>
+                <dt>Documents</dt>
+                <dd>Same as undergraduate, plus your graduation certificate and marksheets.</dd>
+                <dt>Note for MCA</dt>
+                <dd>Mathematics at 10+2 or degree level is preferred. Candidates without it complete a mandatory bridge course.</dd>
+              </dl>
+            </article>
+          </div>
+          <p className={s.eligClose}>
+            Studied outside India, or not sure your qualification fits? <a href="#apply">Share your details</a> and our admissions team will check it for you, free.
+          </p>
+        </div>
+      </section>
+
       {/* FEES */}
       <section className={`${s.sec} ${s.white}`} id="fees">
         <div className={s.wrap}>

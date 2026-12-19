@@ -2,21 +2,18 @@
 
 import { useEffect } from 'react';
 
-/** Every internal link opens in a new tab (client request). Same-page anchors, mailto/tel and download links are left alone. */
+/** Only outbound links open in a new tab (client request, sheet #64); links within this site stay in the same tab. */
 function mark(a: HTMLAnchorElement) {
   if (a.target || a.hasAttribute('download')) return;
-  const raw = a.getAttribute('href');
-  if (!raw || raw.startsWith('#') || /^(mailto|tel|sms|javascript):/i.test(raw)) return;
   let u: URL;
   try {
     u = new URL(a.href, location.href);
   } catch {
     return;
   }
-  if (u.origin !== location.origin) return; // external links already carry their own target
-  if (u.pathname === location.pathname && u.hash) return; // jump within this page
+  if (!/^https?:$/.test(u.protocol) || u.origin === location.origin) return; // mailto/tel and internal links stay as they are
   a.target = '_blank';
-  a.rel = 'noopener';
+  a.rel = 'noopener noreferrer';
 }
 
 export function NewTabLinks() {

@@ -4,7 +4,6 @@ import { Plus_Jakarta_Sans } from 'next/font/google';
 import { Preloader } from '@/components/layout/Preloader';
 import { TitleReveal } from '@/components/layout/TitleReveal';
 import { NavProgress } from '@/components/layout/NavProgress';
-import { FactsDrawer } from '@/components/layout/FactsDrawer';
 import { SmoothScroll } from '@/components/layout/SmoothScroll';
 import { NewTabLinks } from '@/components/layout/NewTabLinks';
 import { EnquiryProvider } from '@/components/layout/EnquiryProvider';
@@ -61,7 +60,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Preloader />
         <SmoothScroll />
         <NewTabLinks />
-        <FactsDrawer />
         <TitleReveal />
         <NavProgress />
         <EnquiryProvider>

@@ -1,7 +1,6 @@
 import { FramedImage } from '@/components/ui/FramedImage';
 import { Icon } from '@/components/ui/Icon';
 import { bentoTiles } from '@/data/home';
-import { iconSize } from '@/data/icon-sizes';
 import { VideoTile } from './VideoTile';
 import s from './Learning.module.scss';
 
@@ -46,7 +45,7 @@ export function Learning() {
                   <span
                     className={s.lineIco}
                     aria-hidden="true"
-                    style={{ aspectRatio: `${iconSize[t.icon][0]} / ${iconSize[t.icon][1]}`, maskImage: `url(/icons/${t.icon}.svg)`, WebkitMaskImage: `url(/icons/${t.icon}.svg)` }}
+                    style={{ maskImage: `url(/icons/${t.icon}.svg)`, WebkitMaskImage: `url(/icons/${t.icon}.svg)` }}
                   />
                   <h3>{t.label}</h3>
                 </div>

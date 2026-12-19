@@ -216,6 +216,11 @@
   }
 }
 
+div.badges {
+  // div. outranks .heroBadges (Inner.module.scss) whatever order the two files load in
+  margin: 0 0 clamp(12px, min(1.6vw, 2.2svh), 20px);
+}
+
 .eyebrow {
   @include eyebrow;
   color: $logo-yellow;

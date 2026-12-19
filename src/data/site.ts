@@ -39,7 +39,6 @@ export const moreNav: NavLink[] = [
   { label: 'Student Support', href: '/student-support' },
   { label: 'Mandatory Disclosures', href: '/mandatory-disclosures' },
   { label: 'Blog', href: '/resources/blogs' },
-  { label: 'Facts', href: '/#about' },
   { label: 'FAQ', href: '/#dsu-faq' },
 ];
 

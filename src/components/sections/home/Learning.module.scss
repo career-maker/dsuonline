@@ -99,12 +99,15 @@
     line-height: 1.2;
     font-weight: 600;
     letter-spacing: -0.0175em;
+    min-height: 2.4em; // room for two lines on every tile, so icons and labels line up across the row
   }
 }
 
+// same square box for every icon (mask-size contain keeps each drawing's proportions)
 .lineIco {
   display: block;
   width: clamp(44px, #{u(84)}, 96px);
+  aspect-ratio: 1;
   background: #1d5bd8;
   mask-repeat: no-repeat;
   mask-position: center;
