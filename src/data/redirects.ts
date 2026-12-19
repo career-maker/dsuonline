@@ -1,6 +1,6 @@
 // Old dsuonline.com URLs -> new pages (manager's redirect sheet, 2026-12-01). Served as 301s by src/proxy.ts.
-// Sources have no trailing slash (Next first 308s '/x/' to '/x'). Matching is exact and case-sensitive: several
-// old/new pairs differ only in case (quantum-computing -> Quantum-Computing), which next.config redirects would loop on.
+// Sources have no trailing slash (Next first 308s '/x/' to '/x'). Matching is exact and case-sensitive. Targets are
+// lower case (client sheet #57); pairs that only differed in case are covered by the lower-case rule in the proxy.
 export const legacyRedirects: [from: string, to: string][] = [
   ['/resources/blogs/online-law-degrees-explained-key-facts-benefits', '/resources/blogs/online-degrees-courses-in-law-explained-key-facts-benefits'],
   ['/resources/blogs/guide-choosing-right-online-course', '/resources/blogs/how-to-choose-online-degree-courses-that-match-your-learning-style'],
@@ -11,7 +11,7 @@ export const legacyRedirects: [from: string, to: string][] = [
   ['/resources/blogs/online-bca-syllabus-jobs-careers', '/online-bca'],
   ['/resources/blogs/online-bcom-scope-subjects-careers', '/online-bcom'],
   ['/resources/blogs/online-vs-regular-degree-2025', '/resources/blogs/online-degree-vs-regular-degree-which-degree-option-is-right-for-you'],
-  ['/resources/blogs/quantum-computing', '/online-mca/mca-electives/Quantum-Computing'],
+  ['/resources/blogs/quantum-computing', '/online-mca/mca-electives/quantum-computing'],
   ['/resources/blogs/why-choose-dsu-online-courses', '/why-dsu-online'],
   ['/resources/blogs/artificial-intelligence', '/resources/blogs'],
   ['/resources/blogs/b-com-vs-bba-which-degree-offers-better-career-opportunities', '/online-bcom'],
@@ -22,11 +22,7 @@ export const legacyRedirects: [from: string, to: string][] = [
   ['/resources/blogs/the-psychology-of-workplace-culture-how-invisible-forces-shape-employee-behaviour', '/resources/blogs'],
   ['/resources/blogs/top-10-benefits-online-degree', '/why-dsu-online'],
   ['/online-bca/bca-electives/full-stack-development', '/online-bca/bca-electives/full-stack-develpoment'],
-  ['/online-mba/mba-electives/it-systems-management', '/online-mba/mba-electives/IT&Systems-Management'],
-  ['/online-mca/mca-electives/industrial-iot', '/online-mca/mca-electives/industrial-IoT'],
-  ['/online-mca/mca-electives/mobile-application', '/online-mca/mca-electives/Mobile-Application'],
-  ['/online-mca/mca-electives/natural-language-processing', '/online-mca/mca-electives/Natural-Language-Processing'],
-  ['/online-mca/mca-electives/quantum-computing', '/online-mca/mca-electives/Quantum-Computing'],
+  ['/online-mba/mba-electives/it-systems-management', '/online-mba/mba-electives/it&systems-management'],
   ['/contact-us.php', '/contact-us'],
   ['/latest-news-events', '/resources/blogs'],
   ['/resources/latest-news-events', '/resources/blogs'],

@@ -6,8 +6,9 @@ const map = new Map(legacyRedirects);
 /** 301 for old live-site URLs (exact, case-sensitive path match; query string kept). */
 export function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname;
-  // any URL with an underscore -> same URL with hyphens (301)
-  const to = map.get(path) ?? (path.includes('_') ? path.replace(/_/g, '-') : undefined);
+  // any URL with an underscore or a capital letter -> hyphens, lower case (301); %XX escapes keep their case
+  const norm = path.replace(/_/g, '-').replace(/%[0-9A-F]{2}|[A-Z]/g, (m) => (m.length > 1 ? m : m.toLowerCase()));
+  const to = map.get(path) ?? (norm !== path ? norm : undefined);
   if (!to) return NextResponse.next();
   const url = req.nextUrl.clone(); // host/scheme from the proxy headers nginx forwards
   url.pathname = to;

@@ -1205,7 +1205,7 @@
       "file_type": "code",
       "norm_label": "loadfaculty()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L64"
+      "source_location": "L63"
     },
     {
       "id": "src_app_robots_robots",
@@ -1349,19 +1349,7 @@
       "file_type": "code",
       "norm_label": "allpagesegments()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L74"
-    },
-    {
-      "id": "src_lib_content_filekey",
-      "label": "fileKey()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "content.ts",
-      "file_type": "code",
-      "norm_label": "filekey()",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L29"
+      "source_location": "L73"
     },
     {
       "id": "src_lib_content_hy",
@@ -1373,7 +1361,7 @@
       "file_type": "code",
       "norm_label": "hy()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L32"
+      "source_location": "L29"
     },
     {
       "id": "src_lib_content_loadblogpost",
@@ -1385,7 +1373,7 @@
       "file_type": "code",
       "norm_label": "loadblogpost()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L50"
+      "source_location": "L49"
     },
     {
       "id": "src_lib_content_loadblogs",
@@ -1397,7 +1385,7 @@
       "file_type": "code",
       "norm_label": "loadblogs()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L57"
+      "source_location": "L56"
     },
     {
       "id": "src_lib_content_loadpage",
@@ -1409,7 +1397,7 @@
       "file_type": "code",
       "norm_label": "loadpage()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L42"
+      "source_location": "L41"
     },
     {
       "id": "src_lib_content_pagefiles",
@@ -1421,7 +1409,7 @@
       "file_type": "code",
       "norm_label": "pagefiles()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L34"
+      "source_location": "L33"
     },
     {
       "id": "src_lib_content_readjson",
@@ -1434,6 +1422,18 @@
       "norm_label": "readjson()",
       "source_file": "src/lib/content.ts",
       "source_location": "L20"
+    },
+    {
+      "id": "src_lib_content_urlsegs",
+      "label": "urlSegs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "content.ts",
+      "file_type": "code",
+      "norm_label": "urlsegs()",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L30"
     },
     {
       "id": "src_lib_seo_pagemeta",
@@ -3929,7 +3929,7 @@
       "file_type": "code",
       "norm_label": "loadaboutwhy()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L69"
+      "source_location": "L68"
     },
     {
       "id": "src_components_inner_careerflip_careerflip",
@@ -4469,7 +4469,7 @@
       "file_type": "code",
       "norm_label": "localhref()",
       "source_file": "src/lib/content.ts",
-      "source_location": "L82"
+      "source_location": "L81"
     },
     {
       "id": "src_app_international_learners_page_img",
@@ -5120,7 +5120,7 @@
       "file_type": "code",
       "norm_label": "blogs_per_page",
       "source_file": "src/lib/content.ts",
-      "source_location": "L61"
+      "source_location": "L60"
     },
     {
       "id": "src_lib_content_root",
@@ -5176,7 +5176,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-10-27 (qa-issue round, new account)",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L268"
+      "source_location": "L269"
     },
     {
       "id": "readme",
@@ -6068,7 +6068,7 @@
       "node_kind": "heading",
       "norm_label": "update: common sections + specialization template",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L351"
+      "source_location": "L352"
     },
     {
       "id": "src_components_inner_clean",
@@ -6255,7 +6255,7 @@
       "file_type": "code",
       "norm_label": "config",
       "source_file": "src/proxy.ts",
-      "source_location": "L17"
+      "source_location": "L18"
     },
     {
       "id": "src_proxy_map",
@@ -8579,7 +8579,7 @@
       "node_kind": "heading",
       "norm_label": "2026-10-30 inner-page photos",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L284"
+      "source_location": "L285"
     },
     {
       "id": "checkpoint_2026_11_18_dual_specialisation",
@@ -8591,7 +8591,7 @@
       "node_kind": "heading",
       "norm_label": "2026-11-18 dual specialisation",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L356"
+      "source_location": "L357"
     },
     {
       "id": "checkpoint_dsu_online_checkpoint_read_this_first_in_any_new_session",
@@ -8687,7 +8687,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-10-28",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L276"
+      "source_location": "L277"
     },
     {
       "id": "checkpoint_update_2026_11_11",
@@ -8699,7 +8699,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-11-11",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L291"
+      "source_location": "L292"
     },
     {
       "id": "checkpoint_update_2026_11_12_shared_programme_hero_template",
@@ -8711,7 +8711,7 @@
       "node_kind": "heading",
       "norm_label": "update 2026-11-12: shared programme hero template",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L319"
+      "source_location": "L320"
     },
     {
       "id": "checkpoint_what_this_is",
@@ -14386,18 +14386,6 @@
       "weight": 1.0
     },
     {
-      "source": "src_lib_content_allpagesegments",
-      "target": "src_lib_content_hy",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L78",
-      "weight": 1.0
-    },
-    {
       "source": "src_lib_content_loadaboutwhy",
       "target": "src_lib_content_readjson",
       "relation": "calls",
@@ -14406,7 +14394,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L70",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -14418,7 +14406,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L51",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -14430,7 +14418,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L58",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -14442,31 +14430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L65",
-      "weight": 1.0
-    },
-    {
-      "source": "src_lib_content_loadpage",
-      "target": "src_lib_content_filekey",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L43",
-      "weight": 1.0
-    },
-    {
-      "source": "src_lib_content_loadpage",
-      "target": "src_lib_content_hy",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/lib/content.ts",
-      "source_location": "L44",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -14478,7 +14442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L44",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -14490,11 +14454,23 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L44",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
       "source": "src_lib_content_pagefiles",
+      "target": "src_lib_content_urlsegs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_content_urlsegs",
       "target": "src_lib_content_hy",
       "relation": "calls",
       "_origin": "ast",
@@ -14502,7 +14478,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/lib/content.ts",
-      "source_location": "L39",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -26042,7 +26018,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L268",
+      "source_location": "L269",
       "weight": 1.0
     },
     {
@@ -26053,7 +26029,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L276",
+      "source_location": "L277",
       "weight": 1.0
     },
     {
@@ -26075,7 +26051,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L284",
+      "source_location": "L285",
       "weight": 1.0
     },
     {
@@ -26086,7 +26062,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L291",
+      "source_location": "L292",
       "weight": 1.0
     },
     {
@@ -26097,7 +26073,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L319",
+      "source_location": "L320",
       "weight": 1.0
     },
     {
@@ -26108,7 +26084,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L356",
+      "source_location": "L357",
       "weight": 1.0
     },
     {
@@ -26130,7 +26106,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "CHECKPOINT.md",
-      "source_location": "L351",
+      "source_location": "L352",
       "weight": 1.0
     },
     {
@@ -31503,7 +31479,7 @@
     },
     {
       "source": "src_lib_content",
-      "target": "src_lib_content_filekey",
+      "target": "src_lib_content_hy",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -31514,13 +31490,13 @@
     },
     {
       "source": "src_lib_content",
-      "target": "src_lib_content_hy",
+      "target": "src_lib_content_urlsegs",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L32",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -31531,7 +31507,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L34",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -31542,7 +31518,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L42",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_content",
+      "target": "src_lib_content_loadblogpost",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/content.ts",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -31558,24 +31545,13 @@
     },
     {
       "source": "src_lib_content",
-      "target": "src_lib_content_loadblogpost",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/lib/content.ts",
-      "source_location": "L50",
-      "weight": 1.0
-    },
-    {
-      "source": "src_lib_content",
       "target": "src_lib_content_loadblogs",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L57",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -31586,7 +31562,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L61",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -31597,7 +31573,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L64",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
@@ -31608,7 +31584,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L69",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -31619,7 +31595,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L74",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -31630,7 +31606,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/content.ts",
-      "source_location": "L82",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
@@ -31872,7 +31848,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/proxy.ts",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -32560,6 +32536,18 @@
       "weight": 1.0
     },
     {
+      "source": "src_lib_content_allpagesegments",
+      "target": "src_lib_content_urlsegs",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "src/lib/content.ts",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
       "source": "checkpoint_architecture",
       "target": "src_components_sections_home_about_aboutband",
       "relation": "references",
@@ -32580,7 +32568,7 @@
       "confidence_score": 0.95,
       "context": "ArrowLink",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L279",
+      "source_location": "L280",
       "weight": 1.0
     },
     {
@@ -32628,7 +32616,7 @@
       "confidence_score": 0.95,
       "context": "FacultyGrid",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L352",
+      "source_location": "L353",
       "weight": 1.0
     },
     {
@@ -32652,7 +32640,7 @@
       "confidence_score": 0.95,
       "context": "ProgramFaculty",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L352",
+      "source_location": "L353",
       "weight": 1.0
     },
     {
@@ -32688,7 +32676,7 @@
       "confidence_score": 0.95,
       "context": "Reveal",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L271",
+      "source_location": "L272",
       "weight": 1.0
     },
     {
@@ -32700,7 +32688,7 @@
       "confidence_score": 0.95,
       "context": "StoryCards",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L352",
+      "source_location": "L353",
       "weight": 1.0
     },
     {
@@ -32712,7 +32700,7 @@
       "confidence_score": 0.95,
       "context": "TestimonialShowcase",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L352",
+      "source_location": "L353",
       "weight": 1.0
     },
     {
@@ -32724,7 +32712,7 @@
       "confidence_score": 0.95,
       "context": "Testimonials",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L271",
+      "source_location": "L272",
       "weight": 1.0
     },
     {
@@ -32772,7 +32760,7 @@
       "confidence_score": 0.95,
       "context": "loadBlogPost",
       "source_file": "CHECKPOINT.md",
-      "source_location": "L269",
+      "source_location": "L270",
       "weight": 1.0
     },
     {
@@ -32789,5 +32777,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3d16d410fe23cc65d2ded563f96dc16dbca771af"
+  "built_at_commit": "e53269e2b7383d8e7509280661a05cccdc22730d"
 }

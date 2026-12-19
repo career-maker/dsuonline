@@ -147,7 +147,7 @@ export function FacultyArticles() {
             <h2>Meet Our Faculty</h2>
           </div>
           <p className={s.lead}>
-            Learn from accomplished academicians. researchers and industry experts who are shaping the next generation of leaders.
+            Learn from accomplished academicians, researchers and industry experts who are shaping the next generation of leaders.
           </p>
           <ArrowLink href="/academics-at-dsu#faculty" className={s.btn}>
             View All Faculty

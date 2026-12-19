@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/FacultyArticles.tsx": {
-    "mtime": 1797413884.962603,
-    "seen": 1797414360.9352658,
-    "ast_hash": "4ffc74296c2c10e6cc000c3287a38da4",
+    "mtime": 1797658335.1079705,
+    "seen": 1797658369.5950787,
+    "ast_hash": "6a7011a2e61aa2c7d069bab78bc9b167",
     "semantic_hash": ""
   },
   "src/components/sections/home/Faq.tsx": {
@@ -366,9 +366,9 @@
     "semantic_hash": ""
   },
   "src/data/programs.ts": {
-    "mtime": 1796712556.9810834,
-    "seen": 1796713687.5067806,
-    "ast_hash": "1be0d9cc7f30f069089dcc9295961ade",
+    "mtime": 1797658335.1728768,
+    "seen": 1797658369.5953834,
+    "ast_hash": "9bc322bc202b9dd53db51e736955b0ea",
     "semantic_hash": ""
   },
   "src/data/site.ts": {
@@ -390,9 +390,9 @@
     "semantic_hash": ""
   },
   "src/lib/content.ts": {
-    "mtime": 1796712557.0710146,
-    "seen": 1796713687.5067928,
-    "ast_hash": "7187167fef462a101dff0c9b8f9b84a0",
+    "mtime": 1797658335.202128,
+    "seen": 1797658369.5954385,
+    "ast_hash": "eaf0a46ae5efde26d05c1daaa1ec057a",
     "semantic_hash": ""
   },
   "src/lib/enquiry.ts": {
@@ -444,9 +444,9 @@
     "semantic_hash": ""
   },
   "CHECKPOINT.md": {
-    "mtime": 1797657277.2832725,
-    "seen": 1797657296.292459,
-    "ast_hash": "4329d8c109760c36eab270cff1b9aa8a",
+    "mtime": 1797658353.5715296,
+    "seen": 1797658369.595549,
+    "ast_hash": "7f7af045e53c26b47b119fd050b1d0e8",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -738,9 +738,9 @@
     "semantic_hash": ""
   },
   "src/data/live-faqs.json": {
-    "mtime": 1796714512.0857897,
-    "seen": 1796715297.8784435,
-    "ast_hash": "6542ca083fa21013eb20aa73962ee666",
+    "mtime": 1797658335.150971,
+    "seen": 1797658369.595293,
+    "ast_hash": "f30ab9cfc1f81d70d9b6854465bbdf7f",
     "semantic_hash": ""
   },
   "tools/warm-images.py": {
@@ -810,15 +810,15 @@
     "semantic_hash": ""
   },
   "src/data/redirects.ts": {
-    "mtime": 1796720689.7117212,
-    "seen": 1796720964.3167498,
-    "ast_hash": "17dcfec75b419368fe0593910a6bedbc",
+    "mtime": 1797658335.1843047,
+    "seen": 1797658369.5953903,
+    "ast_hash": "745fd8265064cea5486ca11361b4c368",
     "semantic_hash": ""
   },
   "src/proxy.ts": {
-    "mtime": 1796732059.8652954,
-    "seen": 1796797635.9562201,
-    "ast_hash": "dbe0c0dbebd2e2318b8769949d567520",
+    "mtime": 1797658335.2201018,
+    "seen": 1797658369.595474,
+    "ast_hash": "0994689775d4c959670cc5c006adfd6a",
     "semantic_hash": ""
   },
   "tools/check_redirects.py": {
@@ -888,9 +888,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/home/PlayInPlace.tsx": {
-    "mtime": 1796902846.6752071,
-    "seen": 1796902977.8636205,
-    "ast_hash": "a4285bebdc3d0d0a8fa707bfe2cd362b",
+    "mtime": 1797658335.1359415,
+    "seen": 1797658369.595108,
+    "ast_hash": "8fc329c01ec1d82888b044e10bd18a40",
     "semantic_hash": ""
   }
 }

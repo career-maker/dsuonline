@@ -16,10 +16,10 @@ export function PlayInPlace() {
         <defs>
           <path id="ring" d="M25.9 76.6A37.5 37.5 0 1 1 57.7 96.5" />
         </defs>
-        {/* wording (incl. "EXLPORE") as in the approved design */}
+        {/* wording as in the approved design; "EXPLORE" spelling corrected (client sheet #52) */}
         <text>
           <textPath href="#ring" textLength="171" lengthAdjust="spacing">
-            UNIVERSITY EXLPORE DSU
+            UNIVERSITY EXPLORE DSU
           </textPath>
         </text>
       </svg>

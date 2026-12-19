@@ -25,23 +25,22 @@ const readJson = <T,>(rel: string): T | null => {
   }
 };
 
-/** "online-mba/mba-electives/IT&Systems-Management" -> "online-mba__mba-electives__IT&Systems-Management" */
-const fileKey = (segments: string[]) => segments.map((s) => decodeURIComponent(s)).join('__');
-
-// URLs use hyphens only; some content files still have underscores in their names.
+// URLs use hyphens and lower case only; content file names keep underscores/capitals ("online-mba__mba-electives__IT&Systems-Management").
 const hy = (s: string) => s.replace(/_/g, '-');
+const urlSegs = (file: string) => file.replace(/\.json$/, '').split('__').map((s) => hy(s).toLowerCase());
 let fileByUrl: Map<string, string> | null = null;
+/** "online-mba/mba-electives/it&systems-management" -> its content file */
 const pageFiles = () =>
   (fileByUrl ??= new Map(
     fs
       .readdirSync(path.join(root, 'pages'))
       .filter((f) => f.endsWith('.json'))
-      .map((f) => [hy(f.replace(/\.json$/, '')), f] as [string, string]),
+      .map((f) => [urlSegs(f).join('/'), f] as [string, string]),
   ));
 
 export function loadPage(segments: string[]): PageData | null {
-  const key = fileKey(segments);
-  return readJson<PageData>(`pages/${pageFiles().get(hy(key)) ?? `${key}.json`}`);
+  const file = pageFiles().get(segments.map((s) => decodeURIComponent(s).toLowerCase()).join('/'));
+  return file ? readJson<PageData>(`pages/${file}`) : null;
 }
 
 // Embed-code notes pasted into the live blog posts by their authors; they are instructions, not article copy.
@@ -75,7 +74,7 @@ export function allPageSegments(): string[][] {
   return fs
     .readdirSync(path.join(root, 'pages'))
     .filter((f) => f.endsWith('.json') && f !== 'home.json' && !f.startsWith('resources__'))
-    .map((f) => hy(f.replace(/\.json$/, '')).split('__'));
+    .map(urlSegs);
 }
 
 /** Turn an absolute dsuonline.com link into a local route; keep external links as-is. */
@@ -85,7 +84,7 @@ export function localHref(href: string): string {
     if (u.hostname === 'dsuonline.com' || u.hostname === 'www.dsuonline.com') {
       const clean = u.pathname.replace(/\.php$/i, ''); // old site pages (contact-us.php) map to our routes
       if (/\.[a-z0-9]{2,5}$/i.test(clean)) return href.startsWith('//') ? `https:${href}` : href; // documents/files stay on the live site
-      const p = clean.replace(/\/$/, '') || '/';
+      const p = clean.replace(/\/$/, '').replace(/_/g, '-').toLowerCase() || '/'; // our routes are hyphenated, lower case
       return p + u.search + u.hash;
     }
   } catch {
